@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 11:27",
+  "updated_at": "2026-11-29 03:23",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -50,30 +50,6 @@
       "recommended": true,
       "flash": false,
       "found_at": "2026-11-16",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "STAG PACIFICA 戶外乒乓球桌",
-      "price": 8999,
-      "market_price": 34100,
-      "list_price": 15599,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        34100
-      ],
-      "category": "運動戶外",
-      "source": "Costco 線上購物",
-      "seller": "Costco 好市多",
-      "note": "Costco 線上今日 $8,999（本人 curl 直驗 JSON-LD、LimitedAvailability，特價至 11/29；頁面原價 $15,599，現省 $6,600，-42.3%）；KETTLER 美國官網同款 Pacifica 4 人組（Item 7131-550、156 lbs、PRO-TEC4、4 拍 10 球）今日 $1,099.99 美元、InStock，約 NT$34,100（匯率約 31），現省約 $25,101（-73.6%，以美國官網價為對照）。註：單一 also（台灣查無其他賣場同款在售）；單價高、需戶外空間；評價指桌面較薄、彈跳偏死、兩半接縫不平，購買前請留意｜2026-11-28 新上架",
-      "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Team-Sports/STAG-Pacifica-Outdoor-Table-Tennis/p/2622001",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hba/hb5/454002090180638.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-28",
       "expiring": false,
       "stockup": false
     },
@@ -572,6 +548,30 @@
       "stockup": false
     },
     {
+      "name": "幫寶適 極上守護 一級幫黏貼紙尿褲 4箱組",
+      "price": 3999,
+      "market_price": 4896,
+      "list_price": 5196,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        4896
+      ],
+      "category": "母嬰玩具",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 4 組 $3,999（本人 browser.open 直驗商品頁多組數方案、InStock；11/21~11/30 幫寶適限時獨家；1 組 $1,249、每組平均 $999）；PChome 黏貼型 4 箱組今日 $4,896（本人 curl JSON-LD 直驗、InStock，由 $5,196 再降 $300），現省 $897（-18.3%）。註：單一 also；momo 4 組方案可任選黏貼型 S-XL／拉拉褲／安睡褲，4 箱皆選黏貼型即與 PChome 黏貼型 4 箱組同規格，頁面品名未寫「極上守護」；蝦皮 P&G $7,316 為 11/13 舊價、今日未重驗不列入｜2026-11-29 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13060809",
+      "image": "https://i2.momoshop.com.tw/1794565435/goodsimg/0013/060/809/13060809_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "LEGO 樂高 Botanicals 快樂植物 10349",
       "price": 551,
       "market_price": 670,
@@ -614,6 +614,30 @@
       "affiliate_network": "",
       "recommended": false,
       "found_at": "2026-11-06"
+    },
+    {
+      "name": "Dyson 戴森 HushJet Purifier Compact HJ10 噴射氣流空氣清淨機（冰川藍）",
+      "price": 9900,
+      "market_price": 11900,
+      "list_price": 14900,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        11900
+      ],
+      "category": "家電",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $9,900（本人 browser.open 直驗 OG 價格、InStock；11/26~11/29 限定結帳現折 $2,000，今日最後一天，明日須重驗；促銷價 $11,900、市售價 $14,900）；PChome 同款冰川藍今日 $11,900（本人 curl JSON-LD 直驗、InStock），現省 $2,000（-16.8%）。註：單一 also；長效濾網分解甲醛、降噪設計、APP 遠端遙控；2 年保固｜2026-11-29 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14952718",
+      "image": "https://i4.momoshop.com.tw/1795808004/goodsimg/0014/952/718/14952718_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "LEGO 樂高 漫威超級英雄系列 76340 2026 年驚喜月曆",
@@ -690,6 +714,31 @@
       "stockup": false
     },
     {
+      "name": "MonPetit 貓倍麗 雙拼主食罐組 85g×24入",
+      "price": 649,
+      "market_price": 749,
+      "list_price": 1599,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        699,
+        799
+      ],
+      "category": "寵物生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $649（本人 browser.open 直驗 OG 價格、InStock；11/26~11/30 限時搶現折 $50，促銷價 $699、市售價 $1,599；獨家限定雙口味版本）；PChome 同款今日 $699、$799（本人 curl JSON-LD 直驗、InStock，兩賣場價），平均 $749，現省 $100（-13.4%）。註：85g×24 入、野菜燒汁吞拿魚及番茄／香烤鮭魚佐鮮蝦雙口味；Costco 賣場黑五同款 $419 但無線上商品頁不計入比價｜2026-11-29 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14723300",
+      "image": "https://i1.momoshop.com.tw/1764153141/goodsimg/0014/723/300/14723300_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Apple AirPods 4 主動式降噪款（MXP93TA/A，台灣公司貨）",
       "price": 3684,
       "market_price": 4251,
@@ -755,6 +804,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-17",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "北方 NORTHERN CF1-11 葉片式恆溫電暖爐",
+      "price": 3852,
+      "market_price": 4280,
+      "list_price": 4780,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        4280
+      ],
+      "category": "家電",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $3,852（本人 browser.open 直驗 OG 價格、InStock；11/27~11/29 系統跟價 9 折，今日最後一天，明日須重驗）；PChome 同款今日 $4,280（本人 curl JSON-LD 直驗、InStock），現省 $428（-10.0%）。註：單一 also（台灣查無其他賣場同款今日價）；11 葉片 3 段式散熱、適用 11 坪、密閉式加熱管不耗氧；1 年保固｜2026-11-29 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=8307355",
+      "image": "https://i2.momoshop.com.tw/1791308461/goodsimg/0008/307/355/8307355_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
       "expiring": false,
       "stockup": false
     },
@@ -900,6 +973,31 @@
       "stockup": false
     },
     {
+      "name": "Apple Mac mini M6 16G/256G MHQK4TA/A（2026）",
+      "price": 27500,
+      "market_price": 28900,
+      "list_price": 29900,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        27900,
+        29900
+      ],
+      "category": "3C數位",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $27,500（本人 browser.open 直驗 OG 價格、InStock；11/16~11/30 限時爆殺折 $2,400，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900（本人 curl JSON-LD 直驗、InStock）、Apple 官價 $29,900，平均 $28,900，現省 $1,400（-4.8%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑五同款現省 $3,000 但無線上商品頁不計入比價｜2026-11-29 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15638415",
+      "image": "https://i2.momoshop.com.tw/1787917549/goodsimg/0015/638/415/15638415_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Apple 蘋果 AirPods Pro 3",
       "price": 6599,
       "market_price": 6912,
@@ -921,6 +1019,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-23",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "LEGO 樂高 Botanicals 10369 梅花",
+      "price": 747,
+      "market_price": 769,
+      "list_price": 1099,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        769
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $747（本人 curl JSON-LD 直驗、InStock，折扣價、網路價 $1,099）；momo 同款今日 $769（本人 browser.open 直驗 OG 價格、InStock；11/01~11/30 雙11下殺 7 折，促銷價 $1,099），現省 $22（-2.9%）。註：單一 also，薄利；Botanicals 梅花、含金色飾帶藍色花盆及仿木底座｜2026-11-29 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ11-A900HNU1Z",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ11A900HNU1Z/yt000001_1722846738.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
       "expiring": false,
       "stockup": false
     },
