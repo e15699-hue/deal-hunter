@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 03:23",
+  "updated_at": "2026-11-30 03:27",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -56,17 +56,19 @@
     {
       "name": "SanDisk 晟碟 Extreme PRO 雙用固態行動碟 2TB（USB-C＋USB-A 雙頭隨身碟）",
       "price": 8888,
-      "market_price": 17471,
-      "list_price": 20999,
-      "benchmark_n": 5,
-      "benchmark_src": "history_avg",
-      "also_prices": [],
+      "market_price": 18799,
+      "list_price": 18799,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        18799
+      ],
       "category": "3C數位",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $8,888（browser.open 直驗、InStock，市售價 $20,999，11/25 當日自 $18,599 大降 52.2%，為比價站 61 天紀錄最低）；PChome 同款今日亦 $8,888（curl JSON-LD 直驗、InStock，兩大通路同步大降，依 EFR82224 前例不列入 also）；對照為比價站 61 天紀錄過去售價平均 $17,471（9/17 $14,999、10/7 $18,599、11/3 $17,488、11/13 $17,669、11/17 $18,599），現省 $8,583（-49.1%）。註：此品為 USB-C＋USB-A 雙頭隨身碟（讀 1000MB/s／寫 900MB/s），非外接 SSD；永久保固",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13807571",
-      "image": "https://i3.momoshop.com.tw/1766564523/goodsimg/0013/807/571/13807571_R_m.webp",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價通路更換：momo 今日已漲至 $18,799（2026-11-30 驗證員 B browser.open 直驗 OG 價格 $18,799、InStock，昨日 $8,888 閃降價已結束）；PChome 同款今日仍 $8,888（驗證員 B curl JSON-LD 直驗、主代理再驗 InStock，https://24h.pchome.com.tw/prod/DRAA02-A900IFPJK），主價改為 PChome $8,888，momo $18,799 列為 also，現省 $9,911（-52.7%）。註：此品為 USB-C＋USB-A 雙頭隨身碟（讀 1000MB/s／寫 900MB/s），非外接 SSD；永久保固；原 11/25 歷史均價對照 $17,471 已由今日 momo 實價取代｜2026-11-30 價格更新（momo→PChome）",
+      "url": "https://24h.pchome.com.tw/prod/DRAA02-A900IFPJK",
+      "image": "https://img.pchome.com.tw/cs/items/DRAA02A900IFPJK/000001_1766457228.jpg",
       "has_affiliate": false,
       "affiliate_network": "",
       "recommended": true,
@@ -219,6 +221,54 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-20",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Logitech 羅技 MX Anywhere 3S 無線行動滑鼠 - 石墨灰",
+      "price": 2090,
+      "market_price": 2990,
+      "list_price": 2990,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2990
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "PChome 今日 $2,090（主代理 curl JSON-LD 直驗、InStock，由 11/29 $2,290 回降）；Hami Point品牌館同款石墨灰優惠價 $2,990（主代理 browser.open 直驗商品頁、優惠價，活動 10/20~11/30 送滑鼠墊），現省 $900（-30.1%）。註：單一 also；此款沒有附 BOLT 接收器，使用無線功能需另外購買（Hami 頁面註明）｜2026-11-30 pending 轉正",
+      "url": "https://24h.pchome.com.tw/prod/DSAR0S-A900GEH6T",
+      "image": "https://cs-a.ecimg.tw/items/DSAR0SA900GEH6T/000007_1688010096.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【Haagen-Dazs 哈根達斯】外帶冰淇淋迷你杯券12入(提貨券無使用期限 即買即可用)",
+      "price": 899,
+      "market_price": 1238,
+      "list_price": 1788,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1238
+      ],
+      "category": "食品日用",
+      "source": "momo",
+      "seller": "momo購物網（Haagen-Dazs 品牌旗艦）",
+      "note": "momo 獨家優惠套票組今日 $899（獵手 C browser.open 直驗 OG 價格、InStock，市售價 $1,788，約5折、現省 $889；單杯約 $74.9，門市單杯 $149）；PChome 同款 12 入券 $1,238（主代理 curl JSON-LD 直驗、InStock、市售價 $1,788），現省 $339（-27.4%）。註：提貨券無使用期限，全台哈根達斯門市或全家便利超商皆可兌換；momo 黑五最後一天（至 11/30）｜2026-11-30 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=8426100",
+      "image": "https://i3.momoshop.com.tw/1794926718/goodsimg/0008/426/100/8426100_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-30",
       "expiring": false,
       "stockup": false
     },
@@ -714,6 +764,30 @@
       "stockup": false
     },
     {
+      "name": "HUGGIES 好奇 超薄舒吸褲 L 44片×4包/箱（176片）",
+      "price": 1149,
+      "market_price": 1349,
+      "list_price": 1519,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1349
+      ],
+      "category": "母嬰玩具",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,149（複核員 D browser.open 直驗、1組限時折後價，促銷價 $1,399、市售價 $1,519，檔期 11/01~11/30，好奇尿布現折 250，InStock）；PChome 同款超薄舒吸褲 L/XL/XXL 4包/箱 $1,349（主代理 curl JSON-LD 直驗、InStock），現省 $200（-14.8%）。註：單一 also；兩者皆為 4包/箱多尺寸共用頁，L 選項即 44片×4包｜2026-11-30 pending 轉正",
+      "url": "https://www.momoshop.com.tw/product/9275670",
+      "image": "https://i3.momoshop.com.tw/1795516903/goodsimg/0009/275/670/9275670_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "MonPetit 貓倍麗 雙拼主食罐組 85g×24入",
       "price": 649,
       "market_price": 749,
@@ -760,6 +834,30 @@
       "affiliate_network": ""
     },
     {
+      "name": "New Balance 紐巴倫 休閒鞋 WL996T V2 女鞋 灰 白 復古 流蘇 麂皮 NB WL996TU2-B",
+      "price": 1940,
+      "market_price": 2180,
+      "list_price": 2180,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2180
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "PChome 驚喜優惠折扣價今日 $1,940（主代理 curl JSON-LD 直驗、InStock，網路價 $2,180，現省 $240）；momo 同款 $2,180（主代理 browser.open 直驗促銷價、市售價 $3,280、型號 WL996TU2-B），現省 $240（-11.0%）。註：麂皮＋網布拼接、EN-CAP 中底、流蘇雕花設計；版型偏窄建議大半號｜2026-11-30 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DXAX69-A900KJC8F",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX69A900KJC8F/000007_1791193722.jpg?width=480",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Xiaomi 小米 2K 電腦螢幕 A27Qi 2026(27型/2K/120Hz)",
       "price": 3299,
       "market_price": 3699,
@@ -804,30 +902,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-17",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "北方 NORTHERN CF1-11 葉片式恆溫電暖爐",
-      "price": 3852,
-      "market_price": 4280,
-      "list_price": 4780,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        4280
-      ],
-      "category": "家電",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $3,852（本人 browser.open 直驗 OG 價格、InStock；11/27~11/29 系統跟價 9 折，今日最後一天，明日須重驗）；PChome 同款今日 $4,280（本人 curl JSON-LD 直驗、InStock），現省 $428（-10.0%）。註：單一 also（台灣查無其他賣場同款今日價）；11 葉片 3 段式散熱、適用 11 坪、密閉式加熱管不耗氧；1 年保固｜2026-11-29 新上架",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=8307355",
-      "image": "https://i2.momoshop.com.tw/1791308461/goodsimg/0008/307/355/8307355_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-29",
       "expiring": false,
       "stockup": false
     },
@@ -1019,6 +1093,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-23",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "New Balance 紐巴倫 復古鞋_女性_灰白色_WL996EH2-B楦",
+      "price": 2199,
+      "market_price": 2299,
+      "list_price": 3280,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2299
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h（New Balance官方旗艦店）",
+      "note": "PChome New Balance官方旗艦店今日 $2,199（主代理 curl JSON-LD 直驗、InStock，原價 $3,280，現省 $1,081）；momo 同款官方直營 $2,299（獵手 C browser.open 直驗 OG 價格、InStock、市售價 $3,280），現省 $100（-4.3%）。註：B楦偏窄，建議依平常 CM 大半號挑選；Costco 黑五同款賣場價 $1,999（11/27–12/6）無線上商品頁、需會員且現場尺寸有限，依規則不列入 also｜2026-11-30 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DXBD48-A900IDLNI",
+      "image": "https://img.pchome.com.tw/cs/items/DXBD48A900IDLNI/000001_1740104351.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-30",
       "expiring": false,
       "stockup": false
     },
