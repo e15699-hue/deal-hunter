@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:23",
+  "updated_at": "2026-12-02 11:21",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -80,18 +80,18 @@
     {
       "name": "【adidas 愛迪達】短袖上衣 女 亞規 POP ART T2 Q2 白 KC8604",
       "price": 640,
-      "market_price": 1088,
+      "market_price": 1221,
       "list_price": 1490,
       "benchmark_n": 3,
       "benchmark_src": "avg_others",
       "also_prices": [
-        998,
-        1177
+        1177,
+        1265
       ],
       "category": "服飾鞋包",
       "source": "momo",
       "seller": "momo購物網",
-      "note": "momo 今日仍 $640（B browser.open 直驗、InStock；11/23~11/30 獨家 86 折、促銷價 $745、市售價 $1,490，檔期延至 11/30，非昨日預期的今日漲回）；PChome 同款今日 $998（curl JSON-LD 直驗、InStock）、亞版 $1,177，平均 $1,088，現省 $448（-41.2%）。註：also 為 PChome 兩賣場價｜2026-11-28 重驗：momo 仍 $640、檔期延至 11/30，維持上架",
+      "note": "momo 今日仍 $640（驗證員 A browser.open 直驗 OG 價格、InStock；11/23~12/04 獨家 86 折檔期延續中，促銷價 $745、市售價 $1,490）；PChome 同款今日 $1,177／$1,265（昨日 $998 賣場已消失），平均 $1,221，現省 $581（-47.6%）｜2026-12-02 also 更新",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15177308",
       "image": "https://i1.momoshop.com.tw/1776821651/goodsimg/0015/177/308/15177308_R_m.webp",
       "has_affiliate": false,
@@ -196,31 +196,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-26",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
-      "price": 1759,
-      "market_price": 2610,
-      "list_price": 2907,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        2314,
-        2907
-      ],
-      "category": "寵物生活",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "PChome 今日 $1,759（本人 curl JSON-LD 直驗、InStock，由 $2,098 回降 $339）；momo 同款 $2,314（11/24 驗證值，11/19~11/30 囤貨 75 折）、Yahoo $2,907（2026-11-22 驗證值），平均 $2,610，現省 $851（-32.6%）｜2026-11-28 重驗：PChome 降回 $1,759，維持上架",
-      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900IO2PP",
-      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900IO2PP/000001_1745565674.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-20",
       "expiring": false,
       "stockup": false
     },
@@ -334,28 +309,6 @@
       "affiliate_network": "momo點點賺",
       "recommended": false,
       "orig_url": "https://s.momoshop.com.tw/s/tcYJUMXN"
-    },
-    {
-      "name": "【Samsung 三星】S32HG732SC 32型 OLED 4K 165Hz／FHD 330Hz Odyssey G7 雙模電競螢幕",
-      "price": 14990,
-      "market_price": 19990,
-      "list_price": 22900,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        19990,
-        19990
-      ],
-      "category": "3C數位",
-      "source": "PChome 24h",
-      "seller": "PChome 24h",
-      "note": "PChome 直接售價 $14,990（不需序號，頁面標示建議售價 $22,900）；momo、Yahoo 同款皆 $19,990，平均 $19,990，現省 $5,000（-25.0%）。蝦皮摘要價亦 $19,990，但站內驗證未通過未計入平均。",
-      "url": "https://24h.pchome.com.tw/prod/DSABSK-1900KAPKV-000",
-      "image": "https://img.pchome.com.tw/cs/items/DSABSK1900KAPKV/000001_1793506473.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "found_at": "2026-11-03 14:51"
     },
     {
       "name": "GOO.N 大王 境內版柔觸肌黏貼型紙尿褲 XL 38片x4串（箱購）",
@@ -786,6 +739,30 @@
       "orig_url": "https://s.momoshop.com.tw/s/b4TuriSg"
     },
     {
+      "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
+      "price": 1284,
+      "market_price": 1519,
+      "list_price": 2490,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1519
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,284（研究員 C browser.open 直驗 OG 價格、InStock；11/23~12/04 獨家 86 折，限時折後價 $1,284、促銷價 $1,494、市售價 $2,490；預購商品，預計 2026/12/07 出貨，每人限購 1 組）；PChome 同款同型號 IF9400 今日 $1,519（curl JSON-LD 直驗、InStock），現省 $235（-15.5%）。註：單一 also；寬楦男女款、黑白｜2026-12-02 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13583471",
+      "image": "https://i2.momoshop.com.tw/1735362238/goodsimg/0013/583/471/13583471_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "【大家源】浴室起居兩用電暖器 TCY-860201（1200W、可壁掛／平放）",
       "price": 1551,
       "market_price": 1826,
@@ -855,6 +832,55 @@
       "recommended": false,
       "has_affiliate": false,
       "affiliate_network": ""
+    },
+    {
+      "name": "小米手環 9 Active 兩入組（官方旗艦館）",
+      "price": 1138,
+      "market_price": 1298,
+      "list_price": 1298,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1298
+      ],
+      "category": "3C數位",
+      "source": "momo",
+      "seller": "momo購物網（小米官方旗艦館）",
+      "note": "momo 今日 $1,138（研究員 C browser.open 直驗 OG 價格、InStock；多組數方案：1 組 $649、2 組 $1,138，促銷價 $1,138、市售價 $1,298；續航 18 天、50 種運動模式、1.47 吋 TFT、1 年保固）；PChome 同款單支今日 $649（curl JSON-LD 直驗、InStock），2 支合計 $1,298，現省 $160（-12.3%）。註：單一 also，also 為 PChome 單支價 ×2 之合計（PChome 無 2 入組 listing）；單支 momo $649＝PChome $649 同價，僅 2 入組有價差｜2026-12-02 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14280343",
+      "image": "https://i3.momoshop.com.tw/1757092370/goodsimg/0014/280/343/14280343_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
+      "price": 2314,
+      "market_price": 2628,
+      "list_price": 2907,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2350,
+        2906
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $2,314（驗證員 A curl JSON-LD 直驗、InStock，頁面網路價亦 $2,314；站上 $1,759 已漲 $555）；PChome 平台其他賣家同款今日 $2,350／$2,906，平均 $2,628，現省 $314（-12.0%）。註：also 為同平台其他賣家今日價（momo／Yahoo 本輪未能直驗，下輪補驗）；13.6kg 成幼貓 雞肉+米 化毛高纖配方｜2026-12-02 價格更新（$1,759→$2,314）",
+      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900IO2PP",
+      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900IO2PP/000001_1745565674.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-20",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "New Balance 紐巴倫 休閒鞋 WL996T V2 女鞋 灰 白 復古 流蘇 麂皮 NB WL996TU2-B",
@@ -953,6 +979,30 @@
       "stockup": false
     },
     {
+      "name": "買1送1_漸層不鏽鋼超輕量自動上鎖真空保溫瓶450ml 共2入(JNS-453)",
+      "price": 1799,
+      "market_price": 1998,
+      "list_price": 3800,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1998
+      ],
+      "category": "居家生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,799（研究員 C browser.open 直驗 OG 價格、InStock；多組數方案：1 組 $999、2 組 $1,799，促銷價 $1,799、市售價 $3,800，網路限定款，190g 超輕量、可拆卸飲口座）；PChome 同款 JNS-453 單支今日 $999（curl JSON-LD 直驗、InStock），2 支合計 $1,998，現省 $199（-10.0%）。註：單一 also，also 為 PChome 單支價 ×2 之合計（PChome 無 2 入組 listing）；同量比較｜2026-12-02 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=10072214",
+      "image": "https://i3.momoshop.com.tw/1730351324/goodsimg/0010/072/214/10072214_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Dyson Supersonic Travel HD19 隨行吹風機（粉霧玫瑰，雙12下殺）",
       "price": 8999,
       "market_price": 9990,
@@ -998,6 +1048,54 @@
       "has_affiliate": false,
       "affiliate_network": "",
       "recommended": false
+    },
+    {
+      "name": "休閒鞋 D Lux Walker 2.0-Active Pace 女鞋 黑 紫 厚底 緩衝 健走鞋(150007-BKLV)",
+      "price": 1830,
+      "market_price": 1990,
+      "list_price": 2990,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1990
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,830（研究員 C browser.open 直驗 OG 價格、InStock；12/01~12/08 限時優惠買就折，滿 1 件享 92 折，限時折後價 $1,830、促銷價 $1,990、市售價 $2,990，型號 150007BKLV；預計 2026/12/03 出貨）；PChome 同款同型號 150007BKLV 今日 $1,990（curl JSON-LD 直驗、InStock），現省 $160（-8.0%）。註：單一 also；厚底健走鞋、版型正常｜2026-12-02 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13542561",
+      "image": "https://i3.momoshop.com.tw/1734152464/goodsimg/0013/542/561/13542561_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "休閒鞋 D Lux Walker 2.0-Active Pace 女鞋 米白 粉 緩衝 厚底 健走鞋(150007-OFPK)",
+      "price": 1830,
+      "market_price": 1990,
+      "list_price": 2990,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1990
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,830（研究員 C browser.open 直驗 OG 價格、InStock；12/01~12/08 限時優惠買就折，滿 1 件享 92 折，限時折後價 $1,830、促銷價 $1,990、市售價 $2,990，型號 150007OFPK；預計 2026/12/03 出貨）；PChome 同款同型號 150007OFPK 今日 $1,990（curl JSON-LD 直驗、InStock），現省 $160（-8.0%）。註：單一 also；與黑紫同款不同色、獨立 listing｜2026-12-02 新上架",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13546683",
+      "image": "https://i4.momoshop.com.tw/1734411746/goodsimg/0013/546/683/13546683_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "Pubu Pubook Mobile 6.13吋彩色閱讀器 + 飽讀Lifetime 電子書",
