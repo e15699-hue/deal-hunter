@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:11",
+  "updated_at": "2026-12-04 11:17",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -27,9 +27,9 @@
     },
     {
       "name": "Joyoung 九陽 IH全自動智慧炒菜機(RC8 Pro)",
-      "price": 2111,
+      "price": 2212,
       "market_price": 8830,
-      "list_price": 8999,
+      "list_price": 8830,
       "benchmark_n": 6,
       "benchmark_src": "avg_others",
       "also_prices": [
@@ -42,7 +42,7 @@
       "category": "家電",
       "source": "PChome 24h",
       "seller": "PChome 24h購物",
-      "note": "PChome 雙11限定破盤價今日 $2,111（檔期至 11/16，curl JSON-LD 直驗、InStock）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多），平均 $8,830，現省 $6,719（-76.1%）",
+      "note": "PChome 今日 $2,212（驗證員 A curl JSON-LD 直驗、InStock；雙11限定破盤價檔期至 11/16 已過期，原 $2,111 微漲 $101）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多，12/03 驗證值，今日未重驗），平均 $8,830，現省 $6,618（-74.9%）。註：檔期已過且微漲，但仍遠低於對照價，依「失效或已不比對照價便宜才下架」保留並更新價格｜2026-12-04 價格更新（$2,111→$2,212）",
       "url": "https://24h.pchome.com.tw/prod/DMAGO0-A900KFABW",
       "image": "https://img.pchome.com.tw/cs/items/DMAGO0A900KFABW/000001_1793332468.jpg",
       "has_affiliate": false,
@@ -91,7 +91,7 @@
       "category": "服飾鞋包",
       "source": "momo",
       "seller": "momo購物網",
-      "note": "momo 今日仍 $640（驗證員 A browser.open 直驗 OG 價格、InStock；11/23~12/04 獨家 86 折檔期延續中，促銷價 $745、市售價 $1,490）；PChome 同款今日 $1,177／$1,265（昨日 $998 賣場已消失），平均 $1,221，現省 $581（-47.6%）｜2026-12-02 also 更新",
+      "note": "momo 今日仍 $640（驗證員 A browser.open 直驗 OG 價格、InStock；11/23~12/06 獨家 86 折檔期延續中，促銷價 $745、市售價 $1,490）；PChome 同款今日 $1,177／$1,265（昨日 $998 賣場已消失），平均 $1,221，現省 $581（-47.6%）｜2026-12-02 also 更新｜2026-12-04 檔期更正（至 12/06）",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15177308",
       "image": "https://i1.momoshop.com.tw/1776821651/goodsimg/0015/177/308/15177308_R_m.webp",
       "has_affiliate": false,
@@ -550,6 +550,30 @@
       "orig_url": "https://s.momoshop.com.tw/s/HL23iqoC"
     },
     {
+      "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
+      "price": 1284,
+      "market_price": 1599,
+      "list_price": 1599,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1599
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,284（驗證員 A browser.open 直驗 OG 價格、InStock；11/23~12/06 獨家 86 折，限時折後價 $1,284、促銷價 $1,494、市售價 $2,490；預購商品，預計 2026/12/09 出貨，每人限購 1 組）；PChome 同款同型號 IF9400 今日 $1,599（PChome 搜尋 API 直驗，昨日 $1,519 賣場已不在搜尋前列），現省 $315（-19.7%）。註：單一 also；寬楦男女款、黑白｜2026-12-04 also 更新（$1,519→$1,599）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13583471",
+      "image": "https://i2.momoshop.com.tw/1735362238/goodsimg/0013/583/471/13583471_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Avene 雅漾 B3彈力透亮精華霜 50ml(抗老乳霜)",
       "price": 1418,
       "market_price": 1739,
@@ -571,30 +595,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "幫寶適 極上守護 一級幫黏貼紙尿褲 4箱組",
-      "price": 3999,
-      "market_price": 4896,
-      "list_price": 5196,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        4896
-      ],
-      "category": "母嬰玩具",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 4 組 $3,999（本人 browser.open 直驗商品頁多組數方案、InStock；11/21~11/30 幫寶適限時獨家；1 組 $1,212（2026-12-01 今日直驗，檔期 12/01~12/12；PChome 1箱 M 62片x3包今日 $1,739，1組亦便宜 -30.3%，與 4箱組同一 listing 不另立一筆）、每組平均 $999）；PChome 黏貼型 4 箱組今日 $4,896（本人 curl JSON-LD 直驗、InStock，由 $5,196 再降 $300），現省 $897（-18.3%）。註：單一 also；momo 4 組方案可任選黏貼型 S-XL／拉拉褲／安睡褲，4 箱皆選黏貼型即與 PChome 黏貼型 4 箱組同規格，頁面品名未寫「極上守護」；蝦皮 P&G $7,316 為 11/13 舊價、今日未重驗不列入｜2026-11-29 新上架",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13060809",
-      "image": "https://i2.momoshop.com.tw/1794565435/goodsimg/0013/060/809/13060809_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-29",
       "expiring": false,
       "stockup": false
     },
@@ -693,6 +693,30 @@
       "stockup": false
     },
     {
+      "name": "幫寶適 極上守護 一級幫黏貼紙尿褲 4箱組",
+      "price": 4111,
+      "market_price": 4896,
+      "list_price": 4896,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        4896
+      ],
+      "category": "母嬰玩具",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 4 組 $4,111（驗證員 A browser.open 直驗商品頁多組數方案、InStock；12/01~12/12 幫寶適限時獨家；1 組 $1,212、2 組 $2,298、5 組 $5,222，每組平均 $1,027）；PChome 黏貼型 4 箱組今日 $4,896（驗證員 A curl JSON-LD 直驗商品頁 DAAO4K-1900I5MB3、InStock），現省 $785（-16.0%）。註：單一 also；momo 4 組方案可任選黏貼型 S-XL／拉拉褲／安睡褲，4 箱皆選黏貼型即與 PChome 黏貼型 4 箱組同規格｜2026-12-04 價格更新（$3,999→$4,111）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13060809",
+      "image": "https://i2.momoshop.com.tw/1794565435/goodsimg/0013/060/809/13060809_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Anker A1664 MagGo 超薄磁吸行動電源 10000mAh Qi2 30W",
       "price": 1590,
       "market_price": 1890,
@@ -737,30 +761,6 @@
       "affiliate_network": "momo點點賺",
       "recommended": false,
       "orig_url": "https://s.momoshop.com.tw/s/b4TuriSg"
-    },
-    {
-      "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
-      "price": 1284,
-      "market_price": 1519,
-      "list_price": 2490,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1519
-      ],
-      "category": "運動戶外",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $1,284（研究員 C browser.open 直驗 OG 價格、InStock；11/23~12/04 獨家 86 折，限時折後價 $1,284、促銷價 $1,494、市售價 $2,490；預購商品，預計 2026/12/07 出貨，每人限購 1 組）；PChome 同款同型號 IF9400 今日 $1,519（curl JSON-LD 直驗、InStock），現省 $235（-15.5%）。註：單一 also；寬楦男女款、黑白｜2026-12-02 新上架",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13583471",
-      "image": "https://i2.momoshop.com.tw/1735362238/goodsimg/0013/583/471/13583471_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-02",
-      "expiring": false,
-      "stockup": false
     },
     {
       "name": "【大家源】浴室起居兩用電暖器 TCY-860201（1200W、可壁掛／平放）",
@@ -903,6 +903,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Mobby 莫比 美國自然食-雞肉&米配方 貓糧 7.5kg",
+      "price": 1299,
+      "market_price": 1474,
+      "list_price": 1474,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1450,
+        1499
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "PChome 今日 $1,299（掃描員 B curl JSON-LD 直驗、offers.price 1299、InStock；主代理再驗一致）；PChome 另兩賣場同款同規格 7.5kg 雞肉＋米今日 $1,450／$1,499（curl JSON-LD 直驗、InStock；主代理再驗一致），平均 $1,474，現省 $175（-11.9%）。規格：美國自然食雞肉＋米配方、7.5kg。註：also 為 PChome 同平台另兩賣場、非跨平台；另 vocus 酷澎寵物文（2026-11-27）稱酷澎同款 $1,257，酷澎今日無法直驗（403／快取），若為真則本品非全網最低｜2026-12-04 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900HZZ9B",
+      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900HZZ9B/000007_1761214611.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-04",
       "expiring": false,
       "stockup": false
     },
@@ -1243,6 +1268,30 @@
       "affiliate_network": ""
     },
     {
+      "name": "ECO 艾可 Clean 天然環保 豆腐貓砂 7L X 6包",
+      "price": 768,
+      "market_price": 825,
+      "list_price": 825,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        825
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "PChome 今日 $768（掃描員 B curl JSON-LD 直驗、offers.price 768、InStock；主代理再驗一致）；PChome 另一賣場同款同規格 7L 6入組今日 $825（curl JSON-LD 直驗、InStock；主代理再驗一致），現省 $57（-6.9%）。規格：7L／約 2.8kg×6 包，可沖馬桶。註：單一 also，為 PChome 同平台另一賣場（依前例接受）；另 baliman 豆腐貓砂文（2026-11-24）稱同款 momo 限時優惠 $669，momo 商品頁今日無法直驗，若為真則本品非最低｜2026-12-04 新上架",
+      "url": "https://24h.pchome.com.tw/prod/QFAW7K-A900AP3ZB",
+      "image": "https://img.pchome.com.tw/cs/items/QFAW7KA900AP3ZB/000007_1687148852.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-04",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "MonPetit 貓倍麗 雙拼主食罐組 85g×24入",
       "price": 699,
       "market_price": 749,
@@ -1353,7 +1402,7 @@
       "category": "3C數位",
       "source": "momo",
       "seller": "momo購物網",
-      "note": "momo 今日 $27,500（本人 browser.open 直驗 OG 價格、InStock；11/16~11/30 限時爆殺折 $2,400，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900（本人 curl JSON-LD 直驗、InStock）、Apple 官價 $29,900，平均 $28,900，現省 $1,400（-4.8%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑五同款現省 $3,000 但無線上商品頁不計入比價｜2026-11-29 新上架",
+      "note": "momo 今日 $27,500（本人 browser.open 直驗 OG 價格、InStock；12/01~12/06 限時爆殺折 $2,400，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900（本人 curl JSON-LD 直驗、InStock）、Apple 官價 $29,900，平均 $28,900，現省 $1,400（-4.8%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑五同款現省 $3,000 但無線上商品頁不計入比價｜2026-11-29 新上架｜2026-12-04 檔期更新（12/01~12/06）",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15638415",
       "image": "https://i2.momoshop.com.tw/1787917549/goodsimg/0015/638/415/15638415_R_m.webp",
       "has_affiliate": false,
