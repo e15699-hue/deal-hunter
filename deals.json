@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:58",
+  "updated_at": "2026-12-07 11:13",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -173,31 +173,6 @@
       "stockup": false
     },
     {
-      "name": "【adidas 愛迪達】短袖上衣 女 亞規 POP ART T2 Q2 白 KC8604",
-      "price": 640,
-      "market_price": 1046,
-      "list_price": 1046,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1118,
-        974
-      ],
-      "category": "服飾鞋包",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日仍 $640（主代理 browser.open 直驗 OG 價格、InStock；11/23~12/06 獨家 86 折，今日最後一天，促銷價 $745、市售價 $1,490）；PChome 同款今日 $1,118／$974（主代理 curl JSON-LD 直驗、InStock），平均 $1,046，現省 $406（-38.8%）。規格：女款亞規、白色、短袖｜2026-12-06 also 更新（平均 $1,221→$1,046）；檔期今日 12/06 最後一天，下輪優先重驗",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15177308",
-      "image": "https://i1.momoshop.com.tw/1776821651/goodsimg/0015/177/308/15177308_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-25",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "Consofy 三層抽取式衛生紙 120抽x24包/串",
       "price": 345,
       "market_price": 559,
@@ -218,6 +193,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-05",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【adidas 愛迪達】短袖上衣 女 亞規 POP ART T2 Q2 白 KC8604",
+      "price": 655,
+      "market_price": 1058,
+      "list_price": 1058,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1118,
+        999
+      ],
+      "category": "服飾鞋包",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $655（主代理 browser.browse 直驗商品頁、M／XL 可選，預計 2026/12/08 出貨；昨日 $640，漲 $15；12/07~12/09 雙12盛典下殺88折，促銷價 $745、市售價 $1,490，舊 11/23~12/06 獨家 86 折檔期結束、新檔期接上）；PChome 同款今日 $1,118／$999（掃描員 curl JSON-LD 直驗、InStock），平均 $1,058，現省 $403（-38.1%）。規格：女款亞規、白色、短袖｜2026-12-07 價格更新（$640→$655，平均 $1,046→$1,058）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15177308",
+      "image": "https://i1.momoshop.com.tw/1776821651/goodsimg/0015/177/308/15177308_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-25",
       "expiring": false,
       "stockup": false
     },
@@ -562,31 +562,6 @@
       "stockup": false
     },
     {
-      "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
-      "price": 1284,
-      "market_price": 1654,
-      "list_price": 1654,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1519,
-        1790
-      ],
-      "category": "運動戶外",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $1,284（掃描員 browser.open 直驗 OG 價格、InStock；11/23~12/06 獨家 86 折，今日最後一天，促銷價 $1,494、市售價 $2,490；預購，預計 2026/12/09 出貨，每人限購 1 組）；PChome 同款同型號 IF9400 今日 $1,519／$1,790（主代理 curl JSON-LD 直驗、InStock），平均 $1,654，現省 $370（-22.4%）。註：寬楦男女款、黑白｜2026-12-06 also 更新（單一 $1,599→2 筆平均 $1,654）；檔期今日 12/06 最後一天，下輪優先重驗",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13583471",
-      "image": "https://i2.momoshop.com.tw/1735362238/goodsimg/0013/583/471/13583471_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-02",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "【LEGO 樂高】DC超級英雄系列 76332 《蝙蝠俠》蝙蝠車 (超級英雄玩具 玩具車 玩具 積木)",
       "price": 734,
       "market_price": 944,
@@ -653,6 +628,31 @@
       "affiliate_network": "momo點點賺",
       "recommended": false,
       "orig_url": "https://s.momoshop.com.tw/s/HL23iqoC"
+    },
+    {
+      "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
+      "price": 1314,
+      "market_price": 1654,
+      "list_price": 1654,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1519,
+        1790
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,314（主代理 browser.browse 直驗商品頁、預購，UK6／UK9 可選，預計 2026/12/10 出貨；昨日 $1,284，漲 $30；12/07~12/09 雙12盛典下殺88折，促銷價 $1,494、市售價 $2,490，舊檔期結束、新檔期接上，每人限購 1 組）；PChome 同款同型號 IF9400 今日 $1,519／$1,790（掃描員 curl JSON-LD 直驗、InStock，與昨日相同），平均 $1,654，現省 $340（-20.6%）。註：寬楦男女款、黑白｜2026-12-07 價格更新（$1,284→$1,314，平均不變 $1,654）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13583471",
+      "image": "https://i2.momoshop.com.tw/1735362238/goodsimg/0013/583/471/13583471_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "Avene 雅漾 B3彈力透亮精華霜 50ml(抗老乳霜)",
@@ -892,6 +892,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-03",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "SONY 索尼 WF-1000XM6 旗艦真無線藍牙耳機 (公司貨 保固 12+6 個月)",
+      "price": 6800,
+      "market_price": 7990,
+      "list_price": 7990,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        7990,
+        7990
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $6,800（掃描員 C curl JSON-LD 直驗、InStock；主代理再驗一致）；momo 同款 $7,990（掃描員 C browser.open momo 商品頁 i_code=14992508 直驗 OG／InStock）、Yahoo 同款 $7,990（掃描員 C curl JSON-LD 直驗；主代理再驗一致，gdid 11997235、InStock），平均 $7,990，現省 $1,190（-14.9%）。註：Yahoo 搜尋頁另有「特殺 6611」活動標註，但商品頁 JSON-LD 為 7990 且無 6611 字樣，該活動價須符合指定活動條件、非架上實售價，不採計｜2026-12-07 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DYAQFN-A900K7US9",
+      "image": "https://img.pchome.com.tw/cs/items/DYAQFNA900K7US9/000001_1783994299.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-07",
       "expiring": false,
       "stockup": false
     },
@@ -1295,6 +1320,30 @@
       "stockup": false
     },
     {
+      "name": "Samsung 三星 65型QLED 4K APPLE認證 AI微邊框智慧液晶螢幕顯示器 含環繞藍牙家庭劇院聲霸 65Q7F (QA65Q7FAAXXZW)",
+      "price": 19111,
+      "market_price": 21111,
+      "list_price": 21111,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        21111
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $19,111（掃描員 C curl JSON-LD 直驗、InStock；主代理再驗一致；Cool3c 2026-12-03 報導亦確認同價含聲霸）；Yahoo 同款裸機 $21,111（掃描員 C curl JSON-LD 直驗；主代理再驗一致，gdid 11634872、InStock），現省 $2,000（-9.5%）。註：單一 also（依前例接受）；momo 同款 $23,111 為家電記比價頁引用價、今日 momo 搜尋已無 65Q7F 上架，非商品頁直驗，不列入 also；PChome 此價含環繞藍牙家庭劇院聲霸（Yahoo 為裸機價），實際價值更高；另可登記送 12% P幣（PChome 1212年終盛典，檔期至 12/14）｜2026-12-07 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DPADEW-A900J54YI",
+      "image": "https://img.pchome.com.tw/cs/items/DPADEWA900J54YI/000001_1795165659.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-07",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ZOJIRUSHI 象印 吊環大容量不銹鋼真空隨行杯 720ml SX-LA72H",
       "price": 1088,
       "market_price": 1188,
@@ -1315,6 +1364,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-05",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "GOO.N 大王 紙尿布 輕薄舒爽系列 褲型箱購 (M-XXXL／4包)",
+      "price": 1211,
+      "market_price": 1319,
+      "list_price": 1319,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1319
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $1,211（掃描員 B curl JSON-LD 直驗、InStock；主代理再驗一致；PChome 自家定價 $1,800）；大樹健康購物網同款同規格（M-XXXL 任選、4包箱購）$1,319，來源為 BALIMAN 比較文 2026/11 查價（該文 PChome 價 $1,211 與今日實售價一致，佐證查價準確），大樹品牌列表頁今日以 browser.open 抓取無商品網格、無法直驗大樹商品頁；momo／蝦皮／Yahoo 均查無同款同規格公開價，第二家 also 遍尋不著，故以單一 also 呈報（依前例接受），現省 $108（-8.2%）。規格：M 56片×4／L 46片×4／XL 42片×4／XXL 36片×4／XXXL 26片×4，泰國製，原廠正貨（正隆代理）；127 則評價 5.0 星；母嬰玩具連續 5 天以來首筆合格｜2026-12-07 新上架",
+      "url": "https://24h.pchome.com.tw/prod/DAAO6C-A900GKCE3",
+      "image": "https://img.pchome.com.tw/cs/items/DAAO6CA900GKCE3/000001_1749782544.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-07",
       "expiring": false,
       "stockup": false
     },
@@ -1658,7 +1731,7 @@
       "category": "3C數位",
       "source": "momo",
       "seller": "momo購物網",
-      "note": "momo 今日 $27,500（主代理 browser.open 直驗 OG 價格、InStock；12/01~12/06 限時爆殺折 $2,400，今日最後一天，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900／$29,664（主代理 curl JSON-LD 直驗、InStock），平均 $28,782，現省 $1,282（-4.5%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑色購物節同款賣場價 $25,699（11/29~12/06，今日最後一天）比主價低 $1,801，但須會員親赴賣場、無線上商品頁，不列入比價；線上通路平均仍高於主價｜2026-12-06 also 更新（$27,900／$29,900→$27,900／$29,664）；檔期今日 12/06 最後一天，下輪優先重驗",
+      "note": "momo 今日 $27,500（主代理 browser.browse 直驗商品頁、InStock；與昨日相同；12/07~12/12 限時爆殺折 $2,400 接上，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900／$29,664（掃描員 curl JSON-LD 直驗、InStock，與昨日相同），平均 $28,782，現省 $1,282（-4.5%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑色購物節賣場價 $25,699 檔期 11/29~12/06 已結束，須會員親赴賣場、無線上商品頁，不列入比價；線上通路平均仍高於主價｜2026-12-07 note 更新（新檔期 12/07~12/12 接上，價格／also 不變）",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15638415",
       "image": "https://i2.momoshop.com.tw/1787917549/goodsimg/0015/638/415/15638415_R_m.webp",
       "has_affiliate": false,
@@ -1690,52 +1763,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-28",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "📦 白蘭 特談組動力配方洗碗精 2.8kg 4入組（歷史低點！）",
-      "price": 555,
-      "market_price": 577,
-      "list_price": 780,
-      "benchmark_n": 5,
-      "benchmark_src": "history_avg",
-      "also_prices": [],
-      "category": "食品日用",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $555（主代理 browser.open 直驗 OG 價格、InStock，促銷價 $555、市售價 $780；昨日 $539 已漲 $16）；歷史均價 $577，仍便宜 -3.8%｜2026-12-01 價格更新（$539→$555）",
-      "url": "https://www.momoshop.com.tw/product/13188467",
-      "image": "https://i3.momoshop.com.tw/1793784506/goodsimg/0013/188/467/13188467_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "orig_url": "https://www.momoshop.com.tw/product/13188467",
-      "stockup": true,
-      "found_at": "2026-11-05"
-    },
-    {
-      "name": "TOMA-PRO 優格 經典系列狗飼料 7kg（幼犬／成犬／高齡五款任選）",
-      "price": 1134,
-      "market_price": 1162,
-      "list_price": 1350,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1162,
-        1162
-      ],
-      "category": "寵物生活",
-      "source": "Yahoo購物中心",
-      "seller": "寵物宇宙官方旗艦店",
-      "note": "Yahoo 今日 $1,134（瀏覽器實開商品頁、活動折後價、原價 $1,350，寵物宇宙官方旗艦店、Yahoo自營標示、購買按鈕可點）；momo 今日漲至 $1,162（browser.open 直驗、InStock，11/18~11/23 下殺已結束）、PChome 同款今日 $1,162（搜尋 API 直驗），平均 $1,162，現省 $28（-2.4%）。註：主價改為最便宜的 Yahoo；取消站長推薦（折扣已非全站前二）",
-      "url": "https://tw.buy.yahoo.com/gdsale/TOMA-PRO-優格-經典系列-犬飼料-7公斤-8403380.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/3422c6f584-Gd-8403380.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-20",
       "expiring": false,
       "stockup": false
     },
