@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 11:10",
+  "updated_at": "2026-12-09 11:12",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -42,7 +42,7 @@
       "category": "家電",
       "source": "PChome 24h",
       "seller": "PChome 24h購物",
-      "note": "PChome 今日 $2,212（驗證員 A curl JSON-LD 直驗、InStock；雙11限定破盤價檔期至 11/16 已過期，原 $2,111 微漲 $101）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多，12/03 驗證值，今日未重驗），平均 $8,830，現省 $6,618（-74.9%）。註：檔期已過且微漲，但仍遠低於對照價，依「失效或已不比對照價便宜才下架」保留並更新價格｜2026-12-04 價格更新（$2,111→$2,212）｜2026-12-08 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 今日確認，ETMall 今日無法直驗，折扣維持 -74.9%",
+      "note": "PChome 今日 $2,212（驗證員 A curl JSON-LD 直驗、InStock；雙11限定破盤價檔期至 11/16 已過期，原 $2,111 微漲 $101）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多，12/03 驗證值，今日未重驗），平均 $8,830，現省 $6,618（-74.9%）。註：檔期已過且微漲，但仍遠低於對照價，依「失效或已不比對照價便宜才下架」保留並更新價格｜2026-12-04 價格更新（$2,111→$2,212）｜2026-12-08 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 今日確認，ETMall 今日無法直驗，折扣維持 -74.9%｜2026-12-09 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 為 12/08 值；ETMall 今日確認已下架（頁面「暫時下架或已無法銷售」），不得再列為 also 來源；also 平均 $8,830 不變，折扣維持 -74.9%",
       "url": "https://24h.pchome.com.tw/prod/DMAGO0-A900KFABW",
       "image": "https://img.pchome.com.tw/cs/items/DMAGO0A900KFABW/000001_1793332468.jpg",
       "has_affiliate": false,
@@ -604,6 +604,31 @@
       "orig_url": "https://s.momoshop.com.tw/s/HL23iqoC"
     },
     {
+      "name": "LEGO 樂高 極速賽車系列 77254 Ferrari SF90 XX Stradale 跑車",
+      "price": 571,
+      "market_price": 720,
+      "list_price": 879,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        615,
+        826
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $571（抽查員 D＋複驗員 B curl JSON-LD 直驗、InStock；由 $615 降 $44；圖片已驗 200）；momo $615、Yahoo $826（先前驗證值，今日未重驗；酷澎追蹤價今日 $615 佐證），平均 $720，現省 $149（-20.7%）。註：官方定價 $879｜2026-12-09 價格更新（$615→$571）",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ05-A900JJZEC",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ05A900JJZEC/000001_1765857387.jpg?width=480",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-06",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
       "price": 1314,
       "market_price": 1654,
@@ -893,31 +918,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-30",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "LEGO 樂高 極速賽車系列 77254 Ferrari SF90 XX Stradale 跑車",
-      "price": 615,
-      "market_price": 720,
-      "list_price": 879,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        615,
-        826
-      ],
-      "category": "母嬰玩具",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "PChome 今日 $615（抽查員 D curl JSON-LD 直驗、InStock；由 $597 漲 $18；圖片已驗 200）；momo $615、Yahoo $826（舊值，今日未重驗），平均 $720，現省 $105（-14.6%）。註：官方定價 $879｜2026-12-08 價格更新（$597→$615）",
-      "url": "https://24h.pchome.com.tw/prod/DEDJ05-A900JJZEC",
-      "image": "https://img.pchome.com.tw/cs/items/DEDJ05A900JJZEC/000001_1765857387.jpg?width=480",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-06",
       "expiring": false,
       "stockup": false
     },
@@ -1347,6 +1347,31 @@
       "stockup": false
     },
     {
+      "name": "Skechers 慢跑鞋 Go Run Supersonic Max 女鞋 白 黃 厚底 緩衝 弧形大底 172086WLBY",
+      "price": 1890,
+      "market_price": 2090,
+      "list_price": 2090,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2090,
+        2090
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價：2026-12-09 curl Yahoo 商品頁 200，JSON-LD Offer price 1,890 TWD、InStock；momo $2,090（browser.open 商品頁 OG price 直驗，促銷價 2,090、市售價 3,190）；ETMall $2,090（瀏覽器實開搜尋頁直驗，商品頁 https://www.etmall.com.tw/i/7762364）。平均對照價 $2,090，現省 $200（-9.6%）。圖片 curl HEAD 200 image/jpeg。Yahoo購物中心平台直營。註：飛比另列 momo $1,922 為舊快取不採用；friDay $2,090 僅飛比列載未採計｜2026-12-09 新上架",
+      "url": "https://tw.buy.yahoo.com/gdsale/Skechers-%E6%85%A2%E8%B7%91%E9%9E%8B-Go-11679214.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/5110A90F16-SP-20469200.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-09",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Samsung 三星 65型QLED 4K APPLE認證 AI微邊框智慧液晶螢幕顯示器 含環繞藍牙家庭劇院聲霸 65Q7F (QA65Q7FAAXXZW)",
       "price": 19111,
       "market_price": 21111,
@@ -1367,6 +1392,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-07",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "adidas 愛迪達 輕量波紋瑜珈墊-8mm",
+      "price": 737,
+      "market_price": 812,
+      "list_price": 812,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        828,
+        795
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價：2026-12-09 curl Yahoo 商品頁 200，JSON-LD Offer price 737 TWD、InStock；momo $828（browser.open 商品頁 OG price 直驗，促銷價 828、市售價 1,380）；ETMall $795（瀏覽器實開搜尋頁直驗，商品頁 https://www.etmall.com.tw/i/4242941）。平均對照價 $812，現省 $75（-9.2%）。圖片 curl HEAD 200 image/jpeg。Yahoo購物中心平台直營｜2026-12-09 新上架",
+      "url": "https://tw.buy.yahoo.com/gdsale/Adidas-Yoga-%E8%BC%95%E9%87%8F%E6%B3%A2%E7%B4%8B%E7%91%9C%E7%8F%88%E5%A2%8A-8mm-%E5%85%B1-8218313.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/c235a16873-Gd-8218313.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-09",
       "expiring": false,
       "stockup": false
     },
