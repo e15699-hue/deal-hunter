@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:12",
+  "updated_at": "2026-12-10 11:25",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -42,7 +42,7 @@
       "category": "家電",
       "source": "PChome 24h",
       "seller": "PChome 24h購物",
-      "note": "PChome 今日 $2,212（驗證員 A curl JSON-LD 直驗、InStock；雙11限定破盤價檔期至 11/16 已過期，原 $2,111 微漲 $101）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多，12/03 驗證值，今日未重驗），平均 $8,830，現省 $6,618（-74.9%）。註：檔期已過且微漲，但仍遠低於對照價，依「失效或已不比對照價便宜才下架」保留並更新價格｜2026-12-04 價格更新（$2,111→$2,212）｜2026-12-08 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 今日確認，ETMall 今日無法直驗，折扣維持 -74.9%｜2026-12-09 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 為 12/08 值；ETMall 今日確認已下架（頁面「暫時下架或已無法銷售」），不得再列為 also 來源；also 平均 $8,830 不變，折扣維持 -74.9%",
+      "note": "PChome 今日 $2,212（驗證員 A curl JSON-LD 直驗、InStock；雙11限定破盤價檔期至 11/16 已過期，原 $2,111 微漲 $101）；其他賣場 $8,999／$8,980／$8,980／$9,190／$7,999（好市多，12/03 驗證值，今日未重驗），平均 $8,830，現省 $6,618（-74.9%）。註：檔期已過且微漲，但仍遠低於對照價，依「失效或已不比對照價便宜才下架」保留並更新價格｜2026-12-04 價格更新（$2,111→$2,212）｜2026-12-08 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 今日確認，ETMall 今日無法直驗，折扣維持 -74.9%｜2026-12-09 再驗：主價 $2,212 不變（複驗員 B curl JSON-LD 直驗、InStock）；momo $7,999 為 12/08 值；ETMall 今日確認已下架（頁面「暫時下架或已無法銷售」），不得再列為 also 來源；also 平均 $8,830 不變，折扣維持 -74.9%｜2026-12-10 再驗：主價 $2,212 不變（複驗員 B＋抽查員 D curl JSON-LD 直驗、InStock；品名現為「雙12限定」，檔期結束後再查）；momo $7,999 今日商品頁直驗確認、在售（12/08 值延續）；also 平均 $8,830 不變，折扣維持 -74.9%",
       "url": "https://24h.pchome.com.tw/prod/DMAGO0-A900KFABW",
       "image": "https://img.pchome.com.tw/cs/items/DMAGO0A900KFABW/000001_1793332468.jpg",
       "has_affiliate": false,
@@ -583,6 +583,30 @@
       "stockup": false
     },
     {
+      "name": "Maison Margiela 淡香水 100ml 任選 (溫暖壁爐/泡泡浴/航行物語/沙灘漫步/爵士俱樂部)★禮物/送禮推薦(國際航空版)",
+      "price": 2099,
+      "market_price": 2660,
+      "list_price": 5600,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2660
+      ],
+      "category": "美妝保養",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價：2026-12-10 複驗員 B curl PChome 商品頁 JSON-LD 直驗 $2,099、InStock；also：Yahoo 多款任選 $2,660（主代理 curl JSON-LD 直驗、InStock；舊 also $2,139 來源不明、今日無法重驗，改列今日直驗價）。平均對照價 $2,660，現省 $561（-21.1%）。PChome 24h 平台直營｜2026-12-10 also 更新（$2,139→$2,660）",
+      "url": "https://24h.pchome.com.tw/prod/DDAHMV-A900JV6QL",
+      "image": "https://img.pchome.com.tw/cs/items/DDAHMVA900JV6QL/000001_1774957551.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "愛戀花草 卡皮巴拉藍芽音響喇叭",
       "price": 709,
       "market_price": 898,
@@ -748,6 +772,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-05",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Dyson Spot+Scrub Ai RB05 掃拖機器人",
+      "price": 17900,
+      "market_price": 21400,
+      "list_price": 21400,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        21900,
+        20900
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $17,900（curl JSON-LD 直驗、InStock；11/13 價 $17,911 已微降 $11）；恆隆行官網 $21,900（curl JSON-LD 直驗、InStock）、燦坤 $20,900（curl JSON-LD 直驗；搜尋結果 OG 曾列 $24,900，以今日 JSON-LD 為準），兩家平均 $21,400，折扣約 -16.4%。原價 $29,900。｜主代理 2026-12-10 複驗：PChome $17,900 curl JSON-LD 直驗、InStock、圖片 200；恆隆行 $21,900（搜尋頁 Product Offer 21900＋頁面 21900×7）、燦坤 $20,900（curl JSON-LD）皆今日再驗。2026-12-10 新上架（pending 轉正）",
+      "url": "https://24h.pchome.com.tw/prod/DMBL2X-A900JUBGO",
+      "image": "https://img.pchome.com.tw/cs/items/DMBL2XA900JUBGO/000007_1793356823.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-10",
       "expiring": false,
       "stockup": false
     },
@@ -1169,6 +1218,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "LocknLock 樂扣樂扣藍莓慕斯耐熱玻璃保鮮盒 1520ml/長方形",
+      "price": 329,
+      "market_price": 369,
+      "list_price": 369,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        369,
+        369
+      ],
+      "category": "居家生活",
+      "source": "momo購物網",
+      "seller": "momo購物網（mo店+）",
+      "note": "主價：2026-12-10 browser.open momo 商品頁（TP00071080000842，mo店+）促銷價 329 元。also：PChome 24h $369（2026-12-10 curl 商品頁 DEBM1U-A900ICHXO，JSON-LD Offer price 369、InStock）、momo官方直營 $369（2026-12-10 browser.open 商品頁 i_code=13858662，OG price 369、in stock，市售價 599）。平均對照價 $369，現省 $40（-10.8%）。圖片 curl HEAD 200 image/jpeg（附 Referer）。同規格型號 LLG404BLU。｜主代理 2026-12-10 複驗：momo 主價 $329 browser.open 直驗、PChome $369 curl JSON-LD 直驗、圖片 curl HEAD 200。註：飛比另列酷澎 $230，今日 curl／browser.open 皆 403 無法直驗，未採計；若日後證實將重審。2026-12-10 新上架",
+      "url": "https://www.momoshop.com.tw/TP/TP0007108/goodsDetail/TP00071080000842",
+      "image": "https://i7.momoshop.com.tw/1775250803/goodsimg/TP000/7108/0000/842/TP00071080000842_R_m.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-10",
       "expiring": false,
       "stockup": false
     },
@@ -1843,26 +1917,6 @@
       "found_at": "2026-11-29",
       "expiring": false,
       "stockup": false
-    },
-    {
-      "name": "Maison Margiela 淡香水 100ml 任選 (溫暖壁爐/泡泡浴/航行物語/沙灘漫步/爵士俱樂部)★禮物/送禮推薦(國際航空版)",
-      "price": 2099,
-      "market_price": 2139,
-      "list_price": 5600,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        2139
-      ],
-      "category": "美妝保養",
-      "source": "PChome 24h",
-      "seller": "PChome 24h",
-      "note": "周年慶38折，多款香味任選",
-      "url": "https://24h.pchome.com.tw/prod/DDAHMV-A900JV6QL",
-      "image": "https://img.pchome.com.tw/cs/items/DDAHMVA900JV6QL/000001_1774957551.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false
     }
   ]
 }
