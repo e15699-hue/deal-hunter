@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 11:25",
+  "updated_at": "2026-12-11 11:23",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -1173,6 +1173,31 @@
       "stockup": false
     },
     {
+      "name": "Oral-B 歐樂B iO9 微磁電動牙刷（黑／白）",
+      "price": 7990,
+      "market_price": 9002,
+      "list_price": 9002,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        8112,
+        9891
+      ],
+      "category": "3C數位",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價：2026-12-11 瀏覽器直驗 momo 商品頁（品號 8077910）促銷價 7,990 元、市售價 16,990 元、InStock、黑／白兩色可選、2 年保固。also：PChome 24h $8,112（2026-12-11 curl 商品頁 JSON-LD 直驗、InStock）、Yahoo $9,891（2026-12-11 curl JSON-LD 直驗、InStock）。平均對照價 $9,002，現省 $1,012（-11.2%）。圖片 browser.open OG 200 image/webp。2026-12-11 新上架（pending 轉正）",
+      "url": "https://www.momoshop.com.tw/product/8077910",
+      "image": "https://i2.momoshop.com.tw/1793957283/goodsimg/0008/077/910/8077910_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-11",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Dyson V12 Detect Slim Fluffy SV46 吸塵器",
       "price": 15900,
       "market_price": 17900,
@@ -1235,7 +1260,7 @@
       "category": "居家生活",
       "source": "momo購物網",
       "seller": "momo購物網（mo店+）",
-      "note": "主價：2026-12-10 browser.open momo 商品頁（TP00071080000842，mo店+）促銷價 329 元。also：PChome 24h $369（2026-12-10 curl 商品頁 DEBM1U-A900ICHXO，JSON-LD Offer price 369、InStock）、momo官方直營 $369（2026-12-10 browser.open 商品頁 i_code=13858662，OG price 369、in stock，市售價 599）。平均對照價 $369，現省 $40（-10.8%）。圖片 curl HEAD 200 image/jpeg（附 Referer）。同規格型號 LLG404BLU。｜主代理 2026-12-10 複驗：momo 主價 $329 browser.open 直驗、PChome $369 curl JSON-LD 直驗、圖片 curl HEAD 200。註：飛比另列酷澎 $230，今日 curl／browser.open 皆 403 無法直驗，未採計；若日後證實將重審。2026-12-10 新上架",
+      "note": "主價：2026-12-10 browser.open momo 商品頁（TP00071080000842，mo店+）促銷價 329 元。also：PChome 24h $369（2026-12-10 curl 商品頁 DEBM1U-A900ICHXO，JSON-LD Offer price 369、InStock）、momo官方直營 $369（2026-12-10 browser.open 商品頁 i_code=13858662，OG price 369、in stock，市售價 599）。平均對照價 $369，現省 $40（-10.8%）。圖片 curl HEAD 200 image/jpeg（附 Referer）。同規格型號 LLG404BLU。｜主代理 2026-12-10 複驗：momo 主價 $329 browser.open 直驗、PChome $369 curl JSON-LD 直驗、圖片 curl HEAD 200。註：飛比另列酷澎 $230，今日 curl／browser.open 皆 403 無法直驗，未採計；若日後證實將重審。2026-12-10 新上架｜2026-12-11 再驗：主價 $329／also 平均 $369 不變；飛比酷澎 $146 線索今日瀏覽器站內搜尋（品名＋型號 LLG404BLU＋品牌篩選＋Google site 搜尋）皆找不到 1520ml 獨立商品頁，未證實、不採計，保留上架；同系列僅 1040ml $190／800ml $185 在售。",
       "url": "https://www.momoshop.com.tw/TP/TP0007108/goodsDetail/TP00071080000842",
       "image": "https://i7.momoshop.com.tw/1775250803/goodsimg/TP000/7108/0000/842/TP00071080000842_R_m.jpg",
       "has_affiliate": false,
