@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:23",
+  "updated_at": "2026-12-12 11:10",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -170,6 +170,31 @@
       "flash": false,
       "found_at": "2026-11-25",
       "expiring": true,
+      "stockup": false
+    },
+    {
+      "name": "ECOVACS 科沃斯 T80 OMNI 滾筒活水洗地機器人(邊洗邊拖/16倍壓強/無縫貼邊)",
+      "price": 9999,
+      "market_price": 16574,
+      "list_price": 16575,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        16150,
+        16999
+      ],
+      "category": "家電",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-12 複核（C）：主價 PChome 今日 $9,999（curl 商品頁 DMBL0L-A900KBVKI JSON-LD 直驗、InStock；圖片 HEAD 200 image/jpeg）。also：Yahoo $16,150（gdid 11812546，curl JSON-LD、InStock）、樂天 $16,999（樂天搜尋頁 JSON-LD 明確同款全名「ECOVACS 科沃斯 T80 OMNI 全新一代滾筒活水洗地掃拖機器人(邊洗邊拖/16倍壓強/無縫貼邊)」、InStock）；also 平均 $16,575，主價低約 39.7%。補齊昨日缺的第 2 家 also。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://24h.pchome.com.tw/prod/DMBL0L-A900KBVKI",
+      "image": "https://img.pchome.com.tw/cs/items/DMBL0LA900KBVKI/000007_1786513815.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
       "stockup": false
     },
     {
@@ -727,6 +752,31 @@
       "stockup": false
     },
     {
+      "name": "妙管家抗菌洗衣精 補充包 2000g",
+      "price": 59,
+      "market_price": 72,
+      "list_price": 73,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        65,
+        80
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-12 複核（C）：主價改 PChome 今日 $59（curl 商品頁 DAAK1Z-A900GODA6 JSON-LD 直驗、抗菌補充包 2000g、InStock；圖片 HEAD 200 image/jpeg；pending 原蝦皮直營 $59 無商品頁 URL）。also：Yahoo $65（gdid 11023176，curl JSON-LD、InStock）、樂天 $80（樂天搜尋頁 JSON-LD 明確同款「妙管家 濃縮洗衣精 抗菌 補充包/2000g」、InStock）；also 平均 $72.5，主價低約 18.6%。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://24h.pchome.com.tw/prod/DAAK1Z-A900GODA6",
+      "image": "https://img.pchome.com.tw/cs/items/DAAK1ZA900GODA6/000001_1695200201.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "LEGO 樂高 Botanicals 快樂植物 10349",
       "price": 551,
       "market_price": 670,
@@ -747,6 +797,31 @@
       "affiliate_network": "",
       "recommended": false,
       "orig_url": "https://www.momoshop.com.tw/product/15698480"
+    },
+    {
+      "name": "芝初 8 倍細高鈣黑芝麻粉 380g",
+      "price": 289,
+      "market_price": 349,
+      "list_price": 349,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        299,
+        399
+      ],
+      "category": "食品日用",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-12 複核（C）：主價改 Yahoo 今日 $289（curl 商品頁 gdid 11092158 JSON-LD 直驗、380g 罐裝、InStock；圖片 HEAD 200 image/jpeg；pending 原蝦皮 $299 無商品頁 URL）。also：PChome $299（DBAH0B-A900K1GEM，curl JSON-LD、InStock）、樂天杏一 $399（樂天搜尋頁 JSON-LD 明確同款「SesaONE 芝初 8倍細高鈣黑芝麻粉 (380g/罐)【杏一】」、InStock）；also 平均 $349，主價低約 17.2%。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11092158",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/22e739d854-Gd-9203290.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "【Medicube】AGE-R Booster Pro X2 多功能美容儀 官方直營 張員瑛",
@@ -1520,6 +1595,56 @@
       "stockup": false
     },
     {
+      "name": "Laifen 徠芬 SE2 高速吹風機",
+      "price": 2871,
+      "market_price": 3140,
+      "list_price": 3140,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3190,
+        3090
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-12 複核（C）：主價改 Yahoo 今日 $2,871（curl 商品頁 gdid 12123177 JSON-LD 直驗、SE2 附吹嘴、InStock；圖片 HEAD 200 image/jpeg；pending 原 momo $2,990 無商品頁 URL 未直驗）。also：PChome $3,190（DMAHE7-A900KM3U5，curl JSON-LD、InStock）、樂天 $3,090（樂天搜尋頁 JSON-LD 明確同款「Laifen 徠芬 高速負離子吹風機 SE2 黑色」、InStock）；also 平均 $3,140，主價低約 8.6%。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12123177",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/58456AA90E-SP-22802529.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "小米 Xiaomi Buds 5 真無線藍牙耳機",
+      "price": 2190,
+      "market_price": 2392,
+      "list_price": 2393,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2190,
+        2595
+      ],
+      "category": "3C數位",
+      "source": "momo購物網",
+      "seller": "小米官方旗艦館（momo）",
+      "note": "2026-12-12 複核（C）：主價 momo 小米官方旗艦館今日直驗（browser.open 商品頁 i_code=13284774，OG 限時折後價 $2,190、滿1件折805、InStock；圖片 HEAD 200 image/webp）。also：PChome $2,190（DYANCF-A900HOR1Y，curl JSON-LD、InStock，同價）、Yahoo 小米官方旗艦館 $2,595（gdid 11790537，curl JSON-LD、InStock）；also 平均 $2,393，主價低約 8.5%。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13284774",
+      "image": "https://i2.momoshop.com.tw/1792498033/goodsimg/0013/284/774/13284774_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ZOJIRUSHI 象印 吊環大容量不銹鋼真空隨行杯 720ml SX-LA72H",
       "price": 1088,
       "market_price": 1188,
@@ -1767,6 +1892,31 @@
       "stockup": false
     },
     {
+      "name": "Philips 飛利浦 奈米級空氣清淨機 AC2936（適用17坪）",
+      "price": 6639,
+      "market_price": 7120,
+      "list_price": 7120,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        7600,
+        6639
+      ],
+      "category": "家電",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-12 複核（C）：主價 momo 今日直驗（browser.open 商品頁 i_code=11720383，OG 限時折後價 $6,639、12/11~12/14 滿1件83折、促銷價 $7,999、InStock；圖片 HEAD 200 image/webp）。also：Yahoo $7,600（gdid 10715121，curl JSON-LD、InStock）、PChome $6,639（DMAC2O-A900GH5RL，curl JSON-LD、InStock，同價）；also 平均 $7,120，主價低約 6.7%。昨日酷澎 $7,099 線索今日已高於主價且酷澎 curl 403 未直驗，不影響主價為已驗證最低。｜2026-12-12 新上架（pending 轉正，主代理親驗主價）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11720383",
+      "image": "https://i2.momoshop.com.tw/1796094399/goodsimg/0011/720/383/11720383_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-12",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "MonPetit 貓倍麗 雙拼主食罐組 85g×24入",
       "price": 699,
       "market_price": 749,
@@ -1836,31 +1986,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-01",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "adidas Originals Samba OG B75807（黑／白）",
-      "price": 2549,
-      "market_price": 2719,
-      "list_price": 2719,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        2619,
-        2819
-      ],
-      "category": "服飾鞋包",
-      "source": "Yahoo購物中心",
-      "seller": "Yahoo購物中心",
-      "note": "Yahoo 今日 $2,549（掃描員 C curl JSON-LD 直驗、InStock；主代理再驗一致；賣場為 adidas 官方旗艦）；PChome 同款今日 $2,619、Yahoo 另一家 $2,819（主代理 curl JSON-LD 直驗、InStock），平均 $2,719，現省 $170（-6.3%）。註：Yahoo 第三家 $3,316 缺貨不計；單一型號單一配色 B75807 黑／白｜2026-12-06 新上架",
-      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11079590",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/2888ca0366-Gd-11079590.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-06",
       "expiring": false,
       "stockup": false
     },
