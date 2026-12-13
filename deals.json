@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:10",
+  "updated_at": "2026-12-13 11:28",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -514,26 +514,29 @@
       "stockup": false
     },
     {
-      "name": "【NEW STAR】後背包 簡約機能防水多口袋收納筆電包包 男 女 男包 BK298(大容量 電腦包)",
-      "price": 1119,
-      "market_price": 1449,
-      "list_price": 4199,
+      "name": "廣源良 菜瓜水 180ml 新配方",
+      "price": 149,
+      "market_price": 194,
+      "list_price": 194,
       "benchmark_n": 3,
       "benchmark_src": "avg_others",
       "also_prices": [
-        1399,
-        1499
+        188,
+        199
       ],
-      "category": "服飾鞋包",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 11/10~11/11 雙雙高峰限定 8 折，今日直驗 $1,119（昨 $1,147，再降）；其他賣場 $1,399／$1,499，平均 $1,449，現省 $330（-22.8%）",
-      "url": "https://s.momoshop.com.tw/s/hbi3RgPL",
-      "image": "https://i1.momoshop.com.tw/1791969912/goodsimg/0011/063/249/11063249_R_m.webp",
-      "has_affiliate": true,
-      "affiliate_network": "momo點點賺",
+      "category": "美妝保養",
+      "source": "康是美網購eShop",
+      "seller": "康是美網購eShop（官方通路）",
+      "note": "2026-12-13 主價康是美官方網購 $149（curl 商品頁 SalePage/3685667 JSON-LD price 149.00、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：Yahoo購物中心小三美日 $188（curl JSON-LD、InStock）、PChome 24h $199（curl JSON-LD DDABN1-A900K8YIG、InStock），平均 $194，現省 $45（-23.0%），主價為已驗證最低。化妝品官方通路。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/3685667",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/3685667/0/639322383091370000?v=1",
+      "has_affiliate": false,
+      "affiliate_network": "",
       "recommended": false,
-      "orig_url": "https://s.momoshop.com.tw/s/hbi3RgPL"
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "TESCOM 官方直營 速乾修護離子吹風機 TD980TW（黑色）",
@@ -653,6 +656,31 @@
       "orig_url": "https://s.momoshop.com.tw/s/HL23iqoC"
     },
     {
+      "name": "ASICS GEL-1130 白銀色休閒鞋 1203A609-106",
+      "price": 2506,
+      "market_price": 3169,
+      "list_price": 3169,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2758,
+        3580
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-13 主價 Yahoo購物中心 $2,506（curl 商品頁 12218479 JSON-LD price 2506、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：PChome 24h $2,758（curl JSON-LD DXAX69-A900JQ8GH、InStock；搜尋頁曾顯示 $3,099 以商品頁為準）、Yahoo購物中心另一賣場 $3,580（curl JSON-LD、InStock），平均 $3,169，現省 $663（-20.9%），主價為已驗證最低。同型號 1203A609-106。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Asics-Gel-1130-男鞋-女鞋-白銀色--12218479.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/363608895C-SP-23266817.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "LEGO 樂高 極速賽車系列 77254 Ferrari SF90 XX Stradale 跑車",
       "price": 571,
       "market_price": 720,
@@ -699,6 +727,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Neutrogena 露得清 水活保濕凝露環保補充包 50g",
+      "price": 289,
+      "market_price": 359,
+      "list_price": 359,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        359,
+        359
+      ],
+      "category": "美妝保養",
+      "source": "康是美網購eShop",
+      "seller": "康是美網購eShop（官方通路）",
+      "note": "2026-12-13 主價康是美官方網購 $289（curl 商品頁 SalePage/8059296 JSON-LD price 289.00、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：Yahoo購物中心 $359（curl JSON-LD、InStock）、PChome 24h $359（curl JSON-LD DDABUO-A900G0A0A、InStock），平均 $359，現省 $70（-19.5%），主價為已驗證最低。化妝品官方通路；補充包規格。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/8059296",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/8059296/0/639322367468600000?v=1",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -851,6 +904,31 @@
       "stockup": false
     },
     {
+      "name": "Crocs 卡駱馳 經典克駱格洞洞鞋 10001-001（黑）",
+      "price": 1361,
+      "market_price": 1630,
+      "list_price": 1630,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1580,
+        1680
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-13 主價 Yahoo購物中心 $1,361（curl 商品頁 10015959 JSON-LD price 1361、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：Yahoo購物中心另一賣場 $1,580（curl JSON-LD、InStock）、PChome 24h $1,680（curl JSON-LD DXBW22-A900JZDLV、InStock），平均 $1,630，現省 $269（-16.5%），主價為已驗證最低。同型號 10001-001 黑色；Yahoo 另一 $1,680 賣場已 OutOfStock 未採計。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Crocs卡駱馳-中性鞋-經典克駱格-10001-001-10015959.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/6A0CD0B70B-SP-11366899.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Dyson Spot+Scrub Ai RB05 掃拖機器人",
       "price": 17900,
       "market_price": 21400,
@@ -876,6 +954,31 @@
       "stockup": false
     },
     {
+      "name": "Nike Air Force 1 07 CW2288-111",
+      "price": 2298,
+      "market_price": 2737,
+      "list_price": 2737,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2394,
+        3080
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-13 複核（C）：主價改 Yahoo 今日 $2,298（curl 商品頁 gdid 9946990 JSON-LD 直驗、CW2288-111 白色、InStock；圖片 HEAD 200；pending 原 PChome $2,394 非最低）。also：PChome $2,394（DXAX69-A900I3UF8，curl JSON-LD、InStock）、樂天 $3,080（樂天搜尋頁 JSON-LD 明確同型號「Nike 休閒鞋 Air Force 1 07 運動 男鞋 女鞋 經典 AF1 皮革 穿搭 白For 全白 CW2288-111」、InStock）；also 平均 $2,737，主價低約 16.0%，為已驗證最低（Yahoo 搜尋其餘同型號 $2,399 起皆高於主價）。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9946990",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/d1a7cada5e-Gd-9946990.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "幫寶適 極上守護 一級幫黏貼紙尿褲 4箱組",
       "price": 4111,
       "market_price": 4896,
@@ -896,6 +999,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "CONVERSE Chuck Taylor All Star 70 低筒黑色162058C",
+      "price": 1584,
+      "market_price": 1883,
+      "list_price": 1883,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1786,
+        1980
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-13 複核（C）：主價 PChome 今日 $1,584（curl 商品頁 DXAXCY-A900AUEFV JSON-LD 直驗、InStock，較 pending $1,708 再降；圖片 HEAD 200 image/jpeg）。also：Yahoo $1,786（gdid 10173178，curl JSON-LD、162058C 黑色低筒、InStock）、樂天 $1,980（樂天搜尋頁 JSON-LD 明確同型號「Converse 休閒鞋 All Star 70 帆布鞋 男女鞋 復古 低筒 情侶鞋 奶油底 三星 黑 米白 162058C」、InStock）；also 平均 $1,883，主價低約 15.9%，為已驗證最低。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAXCY-A900AUEFV",
+      "image": "https://img.pchome.com.tw/cs/items/DXAXCYA900AUEFV/000007_1677636683.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -943,6 +1071,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-06",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "PUMA Palermo Lth 休閒鞋 39646422（白灰）",
+      "price": 1558,
+      "market_price": 1835,
+      "list_price": 1835,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1690,
+        1980
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h（店家 DXAX69）",
+      "note": "2026-12-13 主價 PChome 24h $1,558（curl 商品頁 DXAX69-A900JON9O JSON-LD price 1558、InStock；圖片 HEAD 200 image/jpeg；搜尋頁曾顯示 $2,024 以商品頁為準）。also 今日直驗：Yahoo購物中心 $1,690 與 $1,980 兩賣場（curl JSON-LD、InStock），平均 $1,835，現省 $277（-15.1%），主價為已驗證最低。同型號 39646422。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX69-A900JON9O",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX69A900JON9O/000007_1769587912.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -1046,6 +1199,31 @@
       "stockup": false
     },
     {
+      "name": "DHC 維他命C+B2（30日份/60粒）",
+      "price": 117,
+      "market_price": 137,
+      "list_price": 137,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        135,
+        139
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-13 複核（C）：主價 PChome 今日 $117（curl 商品頁 DDBT7B-A900HI49H JSON-LD 直驗、30日份/60粒、InStock；圖片 HEAD 200 image/jpeg）。also：Yahoo $135（gdid 10321511，curl JSON-LD、3款任選含 C+B2 30日份/60粒、InStock）、樂天 $139（樂天搜尋頁 JSON-LD 明確同款「DHC 維他命C+B2(30日份)-60粒」、InStock）；also 平均 $137，主價低約 14.6%，為已驗證最低。補齊昨日缺的第 2 家有貨 also（昨日博客來 $139 缺貨）。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DDBT7B-A900HI49H",
+      "image": "https://img.pchome.com.tw/cs/items/DDBT7BA900HI49H/000001_1779245255.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Apple AirPods 4 主動式降噪款（MXP93TA/A，台灣公司貨）",
       "price": 3684,
       "market_price": 4251,
@@ -1094,6 +1272,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-06",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "甲珍 雙人恆溫電熱毯 KR3800J（135×180cm）",
+      "price": 1088,
+      "market_price": 1247,
+      "list_price": 1247,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1114,
+        1380
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-13 複核（C）：主價改 PChome 今日 $1,088（curl 商品頁 DMAZ0Q-A900JBRYW JSON-LD 直驗、甲珍雙人恆溫電熱毯 KR3800J、InStock；圖片 HEAD 200 image/jpeg；pending 原蝦皮 $1,089 無圖未直驗）。also：Yahoo $1,114（gdid 9168611，curl JSON-LD、KR3800J 雙人、InStock）、樂天 $1,380（樂天搜尋頁 JSON-LD 明確同型號「韓國甲珍電毯KR3800J(雙人尺寸)(單人尺寸)(隨機出貨)」、InStock）；also 平均 $1,247，主價低約 12.8%，為已驗證最低。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DMAZ0Q-A900JBRYW",
+      "image": "https://img.pchome.com.tw/cs/items/DMAZ0QA900JBRYW/000001_1759910052.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Paula's Choice 寶拉珍選 2%水楊酸精華液 118ml",
+      "price": 999,
+      "market_price": 1140,
+      "list_price": 1140,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1079,
+        1200
+      ],
+      "category": "美妝保養",
+      "source": "康是美網購eShop",
+      "seller": "康是美網購eShop（官方通路）",
+      "note": "2026-12-13 主價康是美官方網購 $999（curl 商品頁 SalePage/7208889 JSON-LD price 999.00、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：Yahoo購物中心 $1,079（curl JSON-LD、InStock）、PChome 24h 公司貨 $1,200（curl JSON-LD DDABN0-A900KHCNC、InStock），平均 $1,140，現省 $141（-12.3%），主價為已驗證最低。化妝品官方通路。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/7208889",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/7208889/0/639322366173370000?v=1",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -1169,6 +1397,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-04",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "PUMA Speedcat OG 女鞋灰褐賽車鞋 398846-95",
+      "price": 2314,
+      "market_price": 2625,
+      "list_price": 2625,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2470,
+        2780
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h（店家 DXAX69）",
+      "note": "2026-12-13 主價 PChome 24h $2,314（curl 商品頁 DXAX69-A900KL1G2 JSON-LD price 2314、InStock；圖片 HEAD 200 image/jpeg；搜尋頁曾顯示 $2,600 以商品頁為準）。also 今日直驗：Yahoo購物中心 $2,470 與 $2,780 兩賣場（curl JSON-LD、InStock），平均 $2,625，現省 $311（-11.8%），主價為已驗證最低。同型號 398846-95。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX69-A900KL1G2",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX69A900KL1G2/000007_1792131793.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -1521,6 +1774,31 @@
       "stockup": false
     },
     {
+      "name": "阿Q桶麵 風味桶12入/箱",
+      "price": 356,
+      "market_price": 395,
+      "list_price": 395,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        360,
+        430
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-13 複核（C）：主價 PChome 今日 $356（curl 商品頁 DBAY10-A900HSAMH JSON-LD 直驗、風味桶12入/箱、InStock；圖片 HEAD 200 image/jpeg）。also：Yahoo $360（gdid 11807262，curl JSON-LD、生猛海鮮風味桶98gx12入/箱、InStock）、樂天 $430（樂天搜尋頁 JSON-LD 明確同規格「【史代新文具】統一 阿Q雞汁排骨桶麵/泡麵 (1箱12入)」、InStock）；also 平均 $395，主價低約 9.9%，為已驗證最低。補齊昨日缺的第 2 家 also。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DBAY10-A900HSAMH",
+      "image": "https://img.pchome.com.tw/cs/items/DBAY10A900HSAMH/000001_1745308816.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Skechers 慢跑鞋 Go Run Supersonic Max 女鞋 白 黃 厚底 緩衝 弧形大底 172086WLBY",
       "price": 1890,
       "market_price": 2090,
@@ -1747,6 +2025,31 @@
       "stockup": false
     },
     {
+      "name": "DR.WU 達爾膚 杏仁酸亮白煥膚精華 18% 30ml",
+      "price": 1360,
+      "market_price": 1480,
+      "list_price": 1480,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1360,
+        1600
+      ],
+      "category": "美妝保養",
+      "source": "PChome 24h",
+      "seller": "DR.WU 廠商直送（PChome 店家 DDAFQN）",
+      "note": "2026-12-13 主價 PChome DR.WU 廠商直送 $1,360（curl 商品頁 DDAFQN-A900F2ELW JSON-LD price 1360、InStock；圖片 HEAD 200 image/jpeg；店家頁標題 DR.WU 廠商直送）。also 今日直驗：Yahoo購物中心 $1,360 同價（curl JSON-LD、InStock）、康是美官方網購 $1,600（curl JSON-LD SalePage/7853574、InStock），平均 $1,480，現省 $120（-8.1%），主價為已驗證最低（與 Yahoo 同價）。化妝品官方通路。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DDAFQN-A900F2ELW",
+      "image": "https://img.pchome.com.tw/cs/items/DDAFQNA900F2ELW/000001_1755571263.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "休閒鞋 D Lux Walker 2.0-Active Pace 女鞋 黑 紫 厚底 緩衝 健走鞋(150007-BKLV)",
       "price": 1830,
       "market_price": 1990,
@@ -1818,6 +2121,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "CONVERSE Chuck 70 OX 白色低筒帆布鞋 162065C",
+      "price": 1290,
+      "market_price": 1392,
+      "list_price": 1393,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1290,
+        1495
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h（店家 DXBW23）",
+      "note": "2026-12-13 主價 PChome 24h $1,290（curl 商品頁 DXBW23-A900IXE7D JSON-LD price 1290、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：Yahoo購物中心 $1,290 同價（curl JSON-LD、InStock）、PChome 另一賣場 $1,495（curl JSON-LD DXAX69-A900JYRFW、InStock），平均 $1,393，現省 $103（-7.4%），主價為已驗證最低（與 Yahoo 同價）。同型號 162065C 白色。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXBW23-A900IXE7D",
+      "image": "https://img.pchome.com.tw/cs/items/DXBW23A900IXE7D/000007_1749707622.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -1990,6 +2318,31 @@
       "stockup": false
     },
     {
+      "name": "【NEW STAR】後背包 簡約機能防水多口袋收納筆電包包 男 女 男包 BK298(大容量 電腦包)",
+      "price": 1359,
+      "market_price": 1449,
+      "list_price": 4199,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1399,
+        1499
+      ],
+      "category": "服飾鞋包",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 11/10~11/11 雙雙高峰限定 8 折，今日直驗 $1,119（昨 $1,147，再降）；其他賣場 $1,399／$1,499，平均 $1,449，現省 $330（-22.8%）｜2026-12-13 價格更新（$1,119→$1,359，抽查員D momo直驗、12/01~12/14 85折；also $1,399／$1,499 沿用未重驗，平均 $1,449，-6.2%）",
+      "url": "https://s.momoshop.com.tw/s/hbi3RgPL",
+      "image": "https://i1.momoshop.com.tw/1791969912/goodsimg/0011/063/249/11063249_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "TATUNG 大同 11人份全不鏽鋼電鍋(TAC-11R-MCM)",
       "price": 4266,
       "market_price": 4515,
@@ -2015,6 +2368,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-01",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "adidas Samba OG 黑皮革麂皮德訓鞋 IE3438",
+      "price": 1831,
+      "market_price": 1926,
+      "list_price": 1926,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1851,
+        2000
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-13 主價 Yahoo購物中心 $1,831（curl 商品頁 10976166 JSON-LD price 1831、InStock；圖片 HEAD 200 image/jpeg）。also 今日直驗：PChome 24h $1,851（curl JSON-LD DXAX0T-A900HB3PH、InStock；搜尋頁曾顯示 $2,080 以商品頁為準）、Yahoo拍賣 A-KAY0 $2,000（curl 商品頁 item/101764152341 標題與價格直驗，賣家評價未取得），平均 $1,926，現省 $95（-4.9%），主價為已驗證最低。同型號 IE3438。｜2026-12-13 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-休閒鞋-Samba-10976166.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/0F69B1BB7F-SP-16275998.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-13",
       "expiring": false,
       "stockup": false
     },
@@ -2057,7 +2435,7 @@
       "category": "3C數位",
       "source": "momo",
       "seller": "momo購物網",
-      "note": "momo 今日 $27,500（主代理 browser.browse 直驗商品頁、InStock；與昨日相同；12/07~12/12 限時爆殺折 $2,400 接上，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900／$29,664（掃描員 curl JSON-LD 直驗、InStock，與昨日相同），平均 $28,782，現省 $1,282（-4.5%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑色購物節賣場價 $25,699 檔期 11/29~12/06 已結束，須會員親赴賣場、無線上商品頁，不列入比價；線上通路平均仍高於主價｜2026-12-07 note 更新（新檔期 12/07~12/12 接上，價格／also 不變）",
+      "note": "momo 今日 $27,500（主代理 browser.browse 直驗商品頁、InStock；與昨日相同；12/07~12/12 限時爆殺折 $2,400 接上，促銷價 $29,900＝Apple 官價；每人限購 1 組）；PChome 同款今日 $27,900／$29,664（掃描員 curl JSON-LD 直驗、InStock，與昨日相同），平均 $28,782，現省 $1,282（-4.5%）。註：M6 晶片、16GB 統一記憶體、256G SSD；Costco 黑色購物節賣場價 $25,699 檔期 11/29~12/06 已結束，須會員親赴賣場、無線上商品頁，不列入比價；線上通路平均仍高於主價｜2026-12-07 note 更新（新檔期 12/07~12/12 接上，價格／also 不變）｜2026-12-13 再驗：主價 $27,500 不變（抽查員D momo直驗 in stock；新檔期 12/13~12/18 限時爆殺折 $2,400 接上）；PChome also $27,900／$29,664 今日重驗不變，折扣維持 -4.5%",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15638415",
       "image": "https://i2.momoshop.com.tw/1787917549/goodsimg/0015/638/415/15638415_R_m.webp",
       "has_affiliate": false,
