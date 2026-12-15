@@ -91,15 +91,30 @@ function cardHTML(d){
   const key = d.u.split(/[?#]/)[0];
   const p = snum(d.p), m = snum(d.m);
   let badge = `<span class="badge good" title="本站收錄優惠・多平台比價驗證中">好價</span>`, was = "", saveHtml = "";
+  let off = 0;
   if (m > p && d.bv) {
-    const off = Math.round((1 - p / m) * 100);
+    off = Math.round((1 - p / m) * 100);
     badge = `<span class="badge">-${off}%</span>`;
     was = `<span class="was">對照 $${m.toLocaleString()}</span>`;
     saveHtml = `<span class="save">現省 $${(m - p).toLocaleString()}</span>`;
   }
+  // 商品卡標籤（2026-12-13 提案，與 deals.js 同步）：上榜時間用 fa（found_at）；
+  // 大降價只認比價驗證（bv）折扣 ≥30%。搜尋頁未載 price_history，不掛史低標籤。
+  let tags = "";
+  const fm = String(d.fa || "").match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+  if (fm) {
+    const found = Date.UTC(+fm[1], +fm[2] - 1, +fm[3]);
+    const nowTpe = new Date(Date.now() + 8 * 3600 * 1000);
+    const today = Date.UTC(nowTpe.getUTCFullYear(), nowTpe.getUTCMonth(), nowTpe.getUTCDate());
+    const days = Math.round((today - found) / 86400000);
+    if (days >= 0) tags += `<span class="tag tag-new">${days === 0 ? "🆕 今天上榜" : days === 1 ? "昨天上榜" : days <= 7 ? days + " 天前上榜" : (+fm[2]) + "/" + (+fm[3]) + " 上榜"}</span>`;
+  }
+  if (off >= 30) tags += `<span class="tag tag-drop">大降價</span>`;
+  const tagsHtml = tags ? `<div class="tags">${tags}</div>` : "";
   return `<div class="card"><div class="row">${pic}<div class="body">
   <div class="top"><h3>${esc(d.t)}</h3>${badge}${d.sh ? '<span class="badge ship">🚚 免運</span>' : ""}</div>
   <div class="price"><span class="now">$${p.toLocaleString()}</span>${was}${saveHtml}</div>
+  ${tagsHtml}
   <div class="meta"><span>📦 ${esc(d.s)}</span><span>🏷️ ${esc(FL[d.c] || d.c)}</span></div>
   <div class="btnrow"><a class="btn" href="${esc(d.u)}" target="_blank" rel="noopener" title="跳到 momo、PChome、蝦皮等大網站結帳，本站不經手付款">去看看 →</a>
 </div>

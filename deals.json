@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:25",
+  "updated_at": "2026-12-15 11:29",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -75,30 +75,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "SanDisk 晟碟 Extreme PRO 雙用固態行動碟 2TB（USB-C＋USB-A 雙頭隨身碟）",
-      "price": 8888,
-      "market_price": 18799,
-      "list_price": 18799,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        18799
-      ],
-      "category": "3C數位",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "主價通路更換：momo 今日已漲至 $18,799（2026-11-30 驗證員 B browser.open 直驗 OG 價格 $18,799、InStock，昨日 $8,888 閃降價已結束）；PChome 同款今日仍 $8,888（驗證員 B curl JSON-LD 直驗、主代理再驗 InStock，https://24h.pchome.com.tw/prod/DRAA02-A900IFPJK），主價改為 PChome $8,888，momo $18,799 列為 also，現省 $9,911（-52.7%）。註：此品為 USB-C＋USB-A 雙頭隨身碟（讀 1000MB/s／寫 900MB/s），非外接 SSD；永久保固；原 11/25 歷史均價對照 $17,471 已由今日 momo 實價取代｜2026-11-30 價格更新（momo→PChome）",
-      "url": "https://24h.pchome.com.tw/prod/DRAA02-A900IFPJK",
-      "image": "https://img.pchome.com.tw/cs/items/DRAA02A900IFPJK/000001_1766457228.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": true,
-      "flash": false,
-      "found_at": "2026-11-25",
       "expiring": false,
       "stockup": false
     },
@@ -423,26 +399,27 @@
       "stockup": false
     },
     {
-      "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人 EFR82224",
-      "price": 15809,
-      "market_price": 21900,
-      "list_price": 21900,
-      "benchmark_n": 2,
+      "name": "LEGO 樂高 城市系列 60480 黃色反鏟裝載機",
+      "price": 747,
+      "market_price": 1033,
+      "list_price": 1033,
+      "benchmark_n": 3,
       "benchmark_src": "avg_others",
       "also_prices": [
-        21900
+        987,
+        1079
       ],
-      "category": "家電",
+      "category": "母嬰玩具",
       "source": "PChome 24h",
       "seller": "PChome 24h購物",
-      "note": "PChome 今日 $16,754（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $16,900 降 $146）；伊萊克斯官網 $21,900，現省 $5,146（-23.5%）｜2026-12-05 價格更新（$16,900→$16,754）｜2026-12-14 價格更新（$16,754→$15,809，抽查員D PChome JSON-LD直驗；also 平均 $21,900 沿用，-27.8%）",
-      "url": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
-      "image": "https://cs-a.ecimg.tw/items/DMBL5XA900KINMB/000001_1793598538.jpg",
+      "note": "2026-12-15主價PChome商品頁(DEDJ04-A900JZZ7O)curl JSON-LD直驗$747 InStock、圖片HEAD 200 image/jpeg；also PChome另一賣場商品頁(DEAS60-A900K2SE1)curl JSON-LD $987 InStock＋Yahoo商品頁(12110592)curl JSON-LD $1,079 InStock，同型號60480；平均$1,033，折扣27.7%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ04-A900JZZ7O",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ04A900JZZ7O/yt000001_1789723063.jpg",
       "has_affiliate": false,
       "affiliate_network": "",
-      "recommended": false,
+      "recommended": true,
       "flash": false,
-      "found_at": "2026-11-13",
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -640,6 +617,30 @@
       "stockup": false
     },
     {
+      "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人 EFR82224",
+      "price": 16900,
+      "market_price": 21900,
+      "list_price": 21900,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        21900
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $16,754（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $16,900 降 $146）；伊萊克斯官網 $21,900，現省 $5,146（-23.5%）｜2026-12-05 價格更新（$16,900→$16,754）｜2026-12-14 價格更新（$16,754→$15,809，抽查員D PChome JSON-LD直驗；also 平均 $21,900 沿用，-27.8%）｜2026-12-15 價格更新（$15,809→$16,900，抽查員D＋主代理 PChome 頁面顯示價直驗；also 平均 $21,900 沿用，-22.8%）",
+      "url": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
+      "image": "https://cs-a.ecimg.tw/items/DMBL5XA900KINMB/000001_1793598538.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "TESCOM 官方直營 速乾修護離子吹風機 TD980TW（黑色）",
       "price": 2999,
       "market_price": 3870,
@@ -832,6 +833,31 @@
       "stockup": false
     },
     {
+      "name": "Xiaomi 小米手環 10 NFC",
+      "price": 1190,
+      "market_price": 1499,
+      "list_price": 1499,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1499,
+        1499
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$1190 InStock、圖片200 jpeg；also 小米 Xiaomi 手環 10 NFC 官方旗艦館 $1499＋Xiaomi 小米手環 10 NFC $1499 皆curl JSON-LD直驗InStock同款同規格；平均$1499.0折扣20.6%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DYAIAO-A900IXDHS",
+      "image": "https://img.pchome.com.tw/cs/items/DYAIAOA900IXDHS/000007_1750749756.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "慢跑鞋 運動鞋 輕量 緩震 DURAMO SL2 M WIDE 男女 - IF9400",
       "price": 1314,
       "market_price": 1654,
@@ -857,6 +883,31 @@
       "stockup": false
     },
     {
+      "name": "CIAO 啾嚕肉泥系列綜合桶 14g*50入",
+      "price": 459,
+      "market_price": 577,
+      "list_price": 577,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        577,
+        577
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$459 InStock、圖片200 jpeg；also 【CIAO】啾嚕肉泥系列綜合桶裝14g*50入〔貓肉泥/貓零食〕 $577＋CIAO 啾嚕肉泥系列綜合桶裝14g*50入〔貓肉泥/貓零食〕 $577 皆curl JSON-LD直驗InStock同款同規格；平均$577.0折扣20.5%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBVK7-A900HTM7B",
+      "image": "https://img.pchome.com.tw/cs/items/DEBVK7A900HTM7B/000007_1726828331.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
       "price": 1199,
       "market_price": 1500,
@@ -877,6 +928,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "New Balance Fresh Foam X 1080v14 女跑步鞋 W1080X14-D",
+      "price": 2199,
+      "market_price": 2750,
+      "list_price": 2750,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2949,
+        2550
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$2199 InStock、圖片200 jpeg；also 【New Balance】Fresh Foam X慢跑鞋_女性_白橘色_W1080X14-D楦 $2949＋New Balance Fresh Foam X 1080v14 女鞋 白黃色 緩衝 慢跑鞋 運動鞋  W1080Q14 $2550 皆curl JSON-LD直驗InStock同款同規格；平均$2749.5折扣20.0%；註：also第一筆Yahoo同型號W1080X14-D白橘$2,949，第二筆Yahoo同系列1080v14女鞋W1080Q14白黃$2,550為不同配色，僅作同系列對照｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX7V-A900JDZO8",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX7VA900JDZO8/000007_1761726759.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1002,6 +1078,56 @@
       "orig_url": "https://www.momoshop.com.tw/product/15698480"
     },
     {
+      "name": "Panasonic 國際牌 負離子吹風機 EH-NE57-P（粉紅）",
+      "price": 1190,
+      "market_price": 1438,
+      "list_price": 1438,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1460,
+        1416
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15主價PChome商品頁(DMAH4C-A900GI08W)curl JSON-LD直驗$1,190 InStock、圖片HEAD 200 image/jpeg；also 康是美網購eShop商品頁(SalePage 12106179)curl JSON-LD $1,460 InStock＋Yahoo商品頁(12286499)curl JSON-LD $1,416 InStock，同型號EH-NE57-P；平均$1,438，折扣17.2%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DMAH4C-A900GI08W",
+      "image": "https://img.pchome.com.tw/cs/items/DMAH4CA900GI08W/000001_1701250405.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "IQ Dog 聰明狗罐頭 400G x24罐/箱",
+      "price": 759,
+      "market_price": 917,
+      "list_price": 917,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        840,
+        994
+      ],
+      "category": "寵物生活",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-15複核C轉正（改主價）：Yahoo gdid12294980今日curl JSON-LD $759 InStock、圖片HEAD 200 image/jpeg；also PChome DXBG88-A900I8JG9今日curl JSON-LD $840 InStock、Yahoo gdid11910391今日curl JSON-LD $994 InStock（皆400G x24罐同規格），also平均$917，主價低約17.2%。與現有112筆不重複。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12294980",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/F7095D9EB9-SP-23340945.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "芝初 8 倍細高鈣黑芝麻粉 380g",
       "price": 289,
       "market_price": 349,
@@ -1050,6 +1176,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-05",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "汪喵星球 挑嘴貓無膠主食罐 80g*24入",
+      "price": 984,
+      "market_price": 1184,
+      "list_price": 1184,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1268,
+        1100
+      ],
+      "category": "寵物生活",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價Yahoo購物中心商品頁curl JSON-LD直驗$984 InStock、圖片200 jpeg；also 汪喵星球 挑嘴貓無膠主食罐 80g*24入〔貓主食罐/貓罐/全齡貓〕 $1268＋汪喵星球 挑嘴貓主食罐 80gx24入 $1100 皆curl JSON-LD直驗InStock同款同規格；平均$1184.0折扣16.9%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/汪喵星球-挑嘴貓無膠主食罐80g-24入-貓主食罐-貓罐-全齡貓-12226361.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/9DC10610C0-SP-23304241.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1350,6 +1501,31 @@
       "stockup": false
     },
     {
+      "name": "CeraVe 適樂膚 長效清爽保濕乳 473ml",
+      "price": 595,
+      "market_price": 699,
+      "list_price": 699,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        699,
+        699
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "CeraVe適樂膚官方旗艦店（Yahoo購物中心）",
+      "note": "2026-12-15主價Yahoo官方旗艦店商品頁(11667681)curl JSON-LD直驗$595 InStock、圖片HEAD 200 image/jpeg，化妝品官方通路；also 寶雅POYA商品頁(SalePage 10104217)curl JSON-LD $699 InStock＋康是美網購eShop商品頁(SalePage 6414793)curl JSON-LD $699 InStock，同規格473ml；平均$699，折扣14.9%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/CeraVe適樂膚-長效清爽保濕乳-473ml-官方旗艦店-保濕修護-11667681.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/634ae6998a-Gd-11667681.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "HUGGIES 好奇 超薄舒吸褲 L 44片×4包/箱（176片）",
       "price": 1149,
       "market_price": 1349,
@@ -1370,6 +1546,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "New Balance 紐巴倫 327 復古鞋 中性 黑灰色 U327GPD-D楦",
+      "price": 1599,
+      "market_price": 1874,
+      "list_price": 1875,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1625,
+        2124
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15主價PChome商品頁(DXBD48-A900ILFOV)curl JSON-LD直驗$1,599 InStock、圖片HEAD 200 image/jpeg；also PChome另一賣場商品頁(DXAX3J-A900JSPPP)curl JSON-LD $1,625 InStock＋Yahoo商品頁(11600558)curl JSON-LD $2,124 InStock，同型號U327GPD；平均$1,874.5，折扣14.7%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXBD48-A900ILFOV",
+      "image": "https://img.pchome.com.tw/cs/items/DXBD48A900ILFOV/000001_1744966176.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1472,6 +1673,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-06",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Corelle Brands 康寧餐具 Visions 1.5L 晶彩透明鍋（雙耳）",
+      "price": 1688,
+      "market_price": 1935,
+      "list_price": 1935,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1935,
+        1935
+      ],
+      "category": "居家生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15主價PChome商品頁(QFAE4P-A90061PUL)curl JSON-LD直驗$1,688 InStock、圖片HEAD 200 image/jpeg；also Yahoo商品頁(6605608)curl JSON-LD $1,935 InStock＋康是美網購eShop商品頁(SalePage 8836022)curl JSON-LD $1,935 InStock，同規格1.5L晶彩透明鍋；平均$1,935，折扣12.8%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/QFAE4P-A90061PUL",
+      "image": "https://img.pchome.com.tw/cs/items/QFAE4PA90061PUL/000007_1697424827.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1626,28 +1852,77 @@
       "stockup": false
     },
     {
-      "name": "Roborock 石頭科技 Qrevo L 掃拖機器人",
-      "price": 9999,
-      "market_price": 11292,
-      "list_price": 11292,
-      "benchmark_n": 4,
+      "name": "MSI 微星 MPG 322URX QD-OLED 平面電競螢幕(32型/4K/240Hz/0.03ms/QD-OLED/HDMI2.1/DP2.1/Type-C)",
+      "price": 22888,
+      "market_price": 25888,
+      "list_price": 25888,
+      "benchmark_n": 3,
       "benchmark_src": "avg_others",
       "also_prices": [
-        10999,
-        11990,
-        10888
+        24888,
+        26888
       ],
-      "category": "家電",
-      "source": "PChome",
+      "category": "3C數位",
+      "source": "PChome 24h",
       "seller": "PChome 24h購物",
-      "note": "PChome 今日 $9,999（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $8,911 漲 $1,088）；他賣場現貨 $10,999／奇機通訊 $11,990／蝦皮 $10,888（12/04 驗證值，今日未重驗），平均 $11,292，現省 $1,293（-11.5%）｜2026-12-05 價格更新（$8,911→$9,999）",
-      "url": "https://24h.pchome.com.tw/prod/DMBT0G-A900J1M89",
-      "image": "https://img.pchome.com.tw/cs/items/DMBT0GA900J1M89/000001_1793500553.jpg",
+      "note": "2026-12-15複核C轉正：主價PChome DSABRH-1900KBBPT今日curl JSON-LD $22,888 InStock、圖片HEAD 200 image/jpeg；also Yahoo gdid11434564今日curl JSON-LD $24,888 InStock、PChome DSABRH-A900I7DY3今日curl JSON-LD $26,888 InStock（皆MPG 322URX QD-OLED 32型/4K/240Hz同型號），also平均$25,888，主價低約11.6%。與現有112筆不重複。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DSABRH-1900KBBPT",
+      "image": "https://img.pchome.com.tw/cs/items/DSABRH1900KBBPT/000001_1796869568.jpg",
       "has_affiliate": false,
       "affiliate_network": "",
       "recommended": false,
       "flash": false,
-      "found_at": "2026-11-16",
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "魔術靈 廚房清潔劑 噴槍瓶 500ml（萊姆香）",
+      "price": 69,
+      "market_price": 78,
+      "list_price": 78,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        80,
+        75
+      ],
+      "category": "居家生活",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-15主價Yahoo商品頁(8200235)curl JSON-LD直驗$69 InStock、圖片HEAD 200 image/jpeg；also 寶雅POYA萊姆香商品頁(SalePage 9929367)curl JSON-LD $80 InStock＋康是美網購eShop商品頁(SalePage 5498138)curl JSON-LD $75 InStock，同規格500ml噴槍瓶；平均$77.5，折扣11.0%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/魔術靈-廚房清潔劑-萊姆香-噴槍瓶-500ml--8200235.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/c8664592f0-Gd-8200235.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Panasonic 國際牌 18L 變頻高效型除濕機 F-YV36NN",
+      "price": 16268,
+      "market_price": 18388,
+      "list_price": 18388,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        18525,
+        18250
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15複核C轉正（改主價）：PChome DMBQ4Y-A900JB37D今日curl JSON-LD $16,268 InStock（限時下殺12/15-12/16任選1件83折）、圖片HEAD 200 image/jpeg；also Yahoo gdid11860755今日curl JSON-LD $18,525 InStock、PChome DMBQ3P-A900JFJMO今日curl JSON-LD $18,250 InStock（皆F-YV36NN同型號），also平均$18,387.5，主價低約11.5%。與現有112筆不重複。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JB37D",
+      "image": "https://img.pchome.com.tw/cs/items/DMBQ4YA900JB37D/000001_1795597746.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1800,6 +2075,31 @@
       "stockup": false
     },
     {
+      "name": "GOO.N 大王 境內版柔觸肌黏貼型紙尿褲 XL 38片x4串（箱購）",
+      "price": 1299,
+      "market_price": 1458,
+      "list_price": 1458,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1399,
+        1516
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15複核C轉正：主價PChome DAAO56-A900IT52Q今日curl JSON-LD $1,299 InStock（限時優惠12/14-12/27任選1件$1,299，規格含XL 38片x4串）、圖片HEAD 200 image/jpeg；also Yahoo gdid11567594今日curl JSON-LD $1,399 InStock（柔觸肌黏貼型XL 38片x4串）、PChome DEDG0G-A900J0ZD3今日curl JSON-LD $1,516 InStock（南紡購物中心，XL 38片X4包/箱），also平均$1,457.5，主價低約10.9%。與現有112筆不重複（現有GOO.N為輕薄舒爽褲型不同款）。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAO56-A900IT52Q",
+      "image": "https://img.pchome.com.tw/cs/items/DAAO56A900IT52Q/000001_1747034725.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "LocknLock 樂扣樂扣藍莓慕斯耐熱玻璃保鮮盒 1520ml/長方形",
       "price": 329,
       "market_price": 369,
@@ -1902,6 +2202,31 @@
       "stockup": false
     },
     {
+      "name": "正官庄 高麗蔘精 EVERYTIME 10mlx30入禮盒",
+      "price": 1146,
+      "market_price": 1277,
+      "list_price": 1277,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1343,
+        1211
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$1146 InStock、圖片200 jpeg；also 【正官庄】高麗蔘精EVERYTIME 1盒組(10mlx30入/盒) $1343＋正官庄 高麗蔘精EVERYTIME  (10mlx30入) $1211 皆curl JSON-LD直驗InStock同款同規格；平均$1277.0折扣10.3%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DFAY06-A900KDMWN",
+      "image": "https://img.pchome.com.tw/cs/items/DFAY06A900KDMWN/000001_1787738599.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
       "price": 2314,
       "market_price": 2578,
@@ -1947,6 +2272,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-01",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "JBL Flip 6 便攜型防水藍牙喇叭",
+      "price": 3105,
+      "market_price": 3450,
+      "list_price": 3450,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3450,
+        3450
+      ],
+      "category": "3C數位",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-15主價Yahoo商品頁(10148529)curl JSON-LD直驗$3,105 InStock、圖片HEAD 200 image/jpeg；also PChome商品頁(DCAIAL-A900I4LUI)curl JSON-LD $3,450 InStock＋Yahoo另一賣場黑色款英大公司貨商品頁(11804810)curl JSON-LD $3,450 InStock，同型號Flip 6；平均$3,450，折扣10.0%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/JBL-Flip-6-便攜型防水藍牙喇叭-10148529.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/A611BE2383-SP-11783119.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -2049,6 +2399,31 @@
       "stockup": false
     },
     {
+      "name": "MIZUNO 美津濃 WAVE RIDER 29 男跑步鞋 J1GC250355",
+      "price": 2411,
+      "market_price": 2664,
+      "list_price": 2665,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2580,
+        2749
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$2411 InStock、圖片200 jpeg；also Mizuno 慢跑鞋 Wave Rider 29 男鞋 黑 金 波浪片 運動鞋 美津濃 J1GC2503-55 $2580＋MIZUNO WAVE RIDER 29 男緩震慢跑鞋-運動 美津濃 J1GC250355 黑芥末黃 $2749 皆curl JSON-LD直驗InStock同款同規格；平均$2664.5折扣9.5%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX7V-A900JOPTH",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX7VA900JOPTH/000007_1769653582.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Samsung 三星 65型QLED 4K APPLE認證 AI微邊框智慧液晶螢幕顯示器 含環繞藍牙家庭劇院聲霸 65Q7F (QA65Q7FAAXXZW)",
       "price": 19111,
       "market_price": 21111,
@@ -2098,6 +2473,31 @@
       "stockup": false
     },
     {
+      "name": "Logitech 羅技 M650 多工靜音無線滑鼠-黑灰",
+      "price": 990,
+      "market_price": 1090,
+      "list_price": 1090,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1090,
+        1090
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15主價PChome商品頁(DCBE2G-A900DZV2H)curl JSON-LD直驗$990 InStock、圖片HEAD 200 image/jpeg；also PChome另一賣場石墨灰商品頁(DSBC1T-A900F02ZH)curl JSON-LD $1,090 InStock＋康是美網購eShop商品頁(SalePage 8835393)curl JSON-LD $1,090 InStock，同型號M650；平均$1,090，折扣9.2%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DCBE2G-A900DZV2H",
+      "image": "https://img.pchome.com.tw/cs/items/DCBE2GA900DZV2H/000001_1796859591.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "JOHNSONS 嬌生 嬰兒二合一洗髮沐浴露 500ml",
       "price": 199,
       "market_price": 219,
@@ -2119,6 +2519,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "澳佳寶 Blackmores 無腥味濃縮深海魚油迷你膠囊 200粒",
+      "price": 1449,
+      "market_price": 1590,
+      "list_price": 1590,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1599,
+        1580
+      ],
+      "category": "食品日用",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價Yahoo購物中心商品頁curl JSON-LD直驗$1449 InStock、圖片200 jpeg；also Blackmores 澳佳寶 迷你濃縮深海魚油 200顆 $1599＋【澳佳寶】濃縮深海魚油迷你膠囊-200粒 $1580 皆curl JSON-LD直驗InStock同款同規格；平均$1589.5折扣8.8%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/澳佳寶-Blackmores-無腥味濃縮深海魚油迷-8602579.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/8245d88c73-Gd-8602579.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -2373,6 +2798,31 @@
       "stockup": false
     },
     {
+      "name": "CeraVe 適樂膚 溫和泡沫潔膚露 473ml",
+      "price": 493,
+      "market_price": 536,
+      "list_price": 536,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        579,
+        492
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "CeraVe適樂膚官方旗艦店（Yahoo購物中心）",
+      "note": "2026-12-15主價Yahoo官方旗艦店商品頁(8735194)curl JSON-LD直驗$493 InStock、圖片HEAD 200 image/jpeg，化妝品官方通路；also 康是美網購eShop商品頁(SalePage 6414790)curl JSON-LD $579 InStock＋PChome商品頁(DDCN00-A900KKTIL)curl JSON-LD $492 InStock，同規格473ml；平均$535.5，折扣7.9%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/CeraVe適樂膚-溫和泡沫潔膚露473ml-泡沫-8735194.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/a36006e56e-Gd-8735194.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Pubu Pubook Mobile 6.13吋彩色閱讀器 + 飽讀Lifetime 電子書",
       "price": 7970,
       "market_price": 8640,
@@ -2516,6 +2966,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Panasonic 國際牌 奈米水離子吹風機 EH-NA7M-H（柔霧銀）",
+      "price": 3690,
+      "market_price": 3955,
+      "list_price": 3955,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3834,
+        4076
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15主價PChome商品頁(DMAH4C-A900HTGJZ)curl JSON-LD直驗$3,690 InStock、圖片HEAD 200 image/jpeg；also 康是美網購eShop商品頁(SalePage 10396048)curl JSON-LD $3,834 InStock＋Yahoo商品頁(11405300)curl JSON-LD $4,076 InStock，同型號EH-NA7M-H；平均$3,955，折扣6.7%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DMAH4C-A900HTGJZ",
+      "image": "https://img.pchome.com.tw/cs/items/DMAH4CA900HTGJZ/000001_1741319942.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -2697,6 +3172,31 @@
       "stockup": false
     },
     {
+      "name": "Unicharm 消臭大師 尿尿後消臭貓砂 礦砂 5L（綠茶香/肥皂香）",
+      "price": 218,
+      "market_price": 229,
+      "list_price": 229,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        229,
+        229
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$218 InStock、圖片200 jpeg；also 日本Unicharm消臭大師尿尿後消臭貓砂-綠茶香5L $229＋日本Unicharm消臭大師 尿尿後消臭貓砂-肥皂香5L $229 皆curl JSON-LD直驗InStock同款同規格；平均$229.0折扣4.8%；also為Yahoo綠茶香與肥皂香兩賣場頁，主頁同含兩香味選項｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEAKWB-A900GMUCZ",
+      "image": "https://img.pchome.com.tw/cs/items/DEAKWBA900GMUCZ/000001_1693901309.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "橘子工坊 天然無香精制菌洗衣精 1800ml",
       "price": 299,
       "market_price": 314,
@@ -2768,6 +3268,57 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Black Diamond Spot 高防水頭燈 620672 墨灰",
+      "price": 1539,
+      "market_price": 1610,
+      "list_price": 1610,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1610,
+        1610
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價PChome 24h商品頁curl JSON-LD直驗$1539 InStock、圖片200 jpeg；also Black Diamond Spot 高防水頭燈 620672 / 墨灰 $1610＋Black Diamond 高防水頭燈【橄欖】Spot  620672 $1610 皆curl JSON-LD直驗InStock同款同規格；平均$1610.0折扣4.4%；also第二筆為同型號620672橄欖色｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAUAI-A900F6LTZ",
+      "image": "https://img.pchome.com.tw/cs/items/DXAUAIA900F6LTZ/000001_1655275052.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Roborock 石頭科技 Qrevo L 掃拖機器人",
+      "price": 10999,
+      "market_price": 11292,
+      "list_price": 11292,
+      "benchmark_n": 4,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        10999,
+        11990,
+        10888
+      ],
+      "category": "家電",
+      "source": "PChome",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $9,999（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $8,911 漲 $1,088）；他賣場現貨 $10,999／奇機通訊 $11,990／蝦皮 $10,888（12/04 驗證值，今日未重驗），平均 $11,292，現省 $1,293（-11.5%）｜2026-12-05 價格更新（$8,911→$9,999）｜2026-12-15 價格更新（$9,999→$10,999，抽查員D＋主代理 PChome JSON-LD 直驗；also 平均 $11,292 沿用，-2.6%，再漲即下架）",
+      "url": "https://24h.pchome.com.tw/prod/DMBT0G-A900J1M89",
+      "image": "https://img.pchome.com.tw/cs/items/DMBT0GA900J1M89/000001_1793500553.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-16",
       "expiring": false,
       "stockup": false
     }
