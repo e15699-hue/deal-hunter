@@ -55,6 +55,53 @@
     if (valid.some(function (p) { return p > price; })) return '<div class="hist hist-new">🔥 <b>歷史新低價</b></div>';
     return '';
   }
+  // ===== 商品卡標籤（2026-12-13 提案：上榜時間／史低／大降價，學標錯價雷達的標籤呈現） =====
+  // 只用真實欄位：上榜時間＝found_at（發現日期）；deals 表無逐筆驗價時間欄位，
+  // updated_at 是每日整批同步時間、每筆相同，顯示會誤導，故不顯示「最後驗價」。
+  // 史低沿用 histHTML 的清洗規則；大降價只認多平台比價驗證折扣 ≥30%，
+  // 賣家自標價（未驗證）不掛折扣標籤，維持「好價」。與 render.py 同步。
+  function foundTag(d) {
+    var m = String(d.found_at || '').match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+    if (!m) return '';
+    var found = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    var nowTpe = new Date(Date.now() + 8 * 3600 * 1000); // 台北日期
+    var today = Date.UTC(nowTpe.getUTCFullYear(), nowTpe.getUTCMonth(), nowTpe.getUTCDate());
+    var days = Math.round((today - found) / 86400000);
+    if (days < 0) return '';
+    var txt = days === 0 ? '🆕 今天上榜'
+      : days === 1 ? '昨天上榜'
+      : days <= 7 ? days + ' 天前上榜'
+      : (+m[2]) + '/' + (+m[3]) + ' 上榜';
+    return '<span class="tag tag-new">' + txt + '</span>';
+  }
+  function histTag(d, price) {
+    // 回傳 {tag, suppressHist}：現價＝歷史最低 → 史低標籤取代歷史低價行，避免重複；
+    // 現價在歷史最低 2% 內 → 接近史低，歷史低金額行保留。
+    if (!HK_HIST || !price || price <= 0) return { tag: '', suppressHist: false };
+    var recs = HK_HIST[dealKey(d.url || '')];
+    if (!recs || recs.length < 2) return { tag: '', suppressHist: false };
+    var pts = recs.map(function (r) { return Number(r.p) || 0; }).filter(function (p) { return p > 0; });
+    if (pts.length < 2) return { tag: '', suppressHist: false };
+    var mx = Math.max.apply(null, pts), mn = Math.min.apply(null, pts);
+    if (mn <= 0 || mx / mn > 3) return { tag: '', suppressHist: false };
+    var valid = pts.filter(function (p) { return p >= 0.5 * price && p <= 2 * price; });
+    if (valid.length < 2) return { tag: '', suppressHist: false };
+    var low = Math.min.apply(null, valid);
+    if (low >= price && valid.some(function (p) { return p > price; }))
+      return { tag: '<span class="tag tag-low">🔥 史低</span>', suppressHist: true };
+    if (low < price && price <= low * 1.02)
+      return { tag: '<span class="tag tag-low">接近史低</span>', suppressHist: false };
+    return { tag: '', suppressHist: false };
+  }
+  function tagsHTML(d, price, market) {
+    var tags = foundTag(d);
+    var ht = histTag(d, price);
+    tags += ht.tag;
+    if (market > price && verifiedBench(d) && !isExpiring(d)
+        && Math.round((1 - price / market) * 100) >= 30)
+      tags += '<span class="tag tag-drop">大降價</span>';
+    return { html: tags ? '<div class="tags">' + tags + '</div>' : '', suppressHist: ht.suppressHist };
+  }
   var SORTS = [
     { k: 'rec',   label: '推薦' },
     { k: 'off',   label: '折扣力度' },
@@ -211,10 +258,12 @@
     var src = String(d.source || '').trim(), sel = String(d.seller || '').trim();
     var norm = function (s) { return s.toLowerCase().replace(/[\s　]/g, ''); };
     var sellerHtml = (!sel || norm(sel) === norm(src)) ? '' : '<span>👤 ' + esc(sel) + '</span>';
+    var tg = tagsHTML(d, price, market);
     return '<div class="card"><div class="row">' + pic + '<div class="body">'
       + '<div class="top"><h3>' + esc(d.name) + '</h3>' + badge + shipHtml + '</div>'
       + '<div class="price"><span class="now">' + nowTxt + '</span>' + was + saveHtml + '</div>'
-      + histHTML(d, price)
+      + tg.html
+      + (tg.suppressHist ? '' : histHTML(d, price))
       + '<div class="meta"><span>📦 ' + esc(src) + '</span>' + sellerHtml + '<br><span>📝 ' + esc(d.note) + '</span></div>'
       + btn + '</div></div></div>';
   }

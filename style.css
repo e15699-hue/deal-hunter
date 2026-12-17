@@ -34,6 +34,12 @@ section h2{font-size:1.12rem;margin:16px 4px 10px;padding-left:10px;border-left:
 .meta span{margin-right:8px}
 .hist{font-size:.78rem;color:#7b8d9e;margin:-4px 0 8px}
 .hist b{color:#2e7d32}
+/* 商品卡標籤（2026-12-13 提案：上榜時間／史低／大降價，品牌粉系小標籤，
+   flex 換行不溢出、不遮商品圖與價格） */
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 7px}
+.tag{font-size:.7rem;font-weight:bold;line-height:1.5;border-radius:999px;padding:1px 8px;white-space:nowrap;border:1px solid #f3c3d3;background:#fff5f8;color:#ad1457}
+.tag-low{background:#d81b60;border-color:#d81b60;color:#fff}
+.tag-drop{background:#880e4f;border-color:#880e4f;color:#fff}
 .btn{display:inline-block;background:linear-gradient(135deg,#ec407a,#d81b60);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-size:1rem;font-weight:bold;min-height:44px;text-align:center;box-shadow:0 3px 10px rgba(216,27,96,.35);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .btn:hover{filter:brightness(1.07);box-shadow:0 5px 14px rgba(216,27,96,.42)}
 .btn:active{transform:scale(.97);box-shadow:0 2px 6px rgba(216,27,96,.3)}
