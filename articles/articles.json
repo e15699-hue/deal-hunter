@@ -202,10 +202,10 @@
   {
     "category": "長照照護",
     "date": "2026-11-07",
-    "excerpt": "長輩住機構每月最高補助 1.5 萬元，115 年度最高 18 萬元：長照 4 級以上或中度以上身障證明就能申請，按月認列、住滿半個月就算 1 個月；第二階段受理只到 12 月 16 日。",
+    "excerpt": "中、重度失能住民每月最高補助 15,000 元、每年最高 18 萬元，既有住民與身障加碼每月 5,000 元。115 年度申請已於 12 月 16 日截止，116 年起分上下半年申請（6/30、12/16 前），資格、按月認列與文件一次看懂。",
     "slug": "ltc-residential-subsidy-2026",
     "source_url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNzQvcmVsZmlsZS8xMTg1OC8xODc0MzAwLzg5N2Y2NDY0LTJiZmMtNDYwNy05NmRhLTVmOGZhNzEzMDRkYi5wZGY%3D&n=5L2P5rCR6KOc5Yqp5ZWP562U6ZuGKOawkeecvueJiCkucGRm&icon=..pdf",
-    "title": "2026 長照住宿補助升級：每月最高 1.5 萬、115 年度最高 18 萬，第二階段申請只到 12/16"
+    "title": "長照住宿補助每月最高 1.5 萬、每年最高 18 萬：115 年度申請已截止，116 年起分上下半年申請"
   },
   {
     "category": "育兒補助",
@@ -542,5 +542,13 @@
     "date": "2026-12-16",
     "excerpt": "新制兩筆可以疊加：新購 2,000cc 以下小客車減徵最高 5 萬元、150cc 以下機車 2,000 元；再報廢舊車汰舊換新，汽車再減 5 萬、機車再減 4,000，合計最高省 10 萬／6,000 元，優惠到 2030 年 12 月 31 日。舊車條件與 6 個月期限，4 步驟一次看懂。",
     "source_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=CFF0AED66A924262AF07F33007DD263C"
+  },
+  {
+    "category": "育兒補助",
+    "date": "2026-12-17",
+    "excerpt": "2027 年 1 月 1 日起輪狀病毒口服疫苗納入幼兒公費接種，公費對象為 2026 年 6 月 1 日（含）後出生幼兒。2 劑型滿 2、4 個月，3 劑型滿 2、4、6 個月，最大接種年齡 8 個月，6–7 月出生的寶寶窗口最緊，先預約。",
+    "slug": "rotavirus-vaccine-2027",
+    "source_url": "https://www.cdc.gov.tw/Bulletin/Detail/AKJEJRXb3ze37t3ziTbrEQ?typeid=9",
+    "title": "輪狀病毒疫苗 2027 年納入公費：2026 年 6 月 1 日後出生寶寶，2 劑／3 劑型 4 步驟接種"
   }
 ]
