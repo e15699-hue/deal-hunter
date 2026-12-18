@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:31",
+  "updated_at": "2026-12-18 13:53",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -393,7 +393,7 @@
       "image": "https://img.pchome.com.tw/cs/items/DEDJ04A900JJZN2/000001_1765863348.jpg",
       "has_affiliate": false,
       "affiliate_network": "",
-      "recommended": false,
+      "recommended": true,
       "flash": false,
       "found_at": "2026-12-17",
       "expiring": false,
@@ -495,31 +495,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "LEGO 樂高 城市系列 60480 黃色反鏟裝載機",
-      "price": 747,
-      "market_price": 1033,
-      "list_price": 1033,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        987,
-        1079
-      ],
-      "category": "母嬰玩具",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "2026-12-15主價PChome商品頁(DEDJ04-A900JZZ7O)curl JSON-LD直驗$747 InStock、圖片HEAD 200 image/jpeg；also PChome另一賣場商品頁(DEAS60-A900K2SE1)curl JSON-LD $987 InStock＋Yahoo商品頁(12110592)curl JSON-LD $1,079 InStock，同型號60480；平均$1,033，折扣27.7%｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
-      "url": "https://24h.pchome.com.tw/prod/DEDJ04-A900JZZ7O",
-      "image": "https://img.pchome.com.tw/cs/items/DEDJ04A900JZZ7O/yt000001_1789723063.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": true,
-      "flash": false,
-      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -1307,6 +1282,31 @@
       "stockup": false
     },
     {
+      "name": "SILLACE 春風3層厚手新肌感抽取式衛生紙 100抽x10包x7串/箱",
+      "price": 889,
+      "market_price": 1100,
+      "list_price": 1100,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1050,
+        1149
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 889 InStock；also：momo同規格1050與1149（皆開商品頁OG price in stock，兩筆不同商品頁）；also平均1100，折扣19.2%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAG0W-A900AW86M",
+      "image": "https://img.pchome.com.tw/cs/items/DAAG0WA900AW86M/000001_1643267292.png",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Avene 雅漾 B3彈力透亮精華霜 50ml(抗老乳霜)",
       "price": 1418,
       "market_price": 1739,
@@ -1401,6 +1401,31 @@
       "affiliate_network": "",
       "recommended": false,
       "orig_url": "https://www.momoshop.com.tw/product/15698480"
+    },
+    {
+      "name": "Avene 雅漾 Cica修復護手霜 100ml",
+      "price": 412,
+      "market_price": 499,
+      "list_price": 499,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        499,
+        499
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "Avene雅漾官方直營",
+      "note": "官方直營主價；also：PChome499、PChome官方直營499；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約17.4%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Avene雅漾官方直營-Cica修復護手霜-100ml-手部修護-11512013.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/72a490f44e-Gd-11512013.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "Panasonic 國際牌 負離子吹風機 EH-NE57-P（粉紅）",
@@ -1680,6 +1705,31 @@
       "stockup": false
     },
     {
+      "name": "Nike Zoom Vomero 5 女鞋 奶茶 HQ0458-200",
+      "price": 1929,
+      "market_price": 2300,
+      "list_price": 2301,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2296,
+        2305
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "also：PChome2296、2305，同型號HQ0458-200；尺寸庫存以下單頁為準；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約16.1%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Nike-Zoom-Vomero-5-女-奶茶-緩-11488067.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/b4783f42c2-Gd-11488067.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Nike Air Force 1 07 CW2288-111",
       "price": 2298,
       "market_price": 2737,
@@ -1725,6 +1775,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "New Balance 327 休閒鞋 U3271P0-D",
+      "price": 1573,
+      "market_price": 1871,
+      "list_price": 1871,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1762,
+        1980
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 1573 InStock；also：PChome他賣場同型號1762（curl JSON-LD InStock）、博客來同型號23cm 1980（商品頁OG price in stock）；also平均1871，折扣15.9%；鞋款尺寸依賣場庫存為準｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX69-A900K0EO9",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX69A900K0EO9/000001_1778727824.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -1822,6 +1897,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-17",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "SKECHERS GO RUN ELEVATE 2.0 女跑步鞋 129006NAT",
+      "price": 2354,
+      "market_price": 2790,
+      "list_price": 2790,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2690,
+        2890
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 2354 InStock；also：博客來同型號25.5cm 2690（商品頁OG in stock）、PChome他賣場同型號2890（curl JSON-LD InStock）；also平均2790，折扣15.6%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX7V-A900JUEPG",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX7VA900JUEPG/000001_1774321158.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Avene 雅漾 控油舒緩潔膚凝膠 200ml",
+      "price": 525,
+      "market_price": 622,
+      "list_price": 623,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        615,
+        630
+      ],
+      "category": "美妝保養",
+      "source": "PChome 24h",
+      "seller": "Avene雅漾官方直營",
+      "note": "官方直營主價；also：PChome615、630（Yahoo560經親驗為OutOfStock已排除）；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約15.7%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DDCU04-A900F26QU",
+      "image": "https://img.pchome.com.tw/cs/items/DDCU04A900F26QU/000007_1754454624.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -2348,6 +2473,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "ASICS Novablast 5 EKIDEN 男慢跑鞋 1011C224-300",
+      "price": 2696,
+      "market_price": 3078,
+      "list_price": 3079,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2877,
+        3280
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心（運動世界）",
+      "note": "also：Yahoo其他賣場2877、3280，同型號1011C224-300；尺寸庫存以下單頁為準；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約12.4%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0268265331484",
+      "image": "https://img.yec.tw/cl/api/res/1.2/ExM2Q6URks_2DinFaA36hg--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/81d8/item/p0268265331484-item-ab59xf4x1000x1000-m.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -2903,6 +3053,31 @@
       "stockup": false
     },
     {
+      "name": "Catpool 貓侍成貓食譜主食罐 85g 24入組",
+      "price": 1018,
+      "market_price": 1140,
+      "list_price": 1140,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1080,
+        1200
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 1018 InStock；also：博客來同規格85g24入1080（商品頁OG in stock）、PChome他賣場同規格1200（curl JSON-LD InStock）；also平均1140，折扣10.7%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBVKY-A900I1TM5",
+      "image": "https://img.pchome.com.tw/cs/items/DEBVKYA900I1TM5/000001_1730875407.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Cesar 西莎 風味餐盒 100g*24入",
       "price": 646,
       "market_price": 722,
@@ -2948,6 +3123,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-17",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "LEGO 樂高極速賽車系列 77255 閃電麥坤",
+      "price": 571,
+      "market_price": 637,
+      "list_price": 637,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        615,
+        659
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 571 InStock；also：momo官方615、momo他賣場659（皆開商品頁OG price in stock）；also平均637，折扣10.4%；博客來829為缺貨標價未採用｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ05-A900JJZE9",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ05A900JJZE9/000001_1781508180.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -3422,6 +3622,31 @@
       "stockup": false
     },
     {
+      "name": "橘子工坊天然無香精制菌洗衣精補充包1700ml x6包",
+      "price": 1099,
+      "market_price": 1199,
+      "list_price": 1199,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1299,
+        1099
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h購物",
+      "seller": "",
+      "note": "2026-12-18複核C轉正：主價PChome DAAK01-A900JIDN4今日curl JSON-LD $1,099 InStock、圖片HEAD 200 image/jpeg；also Yahoo gdid7697309今日curl JSON-LD $1,299 InStock（1700ml x6同規格）、博客來 N001901242今日browser.open商品頁 $1,099 in stock（1700ml x6包/箱同規格）。also平均$1,199，折扣8.3%，主價與博客來並列查到最低。market_price=also平均1199。｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAK01-A900JIDN4",
+      "image": "https://img.pchome.com.tw/cs/items/DAAK01A900JIDN4/000001_1764903785.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "TOMA-PRO 優格 經典系列狗飼料 7kg（幼犬／成犬／高齡五款任選）",
       "price": 1054,
       "market_price": 1148,
@@ -3750,6 +3975,56 @@
       "stockup": false
     },
     {
+      "name": "ANDYMAY2 20L 藤原五開門巨無霸折疊收納箱 OH-Q262",
+      "price": 329,
+      "market_price": 355,
+      "list_price": 355,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        330,
+        380
+      ],
+      "category": "居家生活",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "also：Yahoo ONE HOUSE同款20L藤原五開門330、PChome ANDYMAY2同款380；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約7.3%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/ANDYMAY2-20L-藤原五開門巨無霸折疊收納箱-OH-Q262-可疊加-掀蓋整理箱-收納櫃-12149271.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/BD52CDBB83-SP-22955551.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Royal Canin 法國皇家理想體態成貓飼料 F32 10KG",
+      "price": 2549,
+      "market_price": 2749,
+      "list_price": 2749,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2699,
+        2799
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價PChome商品頁curl JSON-LD 2549 InStock，低於pending紀錄2699為新低；also：momo官方2699（商品頁OG in stock）、momo店+同款10KG規格2799（商品頁價格區間2799~3699，低價對應10KG）；also平均2749，折扣7.3%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900IOWYC",
+      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900IOWYC/000001_1769409531.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "SONY 索尼 WF-C710N 真無線降噪藍牙耳機 (公司貨 保固12個月）",
       "price": 2680,
       "market_price": 2890,
@@ -3796,6 +4071,31 @@
       "affiliate_network": ""
     },
     {
+      "name": "JBL Flip 7 可攜型防水藍牙喇叭 黑色",
+      "price": 4290,
+      "market_price": 4616,
+      "list_price": 4616,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        4551,
+        4680
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "also：Yahoo購物中心4551、PChome4680；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約7.1%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DCAIEF-A900K12L0",
+      "image": "https://img.pchome.com.tw/cs/items/DCAIEFA900K12L0/000001_1797466288.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ECO 艾可 Clean 天然環保 豆腐貓砂 7L X 6包",
       "price": 768,
       "market_price": 825,
@@ -3816,6 +4116,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-04",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Panasonic 國際牌 6L 除濕機 F-Y12PM",
+      "price": 5652,
+      "market_price": 6064,
+      "list_price": 6065,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        5977,
+        6152
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "also：Yahoo其他賣場5977、6152，另查PChome6291；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約6.8%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Panasonic-國際牌-6L-除濕機F-Y12PM-11819200.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/44053E7260-SP-21186974.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -3964,6 +4289,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "JBL Charge 6 可攜式防水藍牙喇叭 黑色",
+      "price": 6280,
+      "market_price": 6680,
+      "list_price": 6680,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        6380,
+        6980
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "also：PChome公司貨6380、Yahoo購物中心6980；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約6.0%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://24h.pchome.com.tw/prod/DCAIEF-A900JKH12",
+      "image": "https://img.pchome.com.tw/cs/items/DCAIEFA900JKH12/000001_1797464124.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
@@ -4343,6 +4693,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "SAMPO 聲寶 10.5L 一級能效智慧全能除濕機 AD-W520T",
+      "price": 7591,
+      "market_price": 7935,
+      "list_price": 7935,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        7880,
+        7990
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "also：Yahoo其他賣場7880、7990；跨平台搜尋未查到更低價，官網建議價8590未計入also；主價與also皆curl開商品頁驗JSON-LD price+InStock，圖片curl -I 200 image/jpeg；折扣約4.3%｜2026-12-18 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/SAMPO聲寶-10-5L一級能效智慧全能除濕機-AD-W520T-11775702.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/340E37E7A2-SP-20987044.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-18",
       "expiring": false,
       "stockup": false
     },
