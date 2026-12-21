@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:21",
+  "updated_at": "2026-12-21 11:18",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -769,6 +769,31 @@
       "stockup": false
     },
     {
+      "name": "ASICS GEL-NIMBUS 27 男慢跑鞋 藍/米 1011B958-403",
+      "price": 3052,
+      "market_price": 3984,
+      "list_price": 3984,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3984,
+        3984
+      ],
+      "category": "運動戶外",
+      "source": "PChome24h購物",
+      "seller": "PChome24h購物",
+      "note": "主價驗證：2026-12-21 curl 商品頁 JSON-LD price=3052、InStock（滿1件96折，網路價3180）；圖片 HEAD 200 image/jpeg。also 同型號1011B958-403（飛比2026-12-21核對）：蝦皮商城宏亮運動精品3984、大自在運動3984、運動GO 3984，取3984、3984。折扣 (3984-3052)/3984=23.4%。排除：寬楦預購款2888為不同楦型且預購、1011B958-400藍綠3436為不同配色，均不混比。現站227筆無同型號。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX7V-A900J7SL3",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX7VA900J7SL3/000007_1757318806.jpg?width=480",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Dyson 戴森 HushJet Purifier Compact HJ10 噴射氣流空氣清淨機（冰川藍）",
       "price": 9900,
       "market_price": 12900,
@@ -1384,6 +1409,31 @@
       "stockup": false
     },
     {
+      "name": "KLORANE 蔻蘿蘭官方直營 控油洗髮精 400ml",
+      "price": 499,
+      "market_price": 624,
+      "list_price": 624,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        599,
+        649
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心（蔻蘿蘭官方直營）",
+      "note": "主價2026-12-21 curl Yahoo商品頁JSON-LD price499、InStock，圖片HEAD 200。also同規格400ml：蝦皮商城康是美599、momo 649（飛比2026-12-21核對）；非官方低價不採。對照均價624，便宜20.0%。現站僅極淨抗屑款，不同品。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/蔻蘿蘭官方直營-控油洗髮精400ml-11553445.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/0f7fab2063-Gd-11553445.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "New Balance 紐巴倫 880R 男女 休閒鞋 U880R2QR-D",
       "price": 2499,
       "market_price": 3122,
@@ -1405,6 +1455,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "adidas 愛迪達 Sambae W 女鞋 白棕 德訓鞋 JQ0982",
+      "price": 1481,
+      "market_price": 1842,
+      "list_price": 1842,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1804,
+        1880
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-21 curl Yahoo商品頁JSON-LD price1481、InStock，圖片HEAD 200。also同型號JQ0982白棕：PChome 24h 1804（搜尋頁直驗，網路價1880折後1804）、momo 1880（飛比2026-12-21核對）。對照均價1842，便宜19.6%。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-休閒鞋-Sambae-11771265.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/EC638649A7-SP-20970983.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
       "expiring": false,
       "stockup": false
     },
@@ -2454,6 +2529,31 @@
       "stockup": false
     },
     {
+      "name": "CeraVe 適樂膚 溫和泡沫潔膚露 236ml（官方旗艦店）",
+      "price": 365,
+      "market_price": 429,
+      "list_price": 429,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        429,
+        429
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心（CeraVe適樂膚官方旗艦店）",
+      "note": "主價2026-12-21 curl Yahoo商品頁JSON-LD price365、InStock，圖片HEAD 200。also同規格236ml官方通路：momo 429、蝦皮商城屈臣氏429（飛比2026-12-21核對）；非官方低價不採。對照均價429，便宜14.9%。現站為473ml版，不同規格。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/CERAVE適樂膚-溫和泡沫潔膚露-236ml-9837163.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/a7ad58757e-Product-39273452.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "SONY 索尼 WF-1000XM6 旗艦真無線藍牙耳機 (公司貨 保固 12+6 個月)",
       "price": 6800,
       "market_price": 7990,
@@ -2500,6 +2600,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "CeraVe 適樂膚 長效潤澤修護霜 340g（官方旗艦店）",
+      "price": 527,
+      "market_price": 619,
+      "list_price": 619,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        619,
+        619
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心（CeraVe適樂膚官方旗艦店）",
+      "note": "主價2026-12-21 curl Yahoo商品頁JSON-LD price527、InStock，圖片HEAD 200。also同規格340g官方通路：PChome 24h 619（搜尋頁直驗）、momo 619（飛比2026-12-21核對）；非官方/平行輸入低價不採。對照均價619，便宜14.9%。現站無此品（473ml清爽乳為不同品）。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/CeraVe適樂膚-長效潤澤修護霜340g-長效潤-8735191.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/bc186df52c-Gd-8735191.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
       "expiring": false,
       "stockup": false
     },
@@ -2901,6 +3026,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "BIODERMA 貝膚黛瑪 舒益輕沐浴油 200ml",
+      "price": 349,
+      "market_price": 399,
+      "list_price": 399,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        399,
+        399
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心官方直營",
+      "seller": "",
+      "note": "2026-12-21複核C轉正：主價Yahoo官方直營gdid12101617今日curl JSON-LD $349 InStock、圖片HEAD 200（化妝品官方通路）；also PChome DDAFYA-A900IIMLG【官方】舒益輕沐浴油200ml今日curl JSON-LD $399 InStock、蝦皮商城貝膚黛瑪官方旗艦店同規格200ml官方直營$399（今日飛比列載）；旋轉拍賣$200為個人賣家非官方通路不計。also平均$399，折扣約12.5%。與現站227筆不重複。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/BIODERMA-貝膚黛瑪-舒益輕沐浴油-200ml-12101617.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/1ae2544cb2-Gd-12101617.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
       "expiring": false,
       "stockup": false
     },
@@ -4029,6 +4179,31 @@
       "stockup": false
     },
     {
+      "name": "Tefal 特福 極致黑艷系列28公分不沾鍋深平底鍋",
+      "price": 599,
+      "market_price": 659,
+      "list_price": 659,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        659,
+        659
+      ],
+      "category": "居家生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價2026-12-21 curl PChome商品頁JSON-LD price599、InStock，圖片HEAD 200。also同款28CM深平底鍋（無蓋）：Yahoo購物中心659（搜尋頁直驗）、momo 659（飛比2026-12-21核對）；含玻璃蓋版規格不同不採。對照均價659，便宜9.1%。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://24h.pchome.com.tw/prod/DEAWNC-A900FV1W5",
+      "image": "https://img.pchome.com.tw/cs/items/DEAWNCA900FV1W5/000001_1777521499.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "SOLUTION 耐吉斯 Energy能量碗系列全齡犬飼料 10磅(4.54kg)",
       "price": 1080,
       "market_price": 1188,
@@ -4051,6 +4226,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-19",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Coleman 寬版摺疊高背椅 CM-38846 綠橄欖",
+      "price": 1800,
+      "market_price": 1980,
+      "list_price": 1980,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1800,
+        2160
+      ],
+      "category": "運動戶外",
+      "source": "PChome24h購物",
+      "seller": "PChome24h購物",
+      "note": "主價驗證：2026-12-21 curl 商品頁 JSON-LD price=1800、InStock（原價3600）；圖片 HEAD 200 image/jpeg。also 同型號CM-38846綠橄欖（飛比2026-12-21核對）：momo1800（與主價同為最低）、蝦皮商城德晉登山露營2160；樂天川山岳海2650、friDay2784、Yahoo3240、蝦皮多家3240為較高價未取。折扣 (1980-1800)/1980=9.1%。現站227筆無Coleman同型號。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://24h.pchome.com.tw/prod/DEBQU5-A900FO7HR",
+      "image": "https://img.pchome.com.tw/cs/items/DEBQU5A900FO7HR/000001_1666248440.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
       "expiring": false,
       "stockup": false
     },
@@ -4555,6 +4755,32 @@
       "stockup": false
     },
     {
+      "name": "chicco Goodnight 輕旅折疊嬰兒遊戲床（多色）",
+      "price": 2411,
+      "market_price": 2601,
+      "list_price": 2601,
+      "benchmark_n": 4,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2411,
+        2480,
+        2911
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome24h購物",
+      "seller": "PChome24h購物",
+      "note": "主價驗證：2026-12-21 curl 商品頁 JSON-LD price=2411、InStock（原價4180）；圖片 HEAD 200 image/jpeg。also 同款（飛比2026-12-21核對）：momo2411（與主價同為最低）、Yahoo購物中心官方直營2480、蝦皮商城chicco官方直營2911；博客來2980、ETMall3344為較高價未取。折扣 (2601-2411)/2601=7.3%。現站227筆無同款。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://24h.pchome.com.tw/prod/DWACW3-A900JKGQH",
+      "image": "https://img.pchome.com.tw/cs/items/DWACW3A900JKGQH/000001_1766114015.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Royal Canin 法國皇家理想體態成貓飼料 F32 10KG",
       "price": 2549,
       "market_price": 2749,
@@ -4671,6 +4897,31 @@
       "found_at": "2026-12-19",
       "expiring": false,
       "stockup": true
+    },
+    {
+      "name": "New Balance 紐巴倫 471 休閒鞋 米色綠 U4715MR-D",
+      "price": 1469,
+      "market_price": 1580,
+      "list_price": 1580,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1580,
+        1580
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-21 curl Yahoo商品頁JSON-LD price1469、InStock，圖片HEAD 200。also同型號U4715MR-D米綠：ETMall東森1580、momo 1580（飛比2026-12-21核對；官方旗艦3480為離群高價不採）。對照均價1580，便宜7.0%。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/New-Balance-休閒鞋-NB-11954887.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/8D54AF5677-SP-21918445.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "Nike Revolution 8 男慢跑鞋 HJ9198-303",
@@ -4922,6 +5173,31 @@
       "stockup": false
     },
     {
+      "name": "Kingston 金士頓 NV3 500GB Gen4 PCIe SSD 固態硬碟 (SNV3S/500G)",
+      "price": 2999,
+      "market_price": 3199,
+      "list_price": 3199,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3199,
+        3199
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "主價2026-12-21 curl PChome商品頁JSON-LD price2999、InStock（網路價3570折後2999），圖片HEAD 200。also同型號SNV3S/500G：Yahoo購物中心3199（搜尋頁直驗）、momo 3199（飛比2026-12-21核對）。對照均價3199，便宜6.3%。現站為1TB版，不同規格。｜2026-12-21 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://24h.pchome.com.tw/prod/DRAH6Y-A900JQ00N",
+      "image": "https://img.pchome.com.tw/cs/items/DRAH6YA900JQ00N/000001_1770621281.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "【NEW STAR】後背包 簡約機能防水多口袋收納筆電包包 男 女 男包 BK298(大容量 電腦包)",
       "price": 1359,
       "market_price": 1449,
@@ -4943,6 +5219,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Panasonic 國際牌 18L 變頻高效型除濕機 F-YV36NN",
+      "price": 17248,
+      "market_price": 18388,
+      "list_price": 18388,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        18525,
+        18250
+      ],
+      "category": "家電",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-15複核C轉正（改主價）：PChome DMBQ4Y-A900JB37D今日curl JSON-LD $16,268 InStock（限時下殺12/15-12/16任選1件83折）、圖片HEAD 200 image/jpeg；also Yahoo gdid11860755今日curl JSON-LD $18,525 InStock、PChome DMBQ3P-A900JFJMO今日curl JSON-LD $18,250 InStock（皆F-YV36NN同型號），also平均$18,387.5，主價低約11.5%。與現有112筆不重複。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）｜2026-12-16 價格更新（$16,268→$17,248，83折檔期結束改88折，抽查員D＋主代理 PChome JSON-LD 直驗；also 平均 $18,388 沿用，-6.2%）｜2026-12-17 價格更新（$17,248→$17,640，抽查員D直驗 InStock；also 平均 $18,388 沿用，-4.1%）｜2026-12-21 價格更新（$17,640->$17,248 降價，抽查D PChome JSON-LD InStock，仍比對照$18,388便宜6.2%）",
+      "url": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JB37D",
+      "image": "https://img.pchome.com.tw/cs/items/DMBQ4YA900JB37D/000001_1795597746.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -5622,31 +5923,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-18",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "Panasonic 國際牌 18L 變頻高效型除濕機 F-YV36NN",
-      "price": 17640,
-      "market_price": 18388,
-      "list_price": 18388,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        18525,
-        18250
-      ],
-      "category": "家電",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "2026-12-15複核C轉正（改主價）：PChome DMBQ4Y-A900JB37D今日curl JSON-LD $16,268 InStock（限時下殺12/15-12/16任選1件83折）、圖片HEAD 200 image/jpeg；also Yahoo gdid11860755今日curl JSON-LD $18,525 InStock、PChome DMBQ3P-A900JFJMO今日curl JSON-LD $18,250 InStock（皆F-YV36NN同型號），also平均$18,387.5，主價低約11.5%。與現有112筆不重複。｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）｜2026-12-16 價格更新（$16,268→$17,248，83折檔期結束改88折，抽查員D＋主代理 PChome JSON-LD 直驗；also 平均 $18,388 沿用，-6.2%）｜2026-12-17 價格更新（$17,248→$17,640，抽查員D直驗 InStock；also 平均 $18,388 沿用，-4.1%）",
-      "url": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JB37D",
-      "image": "https://img.pchome.com.tw/cs/items/DMBQ4YA900JB37D/000001_1795597746.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     }
