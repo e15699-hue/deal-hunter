@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:18",
+  "updated_at": "2026-12-22 11:23",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -593,6 +593,30 @@
       "affiliate_network": "",
       "recommended": false,
       "orig_url": "https://www.momoshop.com.tw/product/5460495"
+    },
+    {
+      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
+      "price": 1099,
+      "market_price": 1500,
+      "list_price": 1500,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1500
+      ],
+      "category": "寵物生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）｜2026-12-22 價格更新（$1,199->$1,099，抽查D momo 12/22限時下殺 in stock，仍比對照$1,500便宜26.7%，檔期僅今日明日再查）",
+      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
+      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "CORELLE 康寧 純白5件式餐盤組",
@@ -1356,30 +1380,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-19",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
-      "price": 1199,
-      "market_price": 1500,
-      "list_price": 1500,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1500
-      ],
-      "category": "寵物生活",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）",
-      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
-      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "",
       "expiring": false,
       "stockup": false
     },
@@ -3380,6 +3380,31 @@
       "stockup": false
     },
     {
+      "name": "Asics 休閒鞋 GEL-1130 女鞋 白 奶茶色 復古 緩震 亞瑟膠 亞瑟士 1202A164123",
+      "price": 1580,
+      "market_price": 1780,
+      "list_price": 1780,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1780,
+        1780
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-22 curl Yahoo商品頁JSON-LD price=1580、availability=InStock親驗，圖片HEAD 200 image/jpeg；also飛比2026-12-22核對：momo1780、蝦皮商城1780（ETMall1780、樂天1880），主價為最低，較also平均1780便宜約11.2%。現站為1203A609-106白銀，不同型號。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Asics-休閒鞋-GEL-1130-11693252.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/A90DFD0012-SP-20557863.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "臭味滾 貓貓除臭噴霧 500ML",
       "price": 540,
       "market_price": 608,
@@ -4379,6 +4404,31 @@
       "stockup": false
     },
     {
+      "name": "【MERRELL】Agility Peak 5 男 戶外 登山 越野鞋 抓地力 透氣 黃(ML068331)",
+      "price": 2790,
+      "market_price": 3046,
+      "list_price": 3046,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2880,
+        3212
+      ],
+      "category": "運動戶外",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，促銷價2790、in stock；圖片 HEAD 200 image/webp。also 同型號ML068331（飛比2026-12-22核對）：Yahoo購物中心2880、全聯線上購3212；蝦皮商城3380、PChome4122為較高價未取。折扣 (3046-2790)/3046=8.4%。現站238筆無同型號。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1745460141/goodsimg/0013/943/356/13943356_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "橘子工坊天然無香精制菌洗衣精補充包1700ml x6包",
       "price": 1099,
       "market_price": 1199,
@@ -4400,6 +4450,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "DR.WU 杏仁酸溫和煥膚精華8%15ML",
+      "price": 720,
+      "market_price": 785,
+      "list_price": 785,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        720,
+        850
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "DR.WU達爾膚官方旗艦店（Yahoo購物中心）",
+      "note": "主價2026-12-22 curl Yahoo官方旗艦商品頁JSON-LD price=720、availability=InStock親驗，圖片HEAD 200 image/jpeg；also官方通路飛比2026-12-22核對：蝦皮商城官方720、momo850，主價並列官方最低，較also平均785便宜約8.3%。美妝只收官方通路，非官方低價不採。現站DR.WU為玻尿酸精華/杏仁酸18% 30ml，不同品。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/DR-WU杏仁酸溫和煥膚精華8-15ML-全新升級-10530047.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/4b0d21c13f-Gd-10530047.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
       "expiring": false,
       "stockup": false
     },
@@ -4528,6 +4603,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "DR.WU 杏仁酸毛孔緊緻化妝水150ML",
+      "price": 765,
+      "market_price": 832,
+      "list_price": 833,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        765,
+        900
+      ],
+      "category": "美妝保養",
+      "source": "Yahoo購物中心",
+      "seller": "DR.WU達爾膚官方旗艦店（Yahoo購物中心）",
+      "note": "主價2026-12-22 curl Yahoo官方旗艦商品頁JSON-LD price=765、availability=InStock親驗，圖片HEAD 200 image/jpeg；also官方通路飛比2026-12-22核對：蝦皮商城官方765、momo900（ETMall亦765），主價並列官方最低，較also平均833便宜約8.2%。美妝只收官方通路，非官方低價（iOPEN 395-449等）不採。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/DR-WU杏仁酸毛孔緊緻化妝水150mL-11163991.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/8866118BDC-Product-35377527.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
       "expiring": false,
       "stockup": false
     },
@@ -4676,6 +4776,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-17",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Vans 休閒鞋 V36CF AC Old Skool 男鞋 女鞋 日本線 防水鞋面 黑 栓扣 6808190001",
+      "price": 1369,
+      "market_price": 1480,
+      "list_price": 1480,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1480,
+        1480
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-22 curl Yahoo商品頁JSON-LD price=1369、availability=InStock親驗，圖片HEAD 200 image/jpeg；also飛比2026-12-22核對：momo1480、ETMall東森1480（蝦皮商城/friDay/博客來亦1480），主價為最低，較also平均1480便宜約7.5%。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Vans-休閒鞋-V36CF-AC-11761599.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/B13B629943-SP-20914296.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
       "expiring": false,
       "stockup": false
     },
@@ -4924,6 +5049,31 @@
       "stockup": false
     },
     {
+      "name": "Puma 休閒鞋 RS-X TMNT 男鞋 忍者龜聯名 黑 綠 緩震 聯名 運動鞋 402373-01",
+      "price": 1469,
+      "market_price": 1580,
+      "list_price": 1580,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1580,
+        1580
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-22 curl Yahoo商品頁JSON-LD price=1469、availability=InStock親驗，圖片HEAD 200 image/jpeg；also飛比2026-12-22核對：ETMall東森1580、momo1580（蝦皮商城/friDay/樂天亦1580），主價為最低，較also平均1580便宜約7.0%。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Puma-休閒鞋-RS-X-TMNT-11828731.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/D9D74BCBFE-SP-21217944.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Nike Revolution 8 男慢跑鞋 HJ9198-303",
       "price": 1317,
       "market_price": 1416,
@@ -5121,6 +5271,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-29",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【Joie】i-Spin 360 0-4歲全方位汽座/安全座椅-附可拆式遮陽頂篷",
+      "price": 11111,
+      "market_price": 11900,
+      "list_price": 11900,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        11900,
+        11900
+      ],
+      "category": "母嬰玩具",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，限時折後價11111（促銷價11900，滿1件折789）、in stock；圖片 HEAD 200 image/webp。also 同款0-4歲全方位汽座附遮陽頂篷（飛比2026-12-22核對）：蝦皮商城奇哥11900、蝦皮商城卡多摩11900（另宜兒樂/安琪兒/佳兒園皆11900）。折扣 (11900-11111)/11900=6.6%。二手2000-2600排除；福利品11212為福利品不混比。現站238筆無同款。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1792581363/goodsimg/0008/786/279/8786279_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
       "expiring": false,
       "stockup": false
     },
@@ -5777,6 +5952,31 @@
       "stockup": false
     },
     {
+      "name": "【田原香】常溫版-無藥材/原味Plus滴雞精10入 (60ml/入 嘗鮮推薦 常溫保存 ) 送禮 小禮盒",
+      "price": 1725,
+      "market_price": 1812,
+      "list_price": 1812,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1725,
+        1899
+      ],
+      "category": "食品日用",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，促銷價1725、in stock；圖片 HEAD 200 image/webp。also 同規格常溫版60mlx10入（飛比2026-12-22核對）：蝦皮商城田原香官方直營1725（與主價同為最低）、酷澎1899。折扣 (1812-1725)/1812=4.8%。Yahoo1511為冷凍版不同規格排除。現站238筆無同款。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1783424222/goodsimg/0015/456/457/15456457_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "橘子工坊 天然無香精制菌洗衣精 1800ml",
       "price": 299,
       "market_price": 314,
@@ -5852,6 +6052,32 @@
       "stockup": false
     },
     {
+      "name": "【Real Power 瑞威】天然平衡 貓糧2號 森林燉雞 腸胃健康配方 2kg(全齡貓 貓乾糧 貓飼料 SNQ)",
+      "price": 714,
+      "market_price": 747,
+      "list_price": 747,
+      "benchmark_n": 4,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        714,
+        756,
+        770
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，限時折後價714（促銷價840，12/18-12/23瑞威85折）、in stock；圖片 HEAD 200 image/webp。also 同款2號森林燉雞2kg（飛比2026-12-22核對）：Yahoo購物中心714（與主價同為最低）、ETMall756、台灣全球商城770；蝦皮商城840、PChome832為較高價未取。折扣 (747-714)/747=4.4%。蝦皮商城450為2號/3號2KG/4KG多規格起價無法確認同規格，排除。現站238筆無同款。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1791195415/goodsimg/0007/116/170/7116170_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Black Diamond Spot 高防水頭燈 620672 墨灰",
       "price": 1539,
       "market_price": 1610,
@@ -5923,6 +6149,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "HERAN 禾聯 石墨烯陶瓷電暖器 HPH-01UN010",
+      "price": 579,
+      "market_price": 599,
+      "list_price": 599,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        599,
+        599
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-22 curl Yahoo商品頁JSON-LD price=579、availability=InStock親驗，圖片HEAD 200 image/jpeg；also飛比2026-12-22核對：momo599、蝦皮商城599，主價並列最低（myfone/friDay亦579；myfone564為預購排除），較also平均599便宜約3.3%，折扣弱但符合標準。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://tw.buy.yahoo.com/gdsale/HERAN-禾聯-石墨烯陶瓷電暖器-HPH-01UN010-11269467.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/e42200f8ee-Gd-11269467.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【Real Power 瑞威】天然平衡 犬糧2號 森林燉雞 腸胃健康配方 2kg(全齡犬 狗乾糧 狗飼料)",
+      "price": 646,
+      "market_price": 665,
+      "list_price": 665,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        646,
+        684
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，限時折後價646（促銷價760，12/18-12/23瑞威85折）、in stock；圖片 HEAD 200 image/webp。also 同款犬糧2號森林燉雞2kg（飛比2026-12-22核對）：ETMall646（與主價同為最低）、酷澎684（Yahoo購物中心亦684）。折扣 (665-646)/665=2.9%。現站238筆無同款。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i4.momoshop.com.tw/1791195421/goodsimg/0006/991/641/6991641_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-22",
       "expiring": false,
       "stockup": false
     }
