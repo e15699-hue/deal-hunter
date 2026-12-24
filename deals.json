@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:26",
+  "updated_at": "2026-12-24 11:30",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -644,30 +644,6 @@
       "affiliate_network": "",
       "recommended": false,
       "orig_url": "https://www.momoshop.com.tw/product/5460495"
-    },
-    {
-      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
-      "price": 1099,
-      "market_price": 1500,
-      "list_price": 1500,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1500
-      ],
-      "category": "寵物生活",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）｜2026-12-22 價格更新（$1,199->$1,099，抽查D momo 12/22限時下殺 in stock，仍比對照$1,500便宜26.7%，檔期僅今日明日再查）",
-      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
-      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "",
-      "expiring": false,
-      "stockup": false
     },
     {
       "name": "New Balance 休閒鞋 471 男鞋 女鞋 米 棕 麂皮 復古 NB 紐巴倫 U471AI-D",
@@ -1456,6 +1432,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-19",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
+      "price": 1199,
+      "market_price": 1500,
+      "list_price": 1500,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1500
+      ],
+      "category": "寵物生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）｜2026-12-22 價格更新（$1,199->$1,099，抽查D momo 12/22限時下殺 in stock，仍比對照$1,500便宜26.7%，檔期僅今日明日再查）｜2026-12-24 價格更新（$1,099->$1,199，抽查D momo 12/23限時結束、新檔期至12/31，仍比對照$1,500便宜20.1%）",
+      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
+      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "",
       "expiring": false,
       "stockup": false
     },
@@ -3936,6 +3936,32 @@
       "stockup": false
     },
     {
+      "name": "adidas Ultraboost 5 W 女鞋 JH9063 綠",
+      "price": 2007,
+      "market_price": 2242,
+      "list_price": 2242,
+      "benchmark_n": 4,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2166,
+        2280,
+        2280
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-24複核C轉正：Yahoo主價$2,007（主代理curl JSON-LD InStock、圖片200親驗）；同型號JH9063 also friDay $2,166、momo $2,280、PChome $2,280（飛比2026-12-24），平均$2,242，便宜10.5%且低於also最低｜2026-12-24 新上架（主代理親驗主價/圖片：PChome/Yahoo JSON-LD、momo browser.open）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-愛迪達-5-W-綠-12187556.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/B322CA3590-SP-23132805.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-24",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "LEGO 樂高極速賽車系列 77255 閃電麥坤",
       "price": 571,
       "market_price": 637,
@@ -4959,6 +4985,33 @@
       "stockup": false
     },
     {
+      "name": "Pubu Pubook Mobile 6.13吋彩色閱讀器 + 飽讀Lifetime 電子書",
+      "price": 7970,
+      "market_price": 8640,
+      "list_price": 8390,
+      "benchmark_n": 5,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        8390,
+        8390,
+        8890,
+        8890
+      ],
+      "category": "3C數位",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $7,970（browser.open 商品頁直驗、InStock；促銷價 $8,390 再 95折）；PChome 驚喜折 11/18 截止、今日漲回 $8,390（curl JSON-LD 直驗）、Pubu 官網 $8,390、誠品線上 $8,890、熊老闆 $8,890，平均 $8,640，現省 $670（-7.8%）｜2026-12-20 價格更新（$7,970->$8,222，momo 98折至12/31，抽查D直驗 in stock 庫存低於5組，仍比對照$8,640便宜4.8%）｜2026-12-24 價格更新（$8,222->$7,970，抽查D momo 12/23~01/04滿1件95折，仍比對照$8,640便宜7.8%）",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15006415",
+      "image": "https://i1.momoshop.com.tw/1783001852/goodsimg/0015/006/415/15006415_OR_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-18",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "HUGGIES 好奇純水嬰兒濕巾加厚型 80抽x10包/箱",
       "price": 359,
       "market_price": 389,
@@ -5555,6 +5608,31 @@
       "stockup": false
     },
     {
+      "name": "Xiaomi 小米 米家無線吸塵器 4C",
+      "price": 2812,
+      "market_price": 2999,
+      "list_price": 2999,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2999,
+        2999
+      ],
+      "category": "家電",
+      "source": "PChome 24h購物",
+      "seller": "小米官方旗艦館（PChome）",
+      "note": "2026-12-24親自開PChome商品頁驗證JSON-LD售價NT$2,812、InStock，url與image curl皆200；also明細：小米台灣官網mi.com/tw NT$2,999（2026-12-24搜尋、約3小時前爬取，InStock）、蝦皮小米官方旗艦店NT$2,999（選購指南約9天前更新）；also平均NT$2,999，便宜6.2%。｜2026-12-24 新上架（主代理親驗主價/圖片：PChome/Yahoo JSON-LD、momo browser.open）",
+      "url": "https://24h.pchome.com.tw/prod/DMAXAZ-A900KCKBL",
+      "image": "https://img.pchome.com.tw/cs/items/DMAXAZA900KCKBL/000001_1787814181.png",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-24",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "【NEW STAR】後背包 簡約機能防水多口袋收納筆電包包 男 女 男包 BK298(大容量 電腦包)",
       "price": 1359,
       "market_price": 1449,
@@ -6110,33 +6188,6 @@
       "stockup": false
     },
     {
-      "name": "Pubu Pubook Mobile 6.13吋彩色閱讀器 + 飽讀Lifetime 電子書",
-      "price": 8222,
-      "market_price": 8640,
-      "list_price": 8390,
-      "benchmark_n": 5,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        8390,
-        8390,
-        8890,
-        8890
-      ],
-      "category": "3C數位",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $7,970（browser.open 商品頁直驗、InStock；促銷價 $8,390 再 95折）；PChome 驚喜折 11/18 截止、今日漲回 $8,390（curl JSON-LD 直驗）、Pubu 官網 $8,390、誠品線上 $8,890、熊老闆 $8,890，平均 $8,640，現省 $670（-7.8%）｜2026-12-20 價格更新（$7,970->$8,222，momo 98折至12/31，抽查D直驗 in stock 庫存低於5組，仍比對照$8,640便宜4.8%）",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15006415",
-      "image": "https://i1.momoshop.com.tw/1783001852/goodsimg/0015/006/415/15006415_OR_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-18",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "Unicharm 消臭大師 尿尿後消臭貓砂 礦砂 5L（綠茶香/肥皂香）",
       "price": 218,
       "market_price": 229,
@@ -6354,31 +6405,6 @@
       "note": "主價2026-12-22 curl Yahoo商品頁JSON-LD price=579、availability=InStock親驗，圖片HEAD 200 image/jpeg；also飛比2026-12-22核對：momo599、蝦皮商城599，主價並列最低（myfone/friDay亦579；myfone564為預購排除），較also平均599便宜約3.3%，折扣弱但符合標準。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
       "url": "https://tw.buy.yahoo.com/gdsale/HERAN-禾聯-石墨烯陶瓷電暖器-HPH-01UN010-11269467.html",
       "image": "https://img.yec.tw/zp/MerchandiseImages/e42200f8ee-Gd-11269467.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-22",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "【Real Power 瑞威】天然平衡 犬糧2號 森林燉雞 腸胃健康配方 2kg(全齡犬 狗乾糧 狗飼料)",
-      "price": 646,
-      "market_price": 665,
-      "list_price": 665,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        646,
-        684
-      ],
-      "category": "寵物生活",
-      "source": "momo購物網",
-      "seller": "momo購物網",
-      "note": "主價驗證：2026-12-22 browser.open 直開 momo 商品頁，限時折後價646（促銷價760，12/18-12/23瑞威85折）、in stock；圖片 HEAD 200 image/webp。also 同款犬糧2號森林燉雞2kg（飛比2026-12-22核對）：ETMall646（與主價同為最低）、酷澎684（Yahoo購物中心亦684）。折扣 (665-646)/665=2.9%。現站238筆無同款。｜2026-12-22 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
-      "url": "https://shopsquare.co/3U2aV",
-      "image": "https://i4.momoshop.com.tw/1791195421/goodsimg/0006/991/641/6991641_R_m.webp",
       "has_affiliate": false,
       "affiliate_network": "",
       "recommended": false,
