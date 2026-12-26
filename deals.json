@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:13",
+  "updated_at": "2026-12-26 12:06",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -200,30 +200,6 @@
       "stockup": false
     },
     {
-      "name": "即期品【M.A.C】超持妝濾鏡粉底液 SPF25/PA++ 30ml(防曬)",
-      "price": 1140,
-      "market_price": 1900,
-      "list_price": 1900,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1900
-      ],
-      "category": "美妝保養",
-      "source": "momo",
-      "seller": "momo購物網（M.A.C 官方直營）",
-      "note": "momo 官方直營今日限時折後價 $1,140（browser.open 直驗、InStock，11/25~11/30 獨家限定 6 折、促銷價 $1,900；最短效期至 2027/05/13）；M.A.C. 官網定價 $1,900（LINE 購物多筆 M.A.C 官網 $1,900 佐證），現省 $760（-40.0%）。註：即期品進即期品專區；單一 also（官網定價，依 EFR82224 前例）；化妝品官方通路",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13500793",
-      "image": "https://i3.momoshop.com.tw/1795542003/goodsimg/0013/500/793/13500793_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-25",
-      "expiring": true,
-      "stockup": false
-    },
-    {
       "name": "TP-Link Deco X20 AX1800 Mesh 二入組",
       "price": 2490,
       "market_price": 4132,
@@ -346,6 +322,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-26",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "春風三層懸掛式衛生紙450抽",
+      "price": 89,
+      "market_price": 139,
+      "list_price": 139,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        109,
+        169
+      ],
+      "category": "食品日用",
+      "source": "ETMall東森購物網",
+      "seller": "ETMall東森購物網",
+      "note": "2026-12-26 curl東森商品頁JSON-LD驗證NT$89、InStock，圖片curl -I 200。飛比2026-12-26同規格：萬家福線上購物網NT$109、momo購物網NT$169。比比價平均便宜約36%。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://www.etmall.com.tw/i/7835454",
+      "image": "https://media.etmall.com.tw/nximg/007835/7835454/7835454_xxl.jpg?t=22431830166",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
       "expiring": false,
       "stockup": false
     },
@@ -572,6 +573,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "舒潔蓬柔舒膚抽取衛生紙 100抽x16包/串",
+      "price": 229,
+      "market_price": 320,
+      "list_price": 320,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        240,
+        399
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "2026-12-26 curl PChome商品頁JSON-LD驗證NT$229、InStock，圖片curl -I 200。飛比2026-12-26同規格：蝦皮直營NT$240、Yahoo購物中心NT$399。比比價平均便宜約28%。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAG01-A900HWHJO",
+      "image": "https://cs-d.ecimg.tw/items/DAAG01A900HWHJO/000001_1783939427.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
       "expiring": false,
       "stockup": false
     },
@@ -920,30 +946,6 @@
       "stockup": false
     },
     {
-      "name": "Dyson 戴森 HushJet Purifier Compact HJ10 噴射氣流空氣清淨機（冰川藍）",
-      "price": 9900,
-      "market_price": 12900,
-      "list_price": 12900,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        12900
-      ],
-      "category": "家電",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $9,900（驗證員 A browser.open 直驗 OG、InStock；11/30~12/14 雙12限定結帳現折 $2,000 檔期延續中；促銷價 $11,900、市售價 $14,900）；PChome 同款冰川藍今日 $12,900（驗證員 A curl JSON-LD 直驗、InStock；昨日 $11,900 為銀白 listing 誤認，已更正），現省 $3,000（-23.3%）。註：單一 also；長效濾網分解甲醛、降噪設計、APP 遠端遙控；2 年保固｜2026-12-05 also 更新（$11,900→$12,900）",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14952718",
-      "image": "https://i4.momoshop.com.tw/1795808004/goodsimg/0014/952/718/14952718_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-29",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人 EFR82224",
       "price": 16814,
       "market_price": 21900,
@@ -1093,26 +1095,29 @@
       "stockup": false
     },
     {
-      "name": "【LEGO 樂高】DC超級英雄系列 76332 《蝙蝠俠》蝙蝠車 (超級英雄玩具 玩具車 玩具 積木)",
-      "price": 734,
-      "market_price": 944,
-      "list_price": 1049,
+      "name": "HITACHI 日立 直立/手持無線吸塵器 PV-X95N 典雅白（原廠公司貨）",
+      "price": 3812,
+      "market_price": 4898,
+      "list_price": 4899,
       "benchmark_n": 3,
       "benchmark_src": "avg_others",
       "also_prices": [
-        839,
-        1049
+        4807,
+        4990
       ],
-      "category": "母嬰玩具",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 雙11下殺 11/01~11/30 滿1件享7折，限時折後價 $734；酷澎一般價 $839（$539 為首購折扣後價，非人人可得）、PChome $1,049，平均 $944，現省 $210（-22.2%）",
-      "url": "https://www.momoshop.com.tw/product/14953534",
-      "image": "https://i1.momoshop.com.tw/1770282040/goodsimg/0014/953/534/14953534_R_m.webp",
+      "category": "家電",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "主價2026-12-26以browser.open親驗PChome商品頁JSON-LD：price NT$3,812、InStock（折扣價，網路價5,060，售價已折）；圖片curl驗證HTTP 200。also（2026-12-26飛比查價）：ETMall東森購物NT$4,807、蝦皮商城貴夫人時尚購物網NT$4,990，平均NT$4,899，主價便宜約22.2%且低於最低also；拍賣二手低價已排除。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DMAX5J-A900HGZOO",
+      "image": "https://img.pchome.com.tw/cs/items/DMAX5JA900HGZOO/000001_1737613733.jpg",
       "has_affiliate": false,
       "affiliate_network": "",
       "recommended": false,
-      "orig_url": "https://www.momoshop.com.tw/product/14953534"
+      "flash": false,
+      "found_at": "2026-12-26",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "Nike Dunk Low Retro PRM 男鞋 綠 FQ8250-200",
@@ -2079,6 +2084,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Anker soundcore Liberty 5 降噪真無線藍牙耳機",
+      "price": 2490,
+      "market_price": 2990,
+      "list_price": 2990,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2990,
+        2990
+      ],
+      "category": "3C數位",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "主價2026-12-26以browser.open親驗PChome商品頁JSON-LD：price NT$2,490、InStock；圖片curl驗證HTTP 200 image/jpeg。also（2026-12-26飛比查價，同款非Pro版）：神腦生活NT$2,990、Yahoo購物中心NT$2,990，平均NT$2,990，主價便宜約16.7%且低於最低also（momo與蝦皮官方旗艦同為2,490並列最低）。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DYAQ0A-A900IUEPS",
+      "image": "https://img.pchome.com.tw/cs/items/DYAQ0AA900IUEPS/000001_1763713785.jpg?width=480",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "LEGO 10411 民俗文化小學堂",
+      "price": 1749,
+      "market_price": 2100,
+      "list_price": 2100,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2099,
+        2100
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h購物",
+      "seller": "",
+      "note": "2026-12-26親驗：PChome商品頁browser.open JSON-LD $1,749 InStock、圖片curl 200；also_prices來源為今日飛比同編號10411樂天市場$2,099與蝦皮商城$2,100，平均$2,100，主價低於平均且低於最低also；今日飛比未見更低價（昨日iOPEN $1,400今日查無）。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ02-A900FU5ZZ",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ02A900FU5ZZ/000001_1752744877.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
       "expiring": false,
       "stockup": false
     },
@@ -4535,6 +4590,31 @@
       "stockup": false
     },
     {
+      "name": "蒲公英環保抽取式衛生紙100抽x12包",
+      "price": 118,
+      "market_price": 130,
+      "list_price": 130,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        120,
+        139
+      ],
+      "category": "食品日用",
+      "source": "ETMall東森購物網",
+      "seller": "ETMall東森購物網",
+      "note": "2026-12-26 curl東森商品頁JSON-LD驗證NT$118、InStock，圖片curl -I 200。飛比2026-12-26同規格：Yahoo購物中心NT$120、蝦皮直營NT$139。比比價平均便宜約9%。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://www.etmall.com.tw/i/3028196",
+      "image": "https://media.etmall.com.tw/nximg/003028/3028196/3028196_xxl.jpg?t=21490082826",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Logitech 羅技 M650 多工靜音無線滑鼠-黑灰",
       "price": 990,
       "market_price": 1090,
@@ -5086,6 +5166,31 @@
       "stockup": false
     },
     {
+      "name": "soundcore R60i NC 主動降噪真無線藍牙耳機（4色可選）",
+      "price": 1371,
+      "market_price": 1490,
+      "list_price": 1490,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1490,
+        1490
+      ],
+      "category": "3C數位",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-26以curl親驗Yahoo商品頁JSON-LD：price NT$1,371、InStock（滿1件92折，售價已折）；圖片curl驗證HTTP 200。also（2026-12-26飛比查價）：momo購物網NT$1,490、PChome 24h購物NT$1,490，平均NT$1,490，主價便宜約8.0%且低於最低also。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Soundcore-R60i-NC-主動降噪真無線藍牙耳機-4色可選-12268077.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/79581221BF-SP-23463025.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "PUMA Deviate Nitro 3 男鞋 309707-16",
       "price": 2652,
       "market_price": 2880,
@@ -5481,6 +5586,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "LG 30L 智慧微波爐 MS3032JAS（尊爵黑）",
+      "price": 2990,
+      "market_price": 3215,
+      "list_price": 3215,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3140,
+        3290
+      ],
+      "category": "家電",
+      "source": "momo購物網",
+      "seller": "momo購物網（LG樂金品牌旗艦）",
+      "note": "主價2026-12-26以browser.open親驗momo商品頁：限時折後價NT$2,990、in stock（促銷價3,990滿1件折1,000）；圖片curl驗證HTTP 200 image/webp。also（2026-12-26飛比查價）：LG官方線上商城NT$3,140、Hami市集NT$3,290，平均NT$3,215，主價便宜約7.0%且低於最低also。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1797996536/goodsimg/0013/680/178/13680178_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
       "expiring": false,
       "stockup": false
     },
@@ -5881,6 +6011,31 @@
       "stockup": false
     },
     {
+      "name": "偉嘉乾貓糧化毛配方-鮪魚雞肉3kg",
+      "price": 398,
+      "market_price": 424,
+      "list_price": 425,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        398,
+        451
+      ],
+      "category": "寵物生活",
+      "source": "萬家福線上購物網",
+      "seller": "萬家福線上購物網",
+      "note": "2026-12-26 curl萬家福商品頁驗證NT$398、InStock，圖片curl -I 200。飛比2026-12-26同規格：PX Go!全聯線上購NT$398、蝦皮商城NT$451。比比價平均便宜約6%。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://online.uni-prosperity.com.tw/zh/%E5%81%89%E5%98%89/1485101000101.html",
+      "image": "https://online.uni-prosperity.com.tw/dw/image/v2/BFHC_PRD/on/demandware.static/-/Sites-uniprosperity-tw-m-inner/default/dwd787d244/images/large/0214240_-3kg.jpeg?sw=600&bgcolor=FFFFFF",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Baan 貝恩 嬰兒保養柔濕巾 80抽x24包/箱",
       "price": 1251,
       "market_price": 1332,
@@ -6127,6 +6282,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-23",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Nike Wmns Pegasus 41 女慢跑鞋 FD2723-100（橘黃）",
+      "price": 1730,
+      "market_price": 1833,
+      "list_price": 1833,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1786,
+        1880
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2026-12-26以curl親驗Yahoo商品頁JSON-LD：price NT$1,730、InStock（滿1件92折，售價已折）；圖片curl驗證HTTP 200。also（2026-12-26飛比查價）：momo購物網NT$1,786、ETMall東森購物NT$1,880，平均NT$1,833，主價便宜約5.6%且低於最低also；拍賣區低價品名誤標Pegasus 40且屬拍賣，已排除不列比價。｜2026-12-26 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Nike-慢跑鞋-Wmns-41-11093404.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/05F820F040-SP-17024053.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-26",
       "expiring": false,
       "stockup": false
     },
