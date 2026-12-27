@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:06",
+  "updated_at": "2026-12-27 11:34",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -100,6 +100,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【SAMPO 聲寶】免油料理氣炸鍋/玻璃氣炸鍋(KZ-B22181BL)",
+      "price": 939,
+      "market_price": 1696,
+      "list_price": 1696,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1580,
+        1811
+      ],
+      "category": "家電",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27 browser.open 直開 momo 商品頁驗證限時折後價939元、in stock；also 飛比今日查價：myfone網路門市1580元、康是美1811元，同型號KZ-B22181BL；主價低於also平均約45%，且為飛比所列最低價。圖片curl確認200 image/webp。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1692375284/goodsimg/0010/800/270/10800270_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
       "expiring": false,
       "stockup": false
     },
@@ -448,31 +473,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
-      "price": 1799,
-      "market_price": 2578,
-      "list_price": 2578,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        2540,
-        2616
-      ],
-      "category": "寵物生活",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "PChome 今日 $2,314（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $2,098 漲 $216）；momo 同款同規格今日 $2,540／$2,616（momo 搜尋頁 JSON-LD 直驗、InStock；昨日 $2,299 刊登今日搜尋已無），平均 $2,578，現省 $264（-10.2%）。規格：13.6kg 成幼貓 雞肉+米 化毛高纖配方｜2026-12-05 價格更新（$2,098→$2,314）｜2026-12-20 價格更新（$2,314->$2,098 降價，抽查D PChome JSON-LD InStock，比對照$2,578便宜18.6%）｜2026-12-23 價格更新（$2,098->$1,799，抽查D PChome降價，仍比對照$2,578便宜30.2%）",
-      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900IO2PP",
-      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900IO2PP/000001_1745565674.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-20",
       "expiring": false,
       "stockup": false
     },
@@ -1045,31 +1045,6 @@
       "stockup": false
     },
     {
-      "name": "TESCOM 官方直營 速乾修護離子吹風機 TD980TW（黑色）",
-      "price": 2999,
-      "market_price": 3870,
-      "list_price": 6990,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        2999,
-        4741
-      ],
-      "category": "家電",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $2,999（browser.open 直驗、InStock；昨 $4,990 大降）；PChome 同機 TD980ATW 亦 $2,999（curl JSON-LD 直驗，11萬轉／340g／25種規格相同）、Yahoo TD980TW $4,741（Yahoo 搜尋頁 JSON-LD 直驗），平均 $3,870，現省 $871（-22.5%）",
-      "url": "https://s.momoshop.com.tw/s/W0WSthWA",
-      "image": "https://i1.momoshop.com.tw/1781085287/goodsimg/0014/711/373/14711373_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-20",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "LEGO 樂高 77242 法拉利 SF-24 F1 Race Car",
       "price": 679,
       "market_price": 874,
@@ -1437,6 +1412,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-17",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "一匙靈 抗菌EX洗衣精瓶裝2.4kg（植萃低敏等5款任選）",
+      "price": 149,
+      "market_price": 187,
+      "list_price": 187,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        175,
+        199
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-27複核C：PChome主頁JSON-LD親驗149元/InStock；飛比今日同規格瓶裝2.4kg蝦皮康是美175元、ETMall愛買199元，均高於主價；圖200。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAK04-A900I001K",
+      "image": "https://img.pchome.com.tw/cs/items/DAAK04A900I001K/000001_1775112436.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
       "expiring": false,
       "stockup": false
     },
@@ -2984,6 +2984,31 @@
       "stockup": false
     },
     {
+      "name": "【LEGO 樂高】城市系列 60482 Rides－消防車",
+      "price": 251,
+      "market_price": 291,
+      "list_price": 291,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        288,
+        294
+      ],
+      "category": "母嬰玩具",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27 browser.open親驗momo商品頁：限時折後價NT$251、in stock（滿1件7折，促銷價359）；圖片curl -I 200 image/webp。also（2026-12-27飛比同款60482）：蝦皮商城NT$288、蝦皮商城NT$294，平均NT$291，主價低於最低also約13.7%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1766422533/goodsimg/0014/789/431/14789431_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "PUMA 彪馬 Velocity NITRO 5 HYROX 男 訓練鞋 31368602",
       "price": 3112,
       "market_price": 3606,
@@ -3664,6 +3689,31 @@
       "stockup": false
     },
     {
+      "name": "NU4PET陪心寵糧搖搖奶昔貓主食罐80gx24入",
+      "price": 930,
+      "market_price": 1050,
+      "list_price": 1050,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        980,
+        1120
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27複核C：momo主頁親驗930元/InStock；飛比今日同規格80gx24入蝦皮官方旗艦980元、蝦皮寵物執行長1120元，均高於主價；圖200。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1729227825/goodsimg/0011/961/848/11961848_R.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "tsaio 上山採藥 寶貝洗髮沐浴二合一泡泡露 500ml 嬰兒粉香",
       "price": 349,
       "market_price": 394,
@@ -3685,6 +3735,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【adidas 愛迪達】RESPONSE PACE 跑鞋 運動鞋 慢跑鞋 男鞋/女鞋 (多款任選)",
+      "price": 1226,
+      "market_price": 1384,
+      "list_price": 1385,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1274,
+        1495
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-27 curl Yahoo商品頁 JSON-LD 驗證價格1226元、availability InStock；also 飛比今日查價：momo購物網1274元(KJ1779/KJ1774)、蝦皮商城adidas官方旗艦館1495元，同款RESPONSE PACE；主價低於also平均約11%，且為飛比所列最低價。圖片curl確認200 image/jpeg。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-%E6%84%9B%E8%BF%AA%E9%81%94-RESPONSE-PACE--12191168.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/90A9D75A49-SP-23140465.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
       "expiring": false,
       "stockup": false
     },
@@ -4090,6 +4165,31 @@
       "stockup": false
     },
     {
+      "name": "【LEGO 樂高】創意百變系列3合1 31172 花飾唱片機",
+      "price": 755,
+      "market_price": 846,
+      "list_price": 847,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        829,
+        864
+      ],
+      "category": "母嬰玩具",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27 browser.open親驗momo商品頁：限時折後價NT$755、in stock（滿1件7折，促銷價1079）；圖片curl -I 200 image/webp。also（2026-12-27飛比同款31172，排除拆盒品750）：蝦皮購物NT$829、蝦皮商城NT$864，平均NT$847，主價低於最低also約10.8%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i3.momoshop.com.tw/1756972689/goodsimg/0013/696/310/13696310_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Catpool 貓侍成貓食譜主食罐 85g 24入組",
       "price": 1018,
       "market_price": 1140,
@@ -4238,6 +4338,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
+      "price": 2314,
+      "market_price": 2578,
+      "list_price": 2578,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2540,
+        2616
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $2,314（驗證員 A curl JSON-LD 直驗、InStock；主代理再驗一致；由 $2,098 漲 $216）；momo 同款同規格今日 $2,540／$2,616（momo 搜尋頁 JSON-LD 直驗、InStock；昨日 $2,299 刊登今日搜尋已無），平均 $2,578，現省 $264（-10.2%）。規格：13.6kg 成幼貓 雞肉+米 化毛高纖配方｜2026-12-05 價格更新（$2,098→$2,314）｜2026-12-20 價格更新（$2,314->$2,098 降價，抽查D PChome JSON-LD InStock，比對照$2,578便宜18.6%）｜2026-12-23 價格更新（$2,098->$1,799，抽查D PChome降價，仍比對照$2,578便宜30.2%）｜2026-12-27 抽查D價格更新至 $2,314（仍低於對照價）",
+      "url": "https://24h.pchome.com.tw/prod/DEBV7O-A900IO2PP",
+      "image": "https://img.pchome.com.tw/cs/items/DEBV7OA900IO2PP/000001_1745565674.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-20",
       "expiring": false,
       "stockup": false
     },
@@ -4940,31 +5065,6 @@
       "stockup": false
     },
     {
-      "name": "TOMA-PRO 優格 經典系列狗飼料 7kg（幼犬／成犬／高齡五款任選）",
-      "price": 1054,
-      "market_price": 1148,
-      "list_price": 1148,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1162,
-        1134
-      ],
-      "category": "寵物生活",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 今日 $1,054（複驗員 B browser.open 直驗 OG、InStock；新檔期 12/08~12/12 萌寵 68 折接上，昨日 $1,085 再降 $31；促銷價 $1,550、市售價 $1,635；圖片已驗 200）；PChome 同款今日 $1,162（主代理 curl JSON-LD 直驗、InStock）、Yahoo 同款今日 $1,134（複核員 C curl 直驗、主代理再驗一致），平均 $1,148，現省 $94（-8.2%）。註：momo 五款任選｜2026-12-08 重新上架（主價改 momo；原 Yahoo 主價 $1,134 已非最低）",
-      "url": "https://www.momoshop.com.tw/product/6993703",
-      "image": "https://i2.momoshop.com.tw/1787541107/goodsimg/0006/993/703/6993703_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-11-20",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "GOO.N 大王 紙尿布 輕薄舒爽系列 褲型箱購 (M-XXXL／4包)",
       "price": 1211,
       "market_price": 1319,
@@ -5490,6 +5590,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【adidas 愛迪達】ADILETTE AQUA 運動拖鞋 男鞋/女鞋 IF7370",
+      "price": 449,
+      "market_price": 484,
+      "list_price": 484,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        475,
+        492
+      ],
+      "category": "服飾鞋包",
+      "source": "momo購物網",
+      "seller": "adidas官方直營(momo)",
+      "note": "2026-12-27 browser.open 直開 momo 商品頁驗證限時折後價449元(滿1件75折)、in stock，adidas官方直營；also 飛比今日查價：Yahoo購物中心475元、Yahoo購物中心492元，同型號IF7370；主價低於also平均約7%，且為飛比所列最低價。圖片curl確認200 image/webp。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i3.momoshop.com.tw/1759427387/goodsimg/0011/590/262/11590262_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
       "expiring": false,
       "stockup": false
     },
@@ -6466,6 +6591,31 @@
       "stockup": false
     },
     {
+      "name": "Seeds惜時特級金貓大罐170gx24罐組",
+      "price": 839,
+      "market_price": 884,
+      "list_price": 885,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        870,
+        899
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27複核C：momo主頁親驗839元/InStock；飛比今日同規格170gx24罐iOPEN毛孩go 870元、蝦皮寵物王國899元（PChome亦899元），均高於主價；圖200。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1796147221/goodsimg/0010/777/034/10777034_R.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "上山採藥 咖啡因養髮洗髮露 600ml",
       "price": 189,
       "market_price": 199,
@@ -6688,6 +6838,31 @@
       "stockup": false
     },
     {
+      "name": "【adidas 愛迪達】RUN 60S 4.0 運動休閒鞋 復古 男鞋 (多款任選)",
+      "price": 1226,
+      "market_price": 1282,
+      "list_price": 1282,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1274,
+        1290
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "2026-12-27 curl Yahoo商品頁 JSON-LD 驗證價格1226元、InStock；also 飛比今日查價：momo購物網1274元(KJ7221/JR7491)、蝦皮商城adidas官方旗艦館1290元(多款任選)，同款RUN 60S 4.0；主價低於also平均約4%，且為飛比所列最低價。圖片curl確認200 image/jpeg。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-%E6%84%9B%E8%BF%AA%E9%81%94-RUN-60S-40-%E9%81%8B%E5%8B%95%E4%BC%91-12151683.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/6D158A94A1-SP-22956829.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ASICS GEL-KAYANO 31 男慢跑鞋 經典黑銀 1011C164-001",
       "price": 3146,
       "market_price": 3289,
@@ -6784,6 +6959,131 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-22",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【Whiskas偉嘉】妙鮮包 80g*24入 幼貓/鮪魚",
+      "price": 579,
+      "market_price": 599,
+      "list_price": 599,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        599,
+        599
+      ],
+      "category": "寵物生活",
+      "source": "ETMall東森購物網",
+      "seller": "ETMall東森購物網",
+      "note": "2026-12-27 curl ETMall商品頁JSON-LD驗證NT$579、InStock；圖片curl -I 200 image/jpeg。also（2026-12-27飛比同規格80g*24入）：momo購物網NT$599、蝦皮商城NT$599，平均NT$599，主價低於最低also約3.3%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://www.etmall.com.tw/i/7316914",
+      "image": "https://media.etmall.com.tw/nximg/007316/7316914/7316914_xxl.jpg?t=20554223690",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【LEGO 樂高】60484 Rides 電玩賽車",
+      "price": 279,
+      "market_price": 288,
+      "list_price": 288,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        287,
+        288
+      ],
+      "category": "母嬰玩具",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27 browser.open親驗momo商品頁：促銷價NT$279、in stock；圖片curl -I 200 image/webp。also（2026-12-27飛比同款60484）：蝦皮購物NT$287、蝦皮商城NT$288，平均NT$288，主價低於最低also約3.1%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1794239719/goodsimg/0015/893/335/15893335_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "TOMA-PRO 優格 經典系列狗飼料 7kg（幼犬／成犬／高齡五款任選）",
+      "price": 1116,
+      "market_price": 1148,
+      "list_price": 1148,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1162,
+        1134
+      ],
+      "category": "寵物生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 今日 $1,054（複驗員 B browser.open 直驗 OG、InStock；新檔期 12/08~12/12 萌寵 68 折接上，昨日 $1,085 再降 $31；促銷價 $1,550、市售價 $1,635；圖片已驗 200）；PChome 同款今日 $1,162（主代理 curl JSON-LD 直驗、InStock）、Yahoo 同款今日 $1,134（複核員 C curl 直驗、主代理再驗一致），平均 $1,148，現省 $94（-8.2%）。註：momo 五款任選｜2026-12-08 重新上架（主價改 momo；原 Yahoo 主價 $1,134 已非最低）｜2026-12-27 抽查D價格更新至 $1,116（仍低於對照價）",
+      "url": "https://www.momoshop.com.tw/product/6993703",
+      "image": "https://i2.momoshop.com.tw/1787541107/goodsimg/0006/993/703/6993703_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-11-20",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【Pedigree寶路】成犬罐頭 牛肉 400g*24入",
+      "price": 1279,
+      "market_price": 1299,
+      "list_price": 1299,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1299,
+        1299
+      ],
+      "category": "寵物生活",
+      "source": "ETMall東森購物網",
+      "seller": "ETMall東森購物網",
+      "note": "2026-12-27 curl ETMall商品頁JSON-LD驗證NT$1279、InStock；圖片curl -I 200 image/jpeg。also（2026-12-27飛比同規格成犬罐頭400g*24入）：momo購物網NT$1299、蝦皮商城NT$1299，平均NT$1299，主價低於最低also約1.5%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://www.etmall.com.tw/i/7206731",
+      "image": "https://media.etmall.com.tw/nximg/007206/7206731/7206731_xxl.jpg?t=19925522472",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【MAY FLOWER 五月花】掛式三層全能紙巾 300抽x6包/串",
+      "price": 859,
+      "market_price": 869,
+      "list_price": 869,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        859,
+        879
+      ],
+      "category": "食品日用",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-27 browser.open親驗momo商品頁：促銷價NT$859、in stock；圖片curl -I 200 image/webp。also（2026-12-27飛比同規格300抽x6包）：PChome 24h NT$859、蝦皮購物NT$879，平均NT$869，主價等於最低also、比平均便宜約1.2%。｜2026-12-27 新上架（主代理親驗主價JSON-LD/頁面InStock+圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1793354908/goodsimg/0015/858/819/15858819_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-27",
       "expiring": false,
       "stockup": false
     }
