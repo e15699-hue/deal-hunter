@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:13",
+  "updated_at": "2026-12-31 11:13",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -944,6 +944,31 @@
       "stockup": false
     },
     {
+      "name": "NB 1080v15 運動鞋 跑步鞋 慢跑鞋 休閒鞋 寬楦 緩震 男 黑色 (M10805MD-2E)",
+      "price": 2520,
+      "market_price": 3290,
+      "list_price": 3291,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3211,
+        3370
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo",
+      "note": "主價驗證：2026-12-31 browser.open momo 商品頁，促銷價 2,520 元（市售價 4,680 元）、Product Offer 2,520 TWD in stock，頁面顯示庫存低於 1 組、預計 2027/01/04 出貨；image curl HEAD 200 image/webp。型號 M10805MD-2E 為男款 2E 寬楦黑色。also 同款 1080v15：全聯全電商 3,211、Yahoo 購物中心 3,370（CubeLV 2026-12-31 更新之各賣場價）；另 PChome 3,744 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1778566105/goodsimg/0015/249/258/15249258_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ASICS GEL-NIMBUS 27 男慢跑鞋 藍/米 1011B958-403",
       "price": 3052,
       "market_price": 3984,
@@ -1219,31 +1244,6 @@
       "stockup": false
     },
     {
-      "name": "LG 樂金 PuriCare 超淨化大白空氣清淨機-Hit AS601HWG0(白色）",
-      "price": 6512,
-      "market_price": 8305,
-      "list_price": 8305,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        8999,
-        7611
-      ],
-      "category": "家電",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "PChome 今日 $6,512（複核員 D curl JSON-LD 直驗、InStock；主代理再驗一致；搜尋另見同款 $6,912／$8,990 listing，主價取最低）；Hami Point 品牌館 $8,999（browser.open 直驗、InStock 餘量 10）、LG 台灣官網 $7,611（browser.open 直驗、InStock），平均 $8,305，現省 $1,793（-21.6%）。註：原 pending 圖片 404，已換今日 JSON-LD 首圖｜2026-12-05 新上架（pending 轉正）",
-      "url": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",
-      "image": "https://img.pchome.com.tw/cs/items/DMAU0BA900GI0Q1/000007_1777607387.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-05",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "Maison Margiela 淡香水 100ml 任選 (溫暖壁爐/泡泡浴/航行物語/沙灘漫步/爵士俱樂部)★禮物/送禮推薦(國際航空版)",
       "price": 2099,
       "market_price": 2660,
@@ -1335,6 +1335,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-14",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "SENKA 專科 超微米彈潤潔顏乳 120g",
+      "price": 99,
+      "market_price": 125,
+      "list_price": 125,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        125,
+        125
+      ],
+      "category": "美妝保養",
+      "source": "momo購物網",
+      "seller": "momo購物網（專科品牌館）",
+      "note": "2026-12-31主價親驗：browser.open momo商品頁 Price 99 TWD、in stock、限時折後價99（促銷價110結帳9折至12/31）；also同款120g BigGo今日：蝦皮商城屈臣氏Watsons 125、蝦皮商城康是美Cosmed 125。主價最低；momo為品牌館自營快速到貨，非個人賣家。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1778286631/goodsimg/0010/782/372/10782372_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
       "expiring": false,
       "stockup": false
     },
@@ -1859,6 +1884,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "CeraVe 適樂膚 水楊酸煥膚淨嫩潔膚露 236ml",
+      "price": 399,
+      "market_price": 489,
+      "list_price": 489,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        489,
+        489
+      ],
+      "category": "美妝保養",
+      "source": "樂天市場",
+      "seller": "屈臣氏Watsons直營店",
+      "note": "化妝品官方通路：屈臣氏直營。2026-12-31主價親驗：browser.open樂天屈臣氏直營商品頁 JSON-LD Price 399 TWD、InStock（頁面另標折扣後349，未採計以399保守計）；also同款236ml BigGo今日：Yahoo購物中心官方旗艦店489、momo購物網489。主價最低。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://wonderfulapple.net/3U2bB",
+      "image": "https://tshop.r10s.com/9b3/ad8/7932/1bf8/b22d/3c4e/15e0/40cf13a333002a29f1992d.jpg?_ex=486x486",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
       "expiring": false,
       "stockup": false
     },
@@ -2886,6 +2936,31 @@
       "stockup": false
     },
     {
+      "name": "adidas ADIZERO ADIOS PRO 4 跑鞋 慢跑鞋 運動鞋 男鞋 JR1094",
+      "price": 3680,
+      "market_price": 4340,
+      "list_price": 4340,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3900,
+        4780
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "adidas官方直營",
+      "note": "主價驗證：2026-12-31 browser.open momo 商品頁（adidas 官方直營），限時折後價 3,680 元（12/30~01/04 新年限定滿件 75 折；促銷價 5,459 元、市售價 7,800 元）、Product Offer 3,680 TWD in stock，庫存低於 4 組、預計 2027/01/04 出貨；image curl HEAD 200 image/webp。型號 JR1094 男鞋。also 同款 Adios Pro 4：Yahoo 購物中心 3,900、PChome 4,780（CubeLV 2026-12-31 更新）；另全聯全電商 4,911、東森 4,980、樂天 4,980 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1761912842/goodsimg/0013/597/895/13597895_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "PUMA Palermo Lth 休閒鞋 39646422（白灰）",
       "price": 1558,
       "market_price": 1835,
@@ -3310,6 +3385,31 @@
       "stockup": false
     },
     {
+      "name": "ASICS GEL-KAYANO 33 男款 慢跑鞋 一般楦 2E 4E 寬楦 1011C167 支撐型",
+      "price": 3672,
+      "market_price": 4253,
+      "list_price": 4253,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        4144,
+        4362
+      ],
+      "category": "運動戶外",
+      "source": "momo",
+      "seller": "momo",
+      "note": "主價驗證：2026-12-31 browser.open momo 商品頁，限時折後價 3,672 元（12/24~12/31 新品限時滿 1 件 9 折；促銷價 4,080 元、市售價 5,180 元）、Product Offer 3,672 TWD in stock，預計 2027/01/04 出貨；image curl HEAD 200 image/webp。賣場含一般楦／2E／4E 楦頭選項（1011C167 一般楦、1011C227 男款 2E、1011C229 4E），下單時選楦頭。also 同款 GEL-KAYANO 33：東森購物 4,144、PChome 4,362（CubeLV 2026-12-31 更新）；另 iOPEN Mall 4,144、Yahoo 4,362、蝦皮 4,662 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1785210600/goodsimg/0015/340/308/15340308_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "妙管家有酵洗衣精補充包-抗菌 2000g x6入/箱",
       "price": 354,
       "market_price": 409,
@@ -3354,6 +3454,31 @@
       "recommended": false,
       "has_affiliate": false,
       "affiliate_network": ""
+    },
+    {
+      "name": "茶裏王 日式無糖綠茶 600mlx24入/箱",
+      "price": 399,
+      "market_price": 460,
+      "list_price": 460,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        429,
+        490
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-31主價親驗：curl PChome商品頁JSON-LD price 399、InStock；also同款日式無糖綠茶600mlx24入 BigGo今日：蝦皮商城蝦皮直營429（日式無糖綠茶選項）、環球Online 490。主價最低；蝦皮380-390為六箱以上大量價、規格數量不同不列入。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DBABB9-A9009TAPJ",
+      "image": "https://img.pchome.com.tw/cs/items/DBABB9A9009TAPJ/000001_1737598354.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
     },
     {
       "name": "PUMA 彪馬 女慢跑鞋-白黑銀 Softride Mayve Wns-31016002",
@@ -3990,6 +4115,31 @@
       "stockup": false
     },
     {
+      "name": "New Balance 休閒鞋 471 男鞋 女鞋 米色 藍 麂皮 復古 NB 運動鞋 U4711H9-D",
+      "price": 1469,
+      "market_price": 1660,
+      "list_price": 1660,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1490,
+        1830
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "",
+      "note": "2026-12-31複核C：Yahoo主頁curl JSON-LD $1,469 InStock、圖200；飛比今日同型號U4711H9其他賣場$1,490、$1,830（先前PChome $1,390已不在結果），主價最低，合格。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/New-Balance-休閒鞋-NB-11954886.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/1AA8FD96DB-SP-21918440.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "NU4PET陪心寵糧搖搖奶昔貓主食罐80gx24入",
       "price": 930,
       "market_price": 1050,
@@ -4313,6 +4463,31 @@
       "stockup": false
     },
     {
+      "name": "adidas Ultraboost Light C.RDY 男鞋 HP6414",
+      "price": 2652,
+      "market_price": 2980,
+      "list_price": 2980,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2980,
+        2980
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h購物",
+      "seller": "",
+      "note": "2026-12-31複核C：PChome主頁curl JSON-LD今日降至$2,652 InStock、圖200；飛比今日同型號HP6414其他賣場多筆$2,980，主價低於also平均與最低，合格。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DXAX7V-A900JIDER",
+      "image": "https://img.pchome.com.tw/cs/items/DXAX7VA900JIDER/000001_1764661286.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "白熊 PLUS洗碗精 1000g【愛買】",
       "price": 89,
       "market_price": 100,
@@ -4618,6 +4793,31 @@
       "stockup": false
     },
     {
+      "name": "Livi 優活 抽取式衛生紙 100抽/72包",
+      "price": 587,
+      "market_price": 654,
+      "list_price": 654,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        629,
+        679
+      ],
+      "category": "食品日用",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-31主價親驗：curl PChome商品頁JSON-LD price 587、InStock；also同款100抽72包 BigGo今日：樂天市場JS巨盛629、Coupang酷澎679（1箱72個裝選項價）。主價最低。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEDG4K-A900GLRW3",
+      "image": "https://img.pchome.com.tw/cs/items/DEDG4KA900GLRW3/000001_1781261157.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "TOMA-PRO 優格 經典系列貓飼料-成幼貓 雞肉+米 13.6kg（化毛高纖配方）",
       "price": 2314,
       "market_price": 2578,
@@ -4738,6 +4938,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-15",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Hills 希爾思 成貓7歲以上毛球控制雞肉特調食譜 3.5lb/1.58kg（7533）",
+      "price": 792,
+      "market_price": 880,
+      "list_price": 880,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        879,
+        880
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2026-12-31主價親驗：browser.open momo商品頁 Price 792 TWD、in stock、限時折後價792（12/23-12/31單件9折，預購預計2027/01/06出貨）；also同型號7533同規格1.58kg BigGo今日：PChome 24h購物879（curl JSON-LD亦879 InStock）、Yahoo購物中心880。主價最低。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i2.momoshop.com.tw/1729918905/goodsimg/0010/917/497/10917497_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Panasonic BLDC高速馬達負離子吹風機 EH-NE6L (兩色任選)",
+      "price": 2691,
+      "market_price": 2990,
+      "list_price": 2990,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2990,
+        2990
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "",
+      "note": "2026-12-31複核C：Yahoo主頁curl JSON-LD $2,691 InStock、圖200；飛比今日同型號EH-NE6L其他賣場多筆$2,990（先前PX Go $2,390已不在飛比結果），主價低於also平均與最低，合格。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Panasonic-BLDC高速馬達負離子吹風機-EH-NE6L-兩色任選-快速到貨-12138966.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/930D430069-Gd-12138966.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
       "expiring": false,
       "stockup": false
     },
@@ -4887,6 +5137,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-19",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "HUGGIES 好奇 小森林好動褲 L號 42片x4包/箱",
+      "price": 1399,
+      "market_price": 1549,
+      "list_price": 1549,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1549,
+        1549
+      ],
+      "category": "母嬰玩具",
+      "source": "樂天市場",
+      "seller": "屈臣氏Watsons直營店",
+      "note": "2026-12-31主價親驗：browser.open樂天屈臣氏直營商品頁 JSON-LD Price 1399 TWD、InStock；also同款同規格L42片x4包 BigGo今日：環球Online 1549、誠品線上1549（另全家行動購/7-ELEVEN i預購亦1549）；主價為最低。圖片取屈臣氏官網同商品BP_288591主圖並curl驗200。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://wonderfulapple.net/3U2bB",
+      "image": "https://img.watsons.com.tw/ecftp/288591/20250409151947057475.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
       "expiring": false,
       "stockup": false
     },
@@ -5217,6 +5492,56 @@
       "stockup": false
     },
     {
+      "name": "Soundcore Space One 降噪藍牙耳罩式耳機",
+      "price": 2499,
+      "market_price": 2740,
+      "list_price": 2740,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2690,
+        2790
+      ],
+      "category": "3C數位",
+      "source": "Costco好市多",
+      "seller": "Costco好市多",
+      "note": "主價驗證：2026-12-31 browser.open Costco 好市多商品頁，Price 2,499 TWD InStock（網路獨家商品，須好市多會員購買，黑／藍／粉／白四色）；image curl HEAD 200 image/jpeg。also 同款 Space One：良興 2,690、Yahoo 購物中心 2,790（CubeLV 2026-12-31 更新）；另蝦皮 2,790、PChome 2,861、酷澎 2,990 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Headphones-Audio-Devices/Soundcore-Space-One-ANC-Bluetooth-Over-Ear-Headphones/p/164273",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h10/h9d/522083868311582.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Branden 安心後背包 Plus 防盜後背包 四色任選（19L擴充30L、可放16吋筆電）",
+      "price": 2531,
+      "market_price": 2774,
+      "list_price": 2775,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        2674,
+        2875
+      ],
+      "category": "服飾鞋包",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "主價驗證：2026-12-31 browser.open PChome 商品頁，折扣價 2,531 元（網路價 2,875 元；branden 快閃 95 折 12/25~12/31 滿 1 件享 95 折）、JSON-LD Price 2531 TWD InStock，5.0 分 3 則評價；image curl HEAD 200 image/jpeg。防盜鎖定拉鍊＋防割布料、19 公升擴充 30 公升、可放 16 吋筆電、700 克、四色任選。also 同款安心後背包 Plus：蝦皮 2,674、momo 2,875（CubeLV 2026-12-31 更新）；另 Yahoo 購物中心 2,875 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DICD7R-A900K87BV",
+      "image": "https://img.pchome.com.tw/cs/items/DICD7RA900K87BV/000001_1796009210.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "伊萊克斯 極致美味500 23L燒烤微波爐 EMG23D22NB（北歐藍）",
       "price": 3990,
       "market_price": 4372,
@@ -5439,30 +5764,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-22",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "GOO.N 大王 紙尿布 輕薄舒爽系列 褲型箱購 (M-XXXL／4包)",
-      "price": 1211,
-      "market_price": 1319,
-      "list_price": 1319,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1319
-      ],
-      "category": "母嬰玩具",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "PChome 今日 $1,211（掃描員 B curl JSON-LD 直驗、InStock；主代理再驗一致；PChome 自家定價 $1,800）；大樹健康購物網同款同規格（M-XXXL 任選、4包箱購）$1,319，來源為 BALIMAN 比較文 2026/11 查價（該文 PChome 價 $1,211 與今日實售價一致，佐證查價準確），大樹品牌列表頁今日以 browser.open 抓取無商品網格、無法直驗大樹商品頁；momo／蝦皮／Yahoo 均查無同款同規格公開價，第二家 also 遍尋不著，故以單一 also 呈報（依前例接受），現省 $108（-8.2%）。規格：M 56片×4／L 46片×4／XL 42片×4／XXL 36片×4／XXXL 26片×4，泰國製，原廠正貨（正隆代理）；127 則評價 5.0 星；母嬰玩具連續 5 天以來首筆合格｜2026-12-07 新上架",
-      "url": "https://24h.pchome.com.tw/prod/DAAO6C-A900GKCE3",
-      "image": "https://img.pchome.com.tw/cs/items/DAAO6CA900GKCE3/000001_1749782544.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-07",
       "expiring": false,
       "stockup": false
     },
@@ -7072,6 +7373,31 @@
       "stockup": false
     },
     {
+      "name": "ZOJIRUSHI 象印 SM-SR48E 超輕量彈蓋真空保溫杯 480ml",
+      "price": 799,
+      "market_price": 844,
+      "list_price": 844,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        799,
+        888
+      ],
+      "category": "居家生活",
+      "source": "環球Online",
+      "seller": "環球Online",
+      "note": "主價驗證：2026-12-31 browser.open 環球 Online 商品頁，售價 NT$799（原價 NT$1,760）、JSON-LD Price 799 TWD InStock；image curl HEAD 200 image/webp。型號 SM-SR48E、480ml、單手彈蓋開啟、可洗碗機清洗。also 同款 SM-SR48E：全聯全電商 799、momo 888（CubeLV 2026-12-31 更新）；另 iOPEN Mall 1,039、酷澎 799 未採用。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://gmonline.twglobalmall.com/product/2EC0310890000729",
+      "image": "https://dwfavn5d0m4r1.cloudfront.net/App_Images/750/ChannelProduct/2026/0422/b16c1c29-8e3e-4aa2-af42-e66d30f8031e.jpeg.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "加倍潔 酵素小蘇打洗衣乳補充包 1600g",
       "price": 89,
       "market_price": 94,
@@ -7093,6 +7419,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-16",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "GOO.N 大王 紙尿布 輕薄舒爽系列 褲型箱購 (M-XXXL／4包)",
+      "price": 1249,
+      "market_price": 1319,
+      "list_price": 1319,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1319
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h購物",
+      "note": "PChome 今日 $1,211（掃描員 B curl JSON-LD 直驗、InStock；主代理再驗一致；PChome 自家定價 $1,800）；大樹健康購物網同款同規格（M-XXXL 任選、4包箱購）$1,319，來源為 BALIMAN 比較文 2026/11 查價（該文 PChome 價 $1,211 與今日實售價一致，佐證查價準確），大樹品牌列表頁今日以 browser.open 抓取無商品網格、無法直驗大樹商品頁；momo／蝦皮／Yahoo 均查無同款同規格公開價，第二家 also 遍尋不著，故以單一 also 呈報（依前例接受），現省 $108（-8.2%）。規格：M 56片×4／L 46片×4／XL 42片×4／XXL 36片×4／XXXL 26片×4，泰國製，原廠正貨（正隆代理）；127 則評價 5.0 星；母嬰玩具連續 5 天以來首筆合格｜2026-12-07 新上架｜2026-12-31 抽查D價格更新至 $1,249（仍低於對照價）",
+      "url": "https://24h.pchome.com.tw/prod/DAAO6C-A900GKCE3",
+      "image": "https://img.pchome.com.tw/cs/items/DAAO6CA900GKCE3/000001_1749782544.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-07",
       "expiring": false,
       "stockup": false
     },
@@ -7490,6 +7840,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-28",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Pampers 幫寶適 一級幫護臀紙尿褲黏貼型 L號 52片*3包/箱",
+      "price": 1739,
+      "market_price": 1807,
+      "list_price": 1807,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1739,
+        1875
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2026-12-31主價親驗：curl PChome商品頁JSON-LD price 1739、InStock；also同款同規格L52片x3包 BigGo今日：Yahoo購物中心1739、蝦皮購物安迪先生居家生活館1875（momo/friDay/7-ELEVEN i預購亦1739）；日本境內版低價刊登為不同版本不列入。主價並列最低且低於also平均。｜2026-12-31 新上架（主代理親驗主價/圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DAAO56-A900KB672",
+      "image": "https://img.pchome.com.tw/cs/items/DAAO56A900KB672/000001_1786004858.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-31",
       "expiring": false,
       "stockup": false
     },
