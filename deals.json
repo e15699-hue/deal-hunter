@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:46",
+  "updated_at": "2027-01-02 11:21",
   "deals": [
     {
       "name": "即期品【BANANAL】香氛潤澤修護髮油 100ml（花漾白麝香）",
@@ -174,6 +174,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-06",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "ANDYMAY2 20L 加櫻可分類衣褲收納盒-帶蓋7格",
+      "price": 169,
+      "market_price": 298,
+      "list_price": 298,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        275,
+        320
+      ],
+      "category": "居家生活",
+      "source": "momo購物網",
+      "seller": "momo購物網（ANDYMAY2店家頁）",
+      "note": "2027-01-02 browser.open親驗momo店家頁促銷價169元、市售價239元，頁面有數量選擇可購買、未標售完；also今日同款同規格：PChome 24h 275元（curl親驗InStock）、Yahoo購物中心320元（BigGo今日查得）；主價低於also平均298且為最低；圖片curl驗證HTTP 200 image/jpeg｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://img.pchome.com.tw/cs/items/DQAUIKA900HFOE8/000001_1714459057.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -620,31 +645,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-26",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "LEGO 樂高 哈利波特系列 76461 康瓦耳郡綠仙",
-      "price": 681,
-      "market_price": 944,
-      "list_price": 944,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        839,
-        1049
-      ],
-      "category": "母嬰玩具",
-      "source": "PChome 24h",
-      "seller": "PChome 24h",
-      "note": "also：PChome其他賣場839、Yahoo購物中心1049，同編號76461；主價curl商品頁驗JSON-LD price681+InStock，圖片HEAD 200 image/jpeg，also為curl站內搜尋列表價；折扣約27.9%｜2026-12-20 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）",
-      "url": "https://24h.pchome.com.tw/prod/DEDJ0R-A900JJZG9",
-      "image": "https://img.pchome.com.tw/cs/items/DEDJ0RA900JJZG9/000001_1765857900.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-20",
       "expiring": false,
       "stockup": false
     },
@@ -1143,30 +1143,6 @@
       "stockup": false
     },
     {
-      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
-      "price": 1159,
-      "market_price": 1500,
-      "list_price": 1500,
-      "benchmark_n": 2,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1500
-      ],
-      "category": "寵物生活",
-      "source": "momo",
-      "seller": "momo購物網",
-      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）｜2026-12-22 價格更新（$1,199->$1,099，抽查D momo 12/22限時下殺 in stock，仍比對照$1,500便宜26.7%，檔期僅今日明日再查）｜2026-12-24 價格更新（$1,099->$1,199，抽查D momo 12/23限時結束、新檔期至12/31，仍比對照$1,500便宜20.1%）｜2027-01-01 抽查D價格更新至 $1,159（仍低於對照價）",
-      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
-      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "",
-      "expiring": false,
-      "stockup": false
-    },
-    {
       "name": "LEGO 樂高 77242 法拉利 SF-24 F1 Race Car",
       "price": 679,
       "market_price": 874,
@@ -1338,6 +1314,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "BRITA MAXTRA PRO 濾芯-去水垢專家 3入（公司貨）",
+      "price": 599,
+      "market_price": 759,
+      "list_price": 759,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        738,
+        780
+      ],
+      "category": "居家生活",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2027-01-02 curl商品頁JSON-LD親驗599元/InStock；also今日同款去水垢專家3入：樂天市場來易購738元、momo官方直營780元（BigGo今日查得）；現站已有去水垢6入/10入與純淨全效3入，本筆為去水垢3入不同規格不重複；圖片curl驗證HTTP 200 image/jpeg｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DMCI24-A900J9CK9",
+      "image": "https://img.pchome.com.tw/cs/items/DMCI24A900J9CK9/000001_1758092563.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -1538,6 +1539,31 @@
       "stockup": false
     },
     {
+      "name": "NIKE 耐吉 P-6000 男鞋 棕綠色金屬復古老爹鞋 CD6404-202",
+      "price": 1522,
+      "market_price": 1914,
+      "list_price": 1914,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1913,
+        1914
+      ],
+      "category": "服飾鞋包",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價2027-01-02 browser.open親驗momo商品頁：限時折後價1522、促銷價1711、市售價3400、in stock，01/02~01/04 NIKE元旦獻禮下單89折（飛比標1505已過時，以商品頁1522為準）。also同貨號CD6404-202、2027-01-02今日curl商品頁JSON-LD親驗：PChome 24h購物1913 InStock、Yahoo購物中心1914 InStock。also平均1913.5，主價1522<平均且<=also最低1913。圖片curl -I驗證HTTP200 image/webp。現站344筆與pending均無CD6404-202/P-6000。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i4.momoshop.com.tw/1777441747/goodsimg/0015/205/784/15205784_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "CIAO 啾嚕肉泥系列綜合桶 14g*50入",
       "price": 459,
       "market_price": 577,
@@ -1659,6 +1685,30 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-19",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "【DR.ELSEY'S】貓艾歐超凝結貓砂 40磅*2入（美國原廠授權）",
+      "price": 1199,
+      "market_price": 1500,
+      "list_price": 1500,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1500
+      ],
+      "category": "寵物生活",
+      "source": "momo",
+      "seller": "momo購物網",
+      "note": "momo 新檔期 12/08~12/13 限時下殺接上，限時折後價 $1,099（複驗員 B browser.open 直驗 OG、InStock，掃描員 A 再驗一致；由 $1,149 再降 $50，未漲回 $1,790；促銷價 $1,790、市售價 $2,178）；他店 $1,500（舊值，今日未重驗），現省 $401（-26.7%）。規格：40磅*2入（美國原廠授權）｜2026-12-08 價格更新（$1,149→$1,099）｜2026-12-14 價格更新（$1,099→$1,199，抽查員D momo直驗，新檔期 12/14~12/18 限時下殺；also 平均 $1,500 沿用，-20.1%）｜2026-12-19 價格更新（$1,199→$1,099，抽查員D momo直驗＋18:00後續跑今晚重查 momo 商品頁仍 $1,099 in stock，12/19限時下殺僅今日，明日需再查；also 平均 $1,500 沿用，-26.7%）｜2026-12-20 價格更新（$1,099->$1,199，12/19僅今日檔期結束、新檔期12/20-12/21限時下殺，抽查D momo直驗 in stock，仍比對照$1,500便宜20.1%）｜2026-12-22 價格更新（$1,199->$1,099，抽查D momo 12/22限時下殺 in stock，仍比對照$1,500便宜26.7%，檔期僅今日明日再查）｜2026-12-24 價格更新（$1,099->$1,199，抽查D momo 12/23限時結束、新檔期至12/31，仍比對照$1,500便宜20.1%）｜2027-01-01 抽查D價格更新至 $1,159（仍低於對照價）｜2027-01-02 抽查D價格更新至 $1,199（仍低於對照價）",
+      "url": "https://s.momoshop.com.tw/s/tcYJUMXN",
+      "image": "https://i1.momoshop.com.tw/1700038058/goodsimg/0009/061/439/9061439_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "",
       "expiring": false,
       "stockup": false
     },
@@ -4139,6 +4189,31 @@
       "stockup": false
     },
     {
+      "name": "L'OREAL Paris 巴黎萊雅 玻尿酸瞬效保濕水光精華 30ml",
+      "price": 527,
+      "market_price": 599,
+      "list_price": 599,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        599,
+        599
+      ],
+      "category": "美妝保養",
+      "source": "樂天市場",
+      "seller": "屈臣氏Watsons直營店",
+      "note": "美妝官方通路：樂天市場屈臣氏Watsons直營店（官方授權通路）。主價2027-01-02 browser.open親驗商品頁JSON-LD：527 TWD、InStock，頁面標$527/$599、0102一日樂翻天88折活動至2027-01-02 15:59Z。also同款同規格30ml單入、2027-01-02今日親驗：momo購物網品牌旗艦599（browser.open，in stock；2組999為不同數量規格已排除）、蝦皮商城L'Oréal Paris巴黎萊雅官方旗艦店599（browser.open JSON-LD，InStock）。also平均599，主價527<599且<=also最低599。非官方賣場更低標價依美妝官方通路原則未採計。圖片curl -I驗證HTTP200 image/jpeg。現站344筆與pending均無此品。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://wonderfulapple.net/3U2bB",
+      "image": "https://tshop.r10s.com/6a2/d28/bc79/34cb/c001/50f8/7822/11f9ed91800242ac110003.jpg?_ex=486x486",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "Mobby 莫比 美國自然食-雞肉&米配方 貓糧 7.5kg",
       "price": 1299,
       "market_price": 1474,
@@ -4664,6 +4739,31 @@
       "stockup": false
     },
     {
+      "name": "Philips 飛利浦 粒粒安 無塗層/不鏽鋼 IH智慧電子鍋 HD5225/60",
+      "price": 3999,
+      "market_price": 4494,
+      "list_price": 4495,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3999,
+        4990
+      ],
+      "category": "家電",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo自營",
+      "note": "2027-01-02 curl 直開 Yahoo 主商品頁驗證：JSON-LD price 3999 TWD、InStock（頁面標示 $3,999／$7,990 挑戰低價，Yahoo自營；飛利浦官網歲末廚電節 1/1 起特價 $3,999 佐證檔期）；圖片 curl 驗證 HTTP 200 image/jpeg。also 同型號 HD5225/60（2027-01-02 查）：PChome 24h 購物 NT$3,999（curl 商品頁 DMBI0I-A900K8N0X JSON-LD price 3999、InStock）、環球Online NT$4,990（飛比價格 2027-01-02 查，蝦皮商城/樂天簡單生活館亦 NT$4,990）。排除 HD3073 等不同型號與組合包。主價低於 also 平均且不高於 also 最低價。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Philips-飛利浦-粒粒安-無塗層-不鏽鋼-IH智慧電子鍋-HD5225-60-12193109.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/3fcb45dc24-Gd-12193109.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "New Balance 紐巴倫 休閒鞋 WL996T V2 女鞋 灰 白 復古 流蘇 麂皮 NB WL996TU2-B",
       "price": 1940,
       "market_price": 2180,
@@ -5093,6 +5193,31 @@
       "stockup": false
     },
     {
+      "name": "MUJI 無印良品 軟質聚乙烯收納盒/半/中",
+      "price": 179,
+      "market_price": 199,
+      "list_price": 199,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        199,
+        199
+      ],
+      "category": "居家生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2027-01-02 browser.open親驗momo限時折後價179元（12/31~01/04無印良品9折）、Availability in stock；also今日同規格半/中：PChome 24h 199元（curl親驗InStock）、蝦皮商城MUJI無印良品官方旗艦店199元（BigGo今日查得）；蝦皮代購109元為半/小、半/中、半/大與蓋多規格區間價、無法確認半/中價格已排除；圖片curl驗證HTTP 200 image/webp｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1782481456/goodsimg/0010/007/705/10007705_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "娘家 常溫滴雞精 50mlx16入/盒",
       "price": 2291,
       "market_price": 2546,
@@ -5213,6 +5338,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-31",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Anker A121D Nano 45W 螢幕充電器",
+      "price": 801,
+      "market_price": 890,
+      "list_price": 890,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        890,
+        890
+      ],
+      "category": "3C數位",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo自營",
+      "note": "2027-01-02 curl 直開 Yahoo 主商品頁驗證：JSON-LD price 801 TWD、InStock；圖片 curl 驗證 HTTP 200 image/jpeg。also 同型號 A121D Nano 45W 單入（2027-01-02 飛比價格查）：momo購物網 NT$890、良興EcLife購物網 NT$890（蝦皮商城 ASUS官方授權通訊旗艦館亦 NT$890；momo/PChome/蝦皮 1/1-1/11 新年促銷 NT$890 佐證）。排除二入組 NT$1,980 與 A121A 不同型號。主價低於 also 平均且不高於 also 最低價。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Anker-A121D-Nano-45W-螢幕充電器-12128761.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/2d3f41ad04-Gd-12128761.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -5493,6 +5643,31 @@
       "stockup": false
     },
     {
+      "name": "Whimzees 唯潔 潔牙骨超值盒 M 28入",
+      "price": 816,
+      "market_price": 900,
+      "list_price": 900,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        850,
+        950
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2027-01-02親驗：PChome商品頁curl JSON-LD $816、InStock、圖片curl 200 image/jpeg；BigGo今日同規格M號28入 also：蝦皮購物加利利毛孩$850、蝦皮購物幸運貓寵物用品商店$950，平均$900，主價<also最低$850，現省$84（-9.3%）；BigGo酷澎$380為XS/S幼犬規格非M號已排除；不在現有344筆中（站上有L號14入為不同規格）｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBVG5-A9008KA6I",
+      "image": "https://img.pchome.com.tw/cs/items/DEBVG5A9008KA6I/000001_1744011372.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "ASICS GEL-KAYANO 32 4E超寬楦男慢跑鞋 1011C054-002",
       "price": 3453,
       "market_price": 3808,
@@ -5715,6 +5890,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-21",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Coleman 寬版摺疊高背椅 CM-38847 灰",
+      "price": 1800,
+      "market_price": 1980,
+      "list_price": 1980,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1800,
+        2160
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "主價2027-01-02 curl商品頁JSON-LD親驗：price 1800 TWD、availability InStock、NewCondition。also今日2027-01-02飛比同型號CM-38847灰：momo購物網1800、蝦皮商城-德晉登山露營戶外休閒館2160（CM-38846/CM-38847雙色賣場含淺灰）。主價<=also最低1800且<also平均1980。圖片curl -I親驗HTTP 200、content-type image/jpeg。現站344筆無CM-38847（站上CM-38846綠橄欖為不同型號）。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBQU5-A900FO7JM",
+      "image": "https://img.pchome.com.tw/cs/items/DEBQU5A900FO7JM/000001_1666248888.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -6045,6 +6245,31 @@
       "stockup": false
     },
     {
+      "name": "adidas 愛迪達 Handball Spezial 休閒鞋 米白綠德訓鞋 JH5451",
+      "price": 1215,
+      "market_price": 1324,
+      "list_price": 1325,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1269,
+        1380
+      ],
+      "category": "服飾鞋包",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2027-01-02 curl親驗Yahoo商品頁JSON-LD：price1215 TWD、availability InStock、型號JH5451。also同貨號JH5451、2027-01-02今日親驗：PChome 24h購物1269（curl JSON-LD，InStock）、樂天市場ACS跨運動1380（browser.open JSON-LD，InStock，經銷公司貨）。also平均1324.5，主價1215<平均且<=also最低1269。圖片curl -I驗證HTTP200 image/jpeg。現站344筆與pending均無JH5451/Handball Spezial。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-休閒鞋-Spezial-11536440.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/A937C353A9-SP-19409147.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "好神拖 輕巧手壓旋轉拖把組加贈 雙效洗碗精700ml（1拖1桶2布）",
       "price": 888,
       "market_price": 967,
@@ -6095,6 +6320,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-13",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "汪喵星球 益生菌消臭豆腐砂 2.7kgx6包組（米粒型/條型）",
+      "price": 999,
+      "market_price": 1087,
+      "list_price": 1087,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1051,
+        1123
+      ],
+      "category": "寵物生活",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "2027-01-02 browser.open親驗momo 01/01~01/03下殺999元、限時折後價999元、市售價1680元、Availability in stock；also今日同規格2.7kgx6包：全電商1051元、東森購物1123元（BigGo今日查得）；圖片curl驗證HTTP 200 image/webp｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i1.momoshop.com.tw/1791467019/goodsimg/0010/270/572/10270572_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -6895,6 +7145,31 @@
       "stockup": false
     },
     {
+      "name": "LEGO 樂高 哈利波特系列 76461 康瓦耳郡綠仙",
+      "price": 629,
+      "market_price": 674,
+      "list_price": 944,
+      "benchmark_n": 2,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        650,
+        699
+      ],
+      "category": "母嬰玩具",
+      "source": "PChome 24h",
+      "seller": "PChome 24h",
+      "note": "also：PChome其他賣場839、Yahoo購物中心1049，同編號76461；主價curl商品頁驗JSON-LD price681+InStock，圖片HEAD 200 image/jpeg，also為curl站內搜尋列表價；折扣約27.9%｜2026-12-20 新上架（主代理親驗主價/圖片，momo以挖掘員browser.open直驗佐證）｜2027-01-02 降價更新至 $629，also momo $650／蝦皮 $699",
+      "url": "https://24h.pchome.com.tw/prod/DEDJ0R-A900JJZG9",
+      "image": "https://img.pchome.com.tw/cs/items/DEDJ0RA900JJZG9/000001_1765857900.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2026-12-20",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "MonPetit 貓倍麗 雙拼主食罐組 85g×24入",
       "price": 699,
       "market_price": 749,
@@ -7019,6 +7294,56 @@
       "stockup": false
     },
     {
+      "name": "桂格 即沖即食大燕麥片 1100g/罐",
+      "price": 145,
+      "market_price": 155,
+      "list_price": 155,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        151,
+        159
+      ],
+      "category": "食品日用",
+      "source": "大買家網路量販",
+      "seller": "大買家網路量販",
+      "note": "2027-01-02 browser.open親驗大買家商品頁145元、規格1100g/罐、頁面有數量與結帳方式可購買；also今日同規格1100g單罐：愛買151元（樂天/蝦皮商城）、momo 159元（browser.open親驗in stock）；119/139元為700g/800g/1100g多規格區間價無法確認1100g價格已排除，iOPEN Mall同價145元並列最低；現站為1100gx6罐箱購876元，本筆為單罐不同規格；圖片curl驗證HTTP 200 image/webp｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://www.savesafe.com.tw/Products/ProductView?s_id=0d31a74bb73e5cca46c1a44a156e1908",
+      "image": "https://i2.momoshop.com.tw/1692491137/goodsimg/0011/256/772/11256772_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Anker A1665 5000mAh Qi2 超薄磁吸行動電源",
+      "price": 1071,
+      "market_price": 1144,
+      "list_price": 1145,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1099,
+        1190
+      ],
+      "category": "3C數位",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo自營",
+      "note": "2027-01-02 curl 直開 Yahoo 主商品頁驗證：JSON-LD price 1071 TWD、InStock（頁面標示 $1,071／$1,190 挑戰低價、活動折後，Yahoo自營）；圖片 curl 驗證 HTTP 200 image/jpeg。also 同型號 A1665 5000mAh Qi2（2027-01-02 飛比價格查）：Coupang 酷澎 NT$1,099、良興EcLife購物網 NT$1,190（momo/PChome/蝦皮 1/1-1/11 新年促銷亦 NT$1,190）。排除組合包（A1665+A121A 等）與 A1664 不同容量型號。主價低於 also 平均且不高於 also 最低價。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Anker-A1665-5000mAh-Qi2-超薄磁吸行動電源-11994346.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/409a800645-Gd-11994346.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "高島 TAKASHIMA 踏踏足底按摩器 M-8813",
       "price": 2511,
       "market_price": 2680,
@@ -7114,6 +7439,31 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-24",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Amazfit 華米 Active 2 藍寶石版44mm智慧手錶",
+      "price": 3299,
+      "market_price": 3518,
+      "list_price": 3518,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        3509,
+        3527
+      ],
+      "category": "運動戶外",
+      "source": "momo購物網",
+      "seller": "momo購物網",
+      "note": "主價2027-01-02 browser.open親驗momo商品頁（2027-01-02 03:06 UTC爬取）：促銷價3299、市售價3599、Availability in stock、預計01/04前到貨。also今日2027-01-02飛比同規格藍寶石版44mm圓錶柔霧黑：ETMall東森購物網3509、friDay購物3527；Active 2 Square方錶、蝦皮福利品2699、海外拍賣品皆已排除不作also。主價<also平均3518且<=also最低3509。圖片curl -I親驗HTTP 200、content-type image/webp。現站344筆無Amazfit。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://shopsquare.co/3U2aV",
+      "image": "https://i4.momoshop.com.tw/1796136482/goodsimg/0013/858/924/13858924_R_m.webp",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     },
@@ -7569,6 +7919,31 @@
       "stockup": false
     },
     {
+      "name": "Nike Wmns Metcon 9 女訓練鞋 米黃 DZ2537-700",
+      "price": 1454,
+      "market_price": 1540,
+      "list_price": 1541,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        1501,
+        1580
+      ],
+      "category": "運動戶外",
+      "source": "Yahoo購物中心",
+      "seller": "Yahoo購物中心",
+      "note": "主價2027-01-02 curl商品頁JSON-LD親驗：price 1454 TWD、availability InStock、sku 11471584、貨號DZ2537-700米黃。also今日2027-01-02飛比同貨號DZ2537-700：momo購物網1501、ETMall東森購物網1580（其他顏色貨號未混用）。主價<also平均1540.5且<=also最低1501。圖片curl -I親驗HTTP 200、content-type image/jpeg。現站344筆無DZ2537-700/Metcon。｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://tw.buy.yahoo.com/gdsale/Nike-%E8%A8%93%E7%B7%B4%E9%9E%8B-Wmns-9-11471584.html",
+      "image": "https://img.yec.tw/zp/MerchandiseImages/C3001B2CDA-SP-18881706.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
       "name": "裕榮 蝦味先原味 115g",
       "price": 34,
       "market_price": 36,
@@ -8016,31 +8391,6 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-11-23",
-      "expiring": false,
-      "stockup": false
-    },
-    {
-      "name": "Black Diamond Spot 高防水頭燈 620672 墨灰",
-      "price": 1539,
-      "market_price": 1610,
-      "list_price": 1610,
-      "benchmark_n": 3,
-      "benchmark_src": "avg_others",
-      "also_prices": [
-        1610,
-        1610
-      ],
-      "category": "運動戶外",
-      "source": "PChome 24h",
-      "seller": "PChome 24h購物",
-      "note": "主價PChome 24h商品頁curl JSON-LD直驗$1539 InStock、圖片200 jpeg；also Black Diamond Spot 高防水頭燈 620672 / 墨灰 $1610＋Black Diamond 高防水頭燈【橄欖】Spot  620672 $1610 皆curl JSON-LD直驗InStock同款同規格；平均$1610.0折扣4.4%；also第二筆為同型號620672橄欖色｜2026-12-15 新上架（主代理 curl 親驗主價 JSON-LD 一致、圖片 200）",
-      "url": "https://24h.pchome.com.tw/prod/DXAUAI-A900F6LTZ",
-      "image": "https://img.pchome.com.tw/cs/items/DXAUAIA900F6LTZ/000001_1655275052.jpg",
-      "has_affiliate": false,
-      "affiliate_network": "",
-      "recommended": false,
-      "flash": false,
-      "found_at": "2026-12-15",
       "expiring": false,
       "stockup": false
     },
@@ -8591,6 +8941,56 @@
       "recommended": false,
       "flash": false,
       "found_at": "2026-12-30",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "Coleman 迷你露營燈 / CM-18366",
+      "price": 808,
+      "market_price": 810,
+      "list_price": 810,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        808,
+        812
+      ],
+      "category": "運動戶外",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2027-01-02親驗：PChome商品頁curl JSON-LD今日$808（pending原$855）、InStock、圖片curl 200 image/jpeg；BigGo今日同款CM-18366 also：momo購物網$808、全電商$812（另東森購物$821），平均$810，主價<=also最低且<平均，現省$2（-0.2%，折扣極小）；不在現有344筆中｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEBQ65-A900IZ8R9",
+      "image": "https://img.pchome.com.tw/cs/items/DEBQ65A900IZ8R9/000001_1750926146.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
+      "expiring": false,
+      "stockup": false
+    },
+    {
+      "name": "PIDAN 經典混合貓砂 豆腐膨潤土 70%:30% 2.4kgx4包組",
+      "price": 478,
+      "market_price": 479,
+      "list_price": 479,
+      "benchmark_n": 3,
+      "benchmark_src": "avg_others",
+      "also_prices": [
+        478,
+        480
+      ],
+      "category": "寵物生活",
+      "source": "PChome 24h購物",
+      "seller": "PChome 24h購物",
+      "note": "2027-01-02 curl商品頁JSON-LD親驗478元/InStock，標題明示70%:30%、2.4kgx4包；also今日同比例同規格：全電商478元、momo 480元（BigGo今日查得）；主價並列最低且低於also平均479；酷澎600元為50%豆腐砂50%礦砂不同比例已排除；圖片curl驗證HTTP 200 image/jpeg｜2027-01-02 新上架（主代理親驗圖片200）",
+      "url": "https://24h.pchome.com.tw/prod/DEAKGZ-A900GM5PL",
+      "image": "https://img.pchome.com.tw/cs/items/DEAKGZA900GM5PL/000001_1796118634.jpg",
+      "has_affiliate": false,
+      "affiliate_network": "",
+      "recommended": false,
+      "flash": false,
+      "found_at": "2027-01-02",
       "expiring": false,
       "stockup": false
     }
